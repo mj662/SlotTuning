@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>GB</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Kiss FM</string>
+				<key>station_ct</key>
+				<string>London, Beat of the UK</string>
+				<key>station_id</key>
+				<string>6236</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Kiss FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>UK London</string>
+				<key>station_source_genre_id</key>
+				<string>144</string>
+				<key>station_source_row_id</key>
+				<string>6236</string>
+				<key>station_url</key>
+				<string>https://live-kiss.sharp-stream.com/kiss100.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Goalhanger</string>
+			<key>collectionId</key>
+			<string>1537788786</string>
+			<key>collectionName</key>
+			<string>The Rest Is History</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>What does The Odyssey teach us about the history of wine in the ancient world? How did Julius Caesar use wine to conquer the world? And, why was The Judgement of Paris - when America took on France - the most controversial incident in the history of wine? Join Dominic and Tom as they discuss the long history of wine; from ancient Jordan, to Bronze Age Greece, to the Vikings, and beyond…Join The Rest Is History Club: Unlock the full experience of the show – with exclusive bonus episodes, ad-free listening, early access to every series and live show tickets, a members-only newsletter, discounted books from the show, and access to our private Discord chatroom. Sign up directly at the⁠restishistory.com⁠To read our new newsletter, sign up at:⁠therestishistory.com/newsletters⁠_______Lloyds. 250 years on and still backing the nation's aspirations._______Pre-order your copy of A History of the World in 51 Heroes and Villains now: https://www.bloomsbury.com/uk/history-of-the-world-in-51-heroes-and-villains-9781037211546/_______Advertise with us: Partnerships@goalhanger.com_______Twitter:@TheRestHistory@holland_tom@dcsandbrookVideo Editors: Jack Meek, Harry Swan + Adam ThorntonSocial Producer: Harry BaldenProducers: Tabby Syrett &amp; Aaliyah Akude Senior Producer: Callum HillExecutive Producer: Dom JohnsonLearn more about your ad choices. Visit podcastchoices.com/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>4543</integer>
+					<key>link</key>
+					<string>https://pdst.fm/e/traffic.megaphone.fm/GLT1414718476.mp3?updated=1777877896</string>
+					<key>publishedEpoch</key>
+					<real>1777849500.0</real>
+					<key>title</key>
+					<string>666. Wine and the Birth of Civilisation</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>How did the new British Prime Minister, Jim Callaghan, intend to keep Britain from bankruptcy in 1976? What extreme new step might have seen riots in the streets? And, would labour survive the greatest financial scandal in British history? Join Tom and Dominic as they reach the epic conclusion of their dramatic series on the most uproarious years of the 1970s in Britain, including the high point of the crisis, and the rise of punk. You’ve heard the story…now see it. Unlock the full History in Photos series at http://therestishistory.com_______Join The Rest Is History Club: Unlock the full experience of the show – with exclusive bonus episodes, ad-free listening, early access to every series and live show tickets, a members-only newsletter, discounted books from the show, and access to our private Discord chatroom. Sign up directly at the⁠restishistory.com⁠To read our new newsletter, sign up at:therestishistory.com/newslettersAdvertise with us: Partnerships@goalhanger.com_______Twitter:@TheRestHistory@holland_tom@dcsandbrookVideo Editors: Jack Meek, Harry Swan + Adam ThorntonSocial Producer: Harry BaldenProducers: Tabby Syrett &amp; Aaliyah Akude Senior Producer: Callum HillExecutive Producer: Dom JohnsonLearn more about your ad choices. Visit podcastchoices.com/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>4511</integer>
+					<key>link</key>
+					<string>https://pdst.fm/e/traffic.megaphone.fm/GLT9598017819.mp3?updated=1777473193</string>
+					<key>publishedEpoch</key>
+					<real>1777503900.0</real>
+					<key>title</key>
+					<string>665. Britain in the 70s: The Bailout from Hell (Part 4)</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>With Britain heading towards financial meltdown and paranoia in the air, could its exhausted Prime Minister, Harold Wilson survive? Why were bombs going off in London every few days in the winter of 1975? And, with inflation reaching unprecedented heights, would the government finally act?Join Tom and Dominic as they discuss one of the greatest crisis points in modern British history._______Join The Rest Is History Club: Unlock the full experience of the show – with exclusive bonus episodes, ad-free listening, early access to every series and live show tickets, a members-only newsletter, discounted books from the show, and access to our private Discord chatroom. Sign up directly at the⁠restishistory.com⁠To read our new newsletter, sign up at:therestishistory.com/newslettersAdvertise with us: Partnerships@goalhanger.com_______Twitter:@TheRestHistory@holland_tom@dcsandbrookVideo Editors: Jack Meek, Harry Swan + Adam ThorntonSocial Producer: Harry BaldenProducers: Tabby Syrett &amp; Aaliyah Akude Senior Producer: Callum HillExecutive Producer: Dom JohnsonLearn more about your ad choices. Visit podcastchoices.com/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>4448</integer>
+					<key>link</key>
+					<string>https://pdst.fm/e/traffic.megaphone.fm/GLT9115516865.mp3?updated=1777029534</string>
+					<key>publishedEpoch</key>
+					<real>1777244700.0</real>
+					<key>title</key>
+					<string>664. Britain in the 70s: Scandal in Downing Street (Part 3)</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.megaphone.fm/GLT4787413333</string>
+			<key>genres</key>
+			<array>
+				<string>History</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/92/ee/42/92ee426f-be82-337a-dde4-c329e4f315c7/mza_582955191594450020.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-03</string>
+			<key>selectedName</key>
+			<string>The Rest Is History</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Heart London</string>
+				<key>station_ct</key>
+				<string>London - Feel Good</string>
+				<key>station_id</key>
+				<string>5388</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Heart London</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>UK London</string>
+				<key>station_source_genre_id</key>
+				<string>144</string>
+				<key>station_source_row_id</key>
+				<string>5388</string>
+				<key>station_url</key>
+				<string>https://media-ssl.musicradio.com/HeartLondon?</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Gold London</string>
+				<key>station_ct</key>
+				<string>London - Classic Hits</string>
+				<key>station_id</key>
+				<string>5545</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Gold London</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>UK London</string>
+				<key>station_source_genre_id</key>
+				<string>144</string>
+				<key>station_source_row_id</key>
+				<string>5545</string>
+				<key>station_url</key>
+				<string>https://media-ssl.musicradio.com/Gold?</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Ace Café Radio</string>
+				<key>station_ct</key>
+				<string>London 50s 60s</string>
+				<key>station_id</key>
+				<string>476</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Ace Café Radio</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>UK London</string>
+				<key>station_source_genre_id</key>
+				<string>144</string>
+				<key>station_source_row_id</key>
+				<string>476</string>
+				<key>station_url</key>
+				<string>http://www.radioking.com/play/ace-cafe</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Hits Radio Bm</string>
+				<key>station_ct</key>
+				<string>Birmingham - Hit Music</string>
+				<key>station_id</key>
+				<string>5084</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Hits Radio Bm</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>UK Midlands</string>
+				<key>station_source_genre_id</key>
+				<string>146</string>
+				<key>station_source_row_id</key>
+				<string>5084</string>
+				<key>station_url</key>
+				<string>https://stream-al.hellorayo.co.uk/key.aac?aw_0_1st.skey=1602676850&amp;direct=true&amp;rp_source=1</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Global</string>
+			<key>collectionId</key>
+			<string>1640878689</string>
+			<key>collectionName</key>
+			<string>The News Agents</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>In the last weeks, the funding of the Reform party has attracted more and more attention. This is a party which tells us they are heading to Downing street, a party tipped to the top the poll in next week’s English local elections.  We now know that Nigel Farage’s party has been given over £12m from a single donor, a Thai based British businessman, crypto billionaire, Christopher Harborne. And we also now know that just before Nigel Farage was elected an MP in 2024, Mr Harborne gave Farage a gift of £5m, never before declared.  How could it be that Reform, a party we are told which is preparing to be government, is so dependent on a Thai based crypto billionaire? What does it say about the way we fund politics? And politics to come?  The News Agents is a Global Production.  The News Agents is brought to you by HSBC UK -  https://www.hsbc.co.uk/</string>
+					<key>episodeDuration</key>
+					<integer>2425</integer>
+					<key>image</key>
+					<string>https://artwork.captivate.fm/58f6e4cb-452b-498a-aa9f-f2712f51923b/BwI612Bfc8clOS-joY07s7rz.jpg</string>
+					<key>link</key>
+					<string>https://episodes.captivate.fm/episode/229c57f2-949f-4bee-9852-7ebda1070f0d.mp3?aw_0_1st.showid=c49390b9-6909-4cd3-a974-e270cf686f27&amp;aw_0_1st.episodeid=229c57f2-949f-4bee-9852-7ebda1070f0d</string>
+					<key>publishedEpoch</key>
+					<real>1777647600.0</real>
+					<key>title</key>
+					<string>Why has Nigel Farage taken £5m from a crypto billionaire?</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>The Bank of England Monetary Policy Report might sound like a dry and dusty economic report - and often it is - but today's made for truly shocking reading for Britain.  Its analysis shows living standards are already falling and, as a result of Trump's war in Iran, inflation could go above 6%, and as many as six rises in interest rates might be needed by the end of this year. That would mean rocketing mortgages, eye-watering increases in food prices, and job layoffs with the UK economy stunned by the fallout from Trump's war with Iran. Is there any sense of a way out of this mess from the White House? Or is Trump happy to sink the global economy if it increases his chances of pummelling the regime in Tehran into submission?  Later - 40 days until the world's most prohibitively expensive World Cup kicks off. Is America actually trying to keep people away?  The News Agents is a Global Production.  The News Agents is brought to you by HSBC UK -  https://www.hsbc.co.uk/</string>
+					<key>episodeDuration</key>
+					<integer>2344</integer>
+					<key>image</key>
+					<string>https://artwork.captivate.fm/58f6e4cb-452b-498a-aa9f-f2712f51923b/BwI612Bfc8clOS-joY07s7rz.jpg</string>
+					<key>link</key>
+					<string>https://episodes.captivate.fm/episode/505b6ae3-bcc2-4b27-b4c5-4f57e195ad4f.mp3?aw_0_1st.showid=c49390b9-6909-4cd3-a974-e270cf686f27&amp;aw_0_1st.episodeid=505b6ae3-bcc2-4b27-b4c5-4f57e195ad4f</string>
+					<key>publishedEpoch</key>
+					<real>1777561380.0</real>
+					<key>title</key>
+					<string>How Trump's failed war in Iran screwed Britain</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>PSG  and  Bayern Munich  put on one the greatest displays of football in the history of the game on Tuesday night and  Vincent Kompany  has coached his side of start to break records this season.  But does a man who shared the pitch with him 231 times and lifted 5 trophies alongside him, even recognise his old teammate?  Joe Hart  joins to tell us if he could see Vincent succeeding  Pep Guardiola  at the Etihad when the time eventually comes.  But back to the hear and now - just how has he managed to navigate and improve one of the biggest clubs in world football? The Athletic's German football correspondent  Sebastien Stafford-Bloor  gives us the insight into his success.  📩 Got a question? Send it here: https://forms.gle/9SBbW1SYWqXLKnRT7  💭 Tell us your thoughts in our listener survey: https://forms.gle/YMUvajQktqBuimgh6  🖥️ Watch our full episodes on YouTube: https://www.youtube.com/@SportsAgentsPod  📱Follow us on socials:  TikTok - https://www.tiktok.com/@thesportsagents  Instagram - https://www.instagram.com/thesportsagents/  X - https://x.com/sportsagentspod  📥 Email: thesportsagents@global.com  Executive Producer: Adonis Pratsides  Producer: Sophie Penney &amp;amp; George Sexton-Kerr  Video Producer: Samuel Trudgill  Social Media Editor: Jasmine Wissart  Tom Hughes is Editor for The News Agents podcast network  Vicky Etchells is the Commissioning Editor for Global  You can listen to this episode on Alexa - just say "Alexa, ask Global Player to play The Sports Agents".  👕 The Sports Agents have merch! You can buy yours now: https://store.global.com/collections/the-sports-agents</string>
+					<key>episodeDuration</key>
+					<integer>2449</integer>
+					<key>image</key>
+					<string>https://artwork.captivate.fm/0161e3c8-c4e4-4c4e-ac32-5d13f40515b2/qd_63kAcCzYLSbB2_PaGi4R3.jpg</string>
+					<key>link</key>
+					<string>https://dax.captivate.fm/e0016566-b476-4612-965a-fe1ee473ab3d/tsa-3004-mixdown-encoded.mp3?aw_0_1st.showid=7772fc46-ea54-4d40-88c5-4fb111af73a8&amp;aw_0_1st.episodeid=6bb02478-2159-4bfb-a35e-ea7a7e63a58e&amp;played_on=c49390b9-6909-4cd3-a974-e270cf686f27</string>
+					<key>publishedEpoch</key>
+					<real>1777536000.0</real>
+					<key>title</key>
+					<string>How Vincent Kompany made Bayern better - The Sports Agents</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.captivate.fm/the-news-agents/</string>
+			<key>genres</key>
+			<array>
+				<string>Daily News</string>
+				<string>Podcasts</string>
+				<string>News</string>
+				<string>Politics</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/40/86/8d/40868d10-4f7c-a931-e314-0e31be83667b/mza_15291423343249011134.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-01</string>
+			<key>selectedName</key>
+			<string>The News Agents</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>102.5 Black Country</string>
+				<key>station_ct</key>
+				<string>Stourbridge</string>
+				<key>station_id</key>
+				<string>5109</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>102.5 Black Country</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>UK Midlands</string>
+				<key>station_source_genre_id</key>
+				<string>146</string>
+				<key>station_source_row_id</key>
+				<string>5109</string>
+				<key>station_url</key>
+				<string>https://tx.sharp-stream.com/http_live.php?i=blackcountryradio.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Cold Glass Productions</string>
+			<key>collectionId</key>
+			<string>1626354833</string>
+			<key>collectionName</key>
+			<string>Dish</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>All rise for the Queen of Pickles!Nicola Coughlan is an Irish actor known for her roles in fan favourite shows like Derry Girls, Bridgerton and Big Mood. She’s also a star with a palate that perfectly matches Nick and Angela’s: big flavours, well-seasoned food and ice cold Champagne. Nicola is with us to chat about the second series of the Channel 4 sitcom Big Mood, which is available to watch now. In Big Mood, Nicola plays Maggie, a playwright who suffers with bipolar disorder, in a show centred around her relationship with best friend Eddie, played by Lydia West. The show is written by Camilla Whitehill, who Nicola met while studying at drama school. Toasts to the show, and Nicola’s long-anticipated arrival at the Dish table, are made with a chilled glass of Bollinger Special Cuvée Brut NV as we navigate her likes and dislikes, including a strong affinity with pickles. Angela then serves chipotle &amp; lime roast chicken with quick pickled onions, accompanied by smashed roast Jersey Royals (a recipe by Chetna Makan). The wine pairing is a glass of No.1 La Val Albariño and, at the ambassador’s request, there are Ferrero Rocher to finish. Nicola, whose career has gone from strength to strength, is so much fun to have over. We discuss the joys of Bridgerton, the value of a home gadget and her key takeaway from working at an opticians. We’re left wanting more... and for Angela and Nicola’s mums to hang out together! You can watch full episodes of Dish on YouTube and on Spotify. All recipes from this podcast can be found at waitrose.com/dishrecipesThe recipe for the smashed roast Jersey Royals was created for Waitrose by Chetna MakanA transcript for this episode can be found at waitrose.com/dishIf you want to get in touch with us about anything at all, contact dish@waitrose.co.uk Dish from Waitrose is made by Cold Glass ProductionsLearn more about your ad choices. Visit megaphone.fm/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>3013</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/c7281e1a-430b-11f1-85b6-6325095acfdc/image/59535d3bbe2975b76c738907e316ca19.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://pdst.fm/e/chtbl.com/track/43774/traffic.megaphone.fm/CGPL4645975778.mp3?updated=1777387605</string>
+					<key>publishedEpoch</key>
+					<real>1777420800.0</real>
+					<key>title</key>
+					<string>Nicola Coughlan savours our chipotle &amp; lime roast chicken with smashed Jersey Royals</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Time extremely well spent with a master of storytelling... and barbecuing! Dave Grohl in the Dish studio. It finally happened. The award-winning musician and founder of Foo Fighters settled in for a delicious meal with Nick and Angela to discuss the band’s forthcoming album, My Favourite Toy. The record - the group’s twelfth - is out on Friday 24 April ahead of a worldwide tour that includes two dates at Liverpool’s Anfield Stadium. From Nirvana, Foos and Them Crooked Vultures to collaborations with the likes of David Bowie, Juliette Lewis, and Paul McCartney, the world of Dave Grohl is a great place to orbit. Add in his incredible passion for wine, food and, in particular, the art of slow-cooking and barbecues, and it’s a Dish episode like no other. Angela goes low and slow for the main course, with a serving of Spanish-style lamb accompanied by roast potatoes with confit garlic and rosemary and a side of new-season asparagus. The Waitrose wine experts selected a bottle of Muga Selección Especial Reserva Rioja to accompany the lamb. The trio also enjoy a glass of Jameson Triple Triple Distilled Irish Whiskey as they realise that Angela and Dave have a lot more in common than you might initially think. You can watch full episodes of Dish on YouTube and on Spotify. All recipes from this podcast can be found at waitrose.com/dishrecipesA transcript for this episode can be found at waitrose.com/dishIf you want to get in touch with us about anything at all, contact dish@waitrose.co.uk Dish from Waitrose is made by Cold Glass ProductionsLearn more about your ad choices. Visit megaphone.fm/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>3247</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/7248d28c-3d6a-11f1-8fe0-1ff3455a289b/image/9aeb1dea4fe78c9c6144cf3dc4e7d720.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://pdst.fm/e/chtbl.com/track/43774/traffic.megaphone.fm/CGPL2844013388.mp3?updated=1776851166</string>
+					<key>publishedEpoch</key>
+					<real>1776816000.0</real>
+					<key>title</key>
+					<string>Dave Grohl joins us for mouthwatering Spanish-style slow-cooked lamb</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Angela makes claggy crab pasta a thing of the past! Gemma Arterton is a BAFTA and Olivier-nominated British actor and producer, and star of upcoming ITV drama, Secret Service. Gemma, who lives in West Sussex with her husband - the actor Rory Keenan - plays a MI6 officer, heading up the Russia desk in a thriller full of buried secrets. But before we get to chatting about the role, Angela is tasked with solving Gemma’s own cooking quandary: avoiding claggy crab linguine. First up is a glass of Le Arenarie Vermentino di Gallura (available at waitrosecellar.com) to accompany Angela’s homemade soda bread. The wine’s minerality is also the perfect partner for the main course of crab, caramelised fennel &amp; red chilli linguine,with a pangrattato for extra crunch. Dessert is a serving of the best lemon posset, a recipe by Martha Collison, a choice inspired by Gemma’s own skills as a baker and, in particular, her lemon meringue pie. This is a three-course treat of a meal for Gemma, who is back on our TV screens for the first time since the critically acclaimed Funny Woman. We hear all about the qualities of a good spy, and why Nick and Angela probably won’t be getting a call from MI6 just yet. Gemma reveals how she gets the best out of her performances on stage and delivers our classiest answer for some time in the Fast Food Quiz. Secret Service starts on 27 April on ITV1 and ITVX.You can watch full episodes of Dish on YouTube and on Spotify. All recipes from this podcast can be found at waitrose.com/dishrecipesThe recipe for the best lemon posset, was created for Waitrose by Martha Collison. A transcript for this episode can be found at waitrose.com/dishIf you want to get in touch with us about anything at all, contact dish@waitrose.co.ukDish from Waitrose is made by Cold Glass ProductionsLearn more about your ad choices. Visit megaphone.fm/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>2340</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/b4c939f2-380c-11f1-9115-8f3546b6cd8f/image/0ba7db4cd6b9a89c32c9e9dd8304160b.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://pdst.fm/e/chtbl.com/track/43774/traffic.megaphone.fm/CGPL4887229355.mp3?updated=1776180645</string>
+					<key>publishedEpoch</key>
+					<real>1776211200.0</real>
+					<key>title</key>
+					<string>Gemma Arterton learns the secrets of a perfect crab, fennel and chilli linguine</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.megaphone.fm/dish</string>
+			<key>genres</key>
+			<array>
+				<string>Food</string>
+				<string>Podcasts</string>
+				<string>Arts</string>
+				<string>Comedy</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/61/84/88/6184889e-826a-dcaf-0e9d-76e6c6d05f9f/mza_2601383526890745965.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-21</string>
+			<key>selectedName</key>
+			<string>Dish</string>
+		</dict>
+	</array>
+</dict>
+</plist>

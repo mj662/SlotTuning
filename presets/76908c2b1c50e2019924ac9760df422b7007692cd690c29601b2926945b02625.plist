@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>CH</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio 3 fach</string>
+				<key>station_ct</key>
+				<string>Lucerne</string>
+				<key>station_id</key>
+				<string>3468</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>3FACH     Radio</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Switzerland – Zentralschweiz</string>
+				<key>station_source_genre_id</key>
+				<string>297</string>
+				<key>station_source_row_id</key>
+				<string>3468</string>
+				<key>station_url</key>
+				<string>https://stream01.3fach.ch/live</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Schweizer Radio und Fernsehen (SRF)</string>
+			<key>collectionId</key>
+			<string>81345425</string>
+			<key>collectionName</key>
+			<string>Echo der Zeit</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string></string>
+					<key>episodeDuration</key>
+					<integer>2495</integer>
+					<key>episodeGUID</key>
+					<string>0420eb9f-3b5c-3578-ae32-34ffabff923d</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/91/51/f5/9151f5c8-97b2-43c1-d728-1850b4311aaf/mza_10466666821884933927.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://download-media.srf.ch/world/audio/Echo_der_Zeit_radio/2026/12/Echo_der_Zeit_radio_AUDI20261209_RS_0050_5c0a5a3eac624c05ae429c291623af2b.mp3?d=ap&amp;assetId=0420eb9f-3b5c-3578-ae32-34ffabff923d</string>
+					<key>publishedEpoch</key>
+					<real>1796835600.0</real>
+					<key>title</key>
+					<string>Echo der Zeit</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>In Deutschland ist zum ersten Mal seit Ende des Zweiten Weltkriegs eine rechtsextreme Partei in eine Landesregierung eingezogen. Politikwissenschaftler Wolfgang Schröder ordnet ein.
+
+Alle Themen:
+
+(00:00) Intro und Schlagzeilen
+(01:39) AfD übernimmt Regierungsführung in Sachsen-Anhalt
+(13:40) Nachrichtenübersicht
+(18:45) Bundesratshearings: Mammut-Programm für Chiesa
+(26:48) Bundesgericht: Fragen nach Abwahl von van de Graaf 
+(29:45) Sikorski: Polens schärfste Stimme gegen Russland
+(35:44) Film über Kubas Krise begeistert Publikum</string>
+					<key>episodeDuration</key>
+					<integer>2440</integer>
+					<key>episodeGUID</key>
+					<string>0ad529a7-22b2-3a7f-b7a2-8fdda99f20ea</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/91/51/f5/9151f5c8-97b2-43c1-d728-1850b4311aaf/mza_10466666821884933927.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://download-media.srf.ch/world/audio/Echo_der_Zeit_radio/2026/12/Echo_der_Zeit_radio_AUDI20261208_RS_0049_e4b228cccc24448e83251182b06c51a1.mp3?d=ap&amp;assetId=0ad529a7-22b2-3a7f-b7a2-8fdda99f20ea</string>
+					<key>publishedEpoch</key>
+					<real>1796749200.0</real>
+					<key>title</key>
+					<string>AfD übernimmt Regierungsführung in Sachsen-Anhalt</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Die SVP-Fraktion schickt neben Thomas Aeschi neu den früheren Parteipräsidenten und Tessiner Ständerat Marco Chiesa ins Rennen für den Bundesrat. Er ersetzt Michael Graber.
+
+Alle Themen:
+
+(00:00) Intro und Schlagzeilen
+(01:41) SVP schickt neu Marco Chiesa ins Bundesratsrennen
+(06:41) Wer ist Chiesa, und wie stehen seine Wahlchancen?
+(14:16) Nachrichtenübersicht
+(18:21) AfD vor erstem Ministerpräsidentenamt
+(24:04) Vorbehalte gegen Stromabkommen im Ständerat
+(28:23) IKRK-Gipfel zur Stärkung der humanitären Hilfe
+(31:44) Patienten wollen in Forschung einbezogen werden</string>
+					<key>episodeDuration</key>
+					<integer>2445</integer>
+					<key>episodeGUID</key>
+					<string>8ba40113-1d19-3c15-a00a-9e089034d4cd</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/91/51/f5/9151f5c8-97b2-43c1-d728-1850b4311aaf/mza_10466666821884933927.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://download-media.srf.ch/world/audio/Echo_der_Zeit_radio/2026/12/Echo_der_Zeit_radio_AUDI20261207_RS_0047_45cb6037cee449cfbcf6e264af623416.mp3?d=ap&amp;assetId=8ba40113-1d19-3c15-a00a-9e089034d4cd</string>
+					<key>publishedEpoch</key>
+					<real>1796662800.0</real>
+					<key>title</key>
+					<string>SVP schickt neu Marco Chiesa ins Bundesratsrennen</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://www.srf.ch/feed/podcast/sd/28549e81-c453-4671-92ad-cb28796d06a8.xml</string>
+			<key>genres</key>
+			<array>
+				<string>Nachrichten des Tages</string>
+				<string>Podcasts</string>
+				<string>Nachrichten</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/91/51/f5/9151f5c8-97b2-43c1-d728-1850b4311aaf/mza_10466666821884933927.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-09</string>
+			<key>selectedName</key>
+			<string>Echo</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Energy Zurich</string>
+				<key>station_ct</key>
+				<string>Zurich Hit Music Only</string>
+				<key>station_id</key>
+				<string>825</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>EnergyZH  Energy Zürich</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Switzerland – Zürich</string>
+				<key>station_source_genre_id</key>
+				<string>298</string>
+				<key>station_source_row_id</key>
+				<string>825</string>
+				<key>station_url</key>
+				<string>https://energyzuerich.ice.infomaniak.ch/energyzuerich-high.mp3?</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>NZZ</string>
+			<key>collectionId</key>
+			<string>1506761994</string>
+			<key>collectionName</key>
+			<string>NZZ Akzent</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Allen Störungen bei der Wahl am Dienstag zum Trotz: Ulrich Siegmund ist im Landtag von Sachsen-Anhalt zum Ministerpräsidenten gewählt worden - der erste der AfD, deren Landesverband in Sachsen-Anhalt vom Verfassungsschutz als "gesichert rechtsextremistische Bestrebung" eingestuft wird. 
+
+Im ersten Wahlgang erhielt Siegmund 41 der 83 abgegebenen Stimmen, im zweiten Wahlgang 44 und damit die erforderliche Mehrheit. Die AfD-Fraktion hat seit der Landtagswahl im September dieses Jahres 39 Sitze im Landtag, war also auf Stimmen anderer Abgeordneter angewiesen. 
+
+NZZ-Deutschland-Redaktorin begründet den Erfolg Siegmunds bei beiden Wahlen vor allem in einem Charakterzug, der ihn aus ihrer Sicht von anderen Politikern unterscheide: "Siegmunds Herzlichkeit ist keine Rolle, in die er für die Bühne schlüpft. Sie ist sein erster Impuls." Was Siegmund mit seiner rein männlichen Regierung für Sachsen-Anhalt plant und welche Auswirkungen der Erfolg in Sachsen-Anhalt auf die Bundespolitik hat, erzählt Achterberg in dieser Podcastfolge.
+
+Gast: Beatrice Achterberg, NZZ-Redaktorin Deutschland
+Host: Lillybelle Eisele
+
+Redaktion: Dominik Schottner
+
+Beatrice Achterbergs Analyse der Wahl kannst Du [hier bei der NZZ nachlesen](https://www.nzz.ch/deutschland/ulrich-siegmund-ist-der-erste-ministerpraesident-der-afd-ld.10085356).
+
+Du bist unter 30 und willst mehr NZZ? [Dein U30-Abo](https://abo.nzz.ch/m_21019698_1/) für alle digitalen Inhalte der NZZ gibt es für dich besonders günstig.</string>
+					<key>episodeDuration</key>
+					<integer>846</integer>
+					<key>episodeGUID</key>
+					<string>dee4c4f12be6f4ee397c1abe0d3fe5e1</string>
+					<key>episodePageURL</key>
+					<string>https://akzent.podigee.io/1738-trotz-feueralarm-und-brandmauer-erster-afd-ministerprasident-in-sachsen-anhalt</string>
+					<key>image</key>
+					<string>https://images.podigee-cdn.net/0x,sd8-jXDbcwmG6c3ece5EdNqtzhxWAijH825gCOgK9uDs=/https://main.podigee-cdn.net/uploads/u73329/918ffa66-a8d9-4a43-baf4-ee933e0c5c70.jpg</string>
+					<key>link</key>
+					<string>https://audio.podigee-cdn.net/2673209-m-4809d9b00a4d73ce4281c6fdb53e3054.mp3?source=feed</string>
+					<key>publishedEpoch</key>
+					<real>1796755680.0</real>
+					<key>title</key>
+					<string>Trotz Feueralarm und Brandmauer: Die AfD führt erstmals ein deutsches Bundesland</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Der Schweizer Bundesrat Guy Parmelin (SVP) tritt Ende des Jahres zurück. Am Mittwoch (9.12.) wählt das Schweizer Parlament seinen Nachfolger. Eigentlich sollte das geordnet und unspektakulär ablaufen. Doch die Kandidaten Thomas Aeschi und Michael Graber, die die SVP für die Wahl nominierte, sorgten sofort für Kritik aus unterschiedlichen Lagern. Drei Tage vor der Wahl zog dann Kandidat Graber auch noch seine Kandidatur zurück - und mit dem Tessiner Marco Chiesa musste schnell Ersatz gefunden werden. Aus einer typischen Wahl wurde Chaos.
+
+In dieser Folge NZZ Akzent ordnet NZZ-Inlandchefin Christina Neuhaus ein, wie schon früher solche Machtspiele die Schweizer Politik geprägt haben, wie die Chancen für Aeschi und Chiesa stehen und ob die Schweizer Volkspartei (SVP) unbeschadet aus diesem Chaos herauskommt.</string>
+					<key>episodeDuration</key>
+					<integer>1119</integer>
+					<key>episodeGUID</key>
+					<string>59a2b91eb38c26baf0334b91f9804d5c</string>
+					<key>episodePageURL</key>
+					<string>https://akzent.podigee.io/1736-unruhe-vor-der-bundesratswahl-hat-sich-die-svp-verzockt</string>
+					<key>image</key>
+					<string>https://images.podigee-cdn.net/0x,sXbxbLQm9XFEh84WxPoAwMkjnX3NsaK7IgMCNGV1bR8U=/https://main.podigee-cdn.net/uploads/u1466/25f9aca2-4e9c-4d22-babc-ff15d7c7c64c.jpg</string>
+					<key>link</key>
+					<string>https://audio.podigee-cdn.net/2671205-m-625bd17870540585ba4bddab92ea6ed7.mp3?source=feed</string>
+					<key>publishedEpoch</key>
+					<real>1796669146.0</real>
+					<key>title</key>
+					<string>Kandidatenwechsel vor der Bundesratswahl: Hat sich die SVP verzockt?</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Der 72jährige Syrer Jamal al-Sharif ist bis heute einer der bekanntesten Schiedsrichter der arabischen Welt. Während der Herrschaft der Asad-Familie lebte er lange im Exil. Als das Regime 2024 gestürzt wurde, kehrte er in seine Heimat zurück. Und musste sehen, wie sein geliebtes Abbasiden-Stadion, in dem einst seine Karriere so richtig begann, im Krieg zerstört worden war. 
+
+Genau darum geniesst al-Sharif nun nicht seinen Ruhestand, sondern berät das neue Sportministerium dabei, wie es den Fussball im Land wieder stark machen kann - und so auch die Zivilgesellschaft des Landes für die kommenden Generationen aufbauen kann.</string>
+					<key>episodeDuration</key>
+					<integer>1012</integer>
+					<key>episodeGUID</key>
+					<string>e6c57ea1c106cc64a67a791acc9a0f92</string>
+					<key>episodePageURL</key>
+					<string>https://akzent.podigee.io/1735-neue-episode</string>
+					<key>image</key>
+					<string>https://images.podigee-cdn.net/0x,sgl5m9Xfb_ZI3Gc3rdurk9Xe2dE1le0IyjA7yoxCrlZI=/https://main.podigee-cdn.net/uploads/u1466/38d0b92c-e4ff-456b-b093-3b6384933ccc.jpg</string>
+					<key>link</key>
+					<string>https://audio.podigee-cdn.net/2669342-m-d0bfbc6cac472551d12c37167fbcf27f.mp3?source=feed</string>
+					<key>publishedEpoch</key>
+					<real>1796607000.0</real>
+					<key>title</key>
+					<string>Fussball statt Panzer: Wie der berühmteste syrische Schiedsrichter seinem Land den Sport zurückgeben will</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://akzent.podigee.io/feed/mp3</string>
+			<key>genres</key>
+			<array>
+				<string>Politik</string>
+				<string>Podcasts</string>
+				<string>Nachrichten</string>
+				<string>Gesellschaft und Kultur</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/97/90/82/97908287-3f41-5945-70a1-6dd1fb7fbd79/mza_12943249892421120015.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-07</string>
+			<key>selectedName</key>
+			<string>Akzent</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Rouge Zen</string>
+				<key>station_ct</key>
+				<string>Relaxing music</string>
+				<key>station_id</key>
+				<string>839</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>RougeZen  Rouge Zen</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Switzerland – National</string>
+				<key>station_source_genre_id</key>
+				<string>76</string>
+				<key>station_source_row_id</key>
+				<string>839</string>
+				<key>station_url</key>
+				<string>https://webradio0007.ice.infomaniak.ch/webradio0007-128.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>RTS - Radio Télévision Suisse</string>
+			<key>collectionId</key>
+			<string>1506020866</string>
+			<key>collectionName</key>
+			<string>Le Point J ‐ RTS</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string> Le 29 novembre, le peuple suisse a rejeté le financement de la 13e rente AVS par la TVA. Deux jours plus tard, le Conseil national valide l’idée d’un relèvement de la TVA destiné à l’armée. Pourquoi cet impôt est-il tout le temps convoqué quand il manque des milliards dans les caisses fédérales? Pourquoi est-il taxé d’anti-social par la gauche? Et d’où vient-il? Matthieu Leimgruber, professeur d’histoire à l’Université de Zurich, partage son analyse.
+
+Journaliste : Anne-Julie Ruz
+Réalisation : Igor Imhof
+
+Nous écrire ou nous proposer des questions: +41 79 134 34 70 ou pointj@rts.ch    Hébergé par Audiomeans. Visitez  audiomeans.fr/politique-de-confidentialite  pour plus d'informations. </string>
+					<key>episodeDuration</key>
+					<integer>679</integer>
+					<key>episodeGUID</key>
+					<string>29443139</string>
+					<key>episodePageURL</key>
+					<string>https://www.rts.ch/audio-podcast/2026/audio/pourquoi-la-tva-revient-toujours-sur-la-table-29443139.html</string>
+					<key>image</key>
+					<string>https://static.audiomeans.fr/img/episode/04fd0409-e6fa-4ecb-af26-6e897f64b8bd.jpg</string>
+					<key>link</key>
+					<string>https://audio.audiomeans.fr/file/xZoVUYNdSH/98348eaa-e13a-451b-94f7-ee4ae4328d08.mp3?_=1796833363&amp;ps=34cc7531-2703-4869-801a-1ec6808f9788</string>
+					<key>publishedEpoch</key>
+					<real>1796832000.0</real>
+					<key>title</key>
+					<string>Pourquoi la TVA revient toujours sur la table?</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string> 41 personnes sont décédées suite à l’incendie du Constellation à Crans-Montana. La moitié était mineure. A quelques jours de la date anniversaire, comment gérer le deuil et la perspective du Nouvel An pour leurs proches adolescent·es ou jeunes adultes ? Alexandra Spiess, thérapeute de famille à la fondation As’trame, spécialisée dans le deuil, partage son expérience dans le Point J.
+
+Journaliste : Caroline Stevan
+Réalisation : Luana Biadici
+
+Ressources : https://www.astrame.ch/ 
+Numéro d’appel et WhatsApp dédié aux jeunes : 147. Sites web : ciao.ch, ontecoute.ch et 147.ch
+
+Lien vers la musique de Neyrod : https://open.spotify.com/intl-fr/artist/7mveDrKgFyUSfL3KPLjbdf    Hébergé par Audiomeans. Visitez  audiomeans.fr/politique-de-confidentialite  pour plus d'informations. </string>
+					<key>episodeDuration</key>
+					<integer>1155</integer>
+					<key>episodeGUID</key>
+					<string>29441593</string>
+					<key>episodePageURL</key>
+					<string>https://www.rts.ch/audio-podcast/2026/audio/crans-montana-comment-on-gere-le-deuil-un-an-apres-29441593.html</string>
+					<key>image</key>
+					<string>https://static.audiomeans.fr/img/episode/2321c74c-3e48-449c-b25c-8acf0dd4c952.jpg</string>
+					<key>link</key>
+					<string>https://audio.audiomeans.fr/file/xZoVUYNdSH/9e6845d5-1779-4887-ba03-de6dca10da39.mp3?_=1796746059&amp;ps=34cc7531-2703-4869-801a-1ec6808f9788</string>
+					<key>publishedEpoch</key>
+					<real>1796745600.0</real>
+					<key>title</key>
+					<string>Crans-Montana : comment on gère le deuil un an après ?</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string> En Israël, Gadi Eisenkot vient d’annoncer avoir réussi à former un gouvernement de coalition, moins de trois heures avant l'échéance de dimanche 6 décembre minuit. Cette avancée marque-t-elle la fin de l’ère Netanyahu, au pouvoir depuis 19 ans ? Selon Bethsabée Salem, l’une des correspondantes de la RTS à Tel-Aviv, la page semble en train de se tourner mais les tractations se poursuivent en coulisses et pourraient encore amener des surprises. 
+
+Journaliste : Caroline Stevan
+Réalisation : Jonah Dubois
+Nous écrire ou nous proposer des questions: +41 79 134 34 70 ou pointj@rts.ch    Hébergé par Audiomeans. Visitez  audiomeans.fr/politique-de-confidentialite  pour plus d'informations. </string>
+					<key>episodeDuration</key>
+					<integer>732</integer>
+					<key>episodeGUID</key>
+					<string>29440203</string>
+					<key>episodePageURL</key>
+					<string>https://www.rts.ch/audio-podcast/2026/audio/benyamin-netanyahou-est-il-fini-29440203.html</string>
+					<key>image</key>
+					<string>https://static.audiomeans.fr/img/episode/a2417006-1a08-491a-83c0-14f5aef4962c.jpg</string>
+					<key>link</key>
+					<string>https://audio.audiomeans.fr/file/xZoVUYNdSH/00336dcc-a53d-4e69-b336-4be88bfcb504.mp3?_=1796659662&amp;ps=34cc7531-2703-4869-801a-1ec6808f9788</string>
+					<key>publishedEpoch</key>
+					<real>1796659200.0</real>
+					<key>title</key>
+					<string>Benjamin Netanyahu est-il fini ?</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.audiomeans.fr/feed/34cc7531-2703-4869-801a-1ec6808f9788.xml</string>
+			<key>genres</key>
+			<array>
+				<string>Nachrichten</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d8/9f/e5/d89fe52e-93c0-fd93-f2a2-3a45f2aaeae2/mza_5983613787579578726.png/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-08</string>
+			<key>selectedName</key>
+			<string>Point J</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio 1</string>
+				<key>station_ct</key>
+				<string>Zurich radio &amp; news</string>
+				<key>station_id</key>
+				<string>3462</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Radio 1</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Switzerland – Zürich</string>
+				<key>station_source_genre_id</key>
+				<string>298</string>
+				<key>station_source_row_id</key>
+				<string>3462</string>
+				<key>station_url</key>
+				<string>https://stream.radio1.ch/128k</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio Swiss Classic</string>
+				<key>station_ct</key>
+				<string>Swiss classical music</string>
+				<key>station_id</key>
+				<string>830</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Classic   Radio Swiss Classic</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Switzerland – National</string>
+				<key>station_source_genre_id</key>
+				<string>76</string>
+				<key>station_source_row_id</key>
+				<string>830</string>
+				<key>station_url</key>
+				<string>https://livestreaming-node-1.srg-ssr.ch/srgssr/rsc_de/aac/96</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>NRJ Léman</string>
+				<key>station_ct</key>
+				<string>Geneva hit music</string>
+				<key>station_id</key>
+				<string>850</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>NRJ       Léman</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Switzerland – Région lémanique</string>
+				<key>station_source_genre_id</key>
+				<string>295</string>
+				<key>station_source_row_id</key>
+				<string>850</string>
+				<key>station_url</key>
+				<string>https://streaming.nrjaudio.fm/ousg39m4z85f</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

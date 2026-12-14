@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>CA</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>CJAD 800 AM</string>
+				<key>station_ct</key>
+				<string>Montréal - News, Talk</string>
+				<key>station_id</key>
+				<string>4939</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>CJAD 800 AM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Canada ATL</string>
+				<key>station_source_genre_id</key>
+				<string>143</string>
+				<key>station_source_row_id</key>
+				<string>4939</string>
+				<key>station_url</key>
+				<string>http://playerservices.streamtheworld.com/api/livestream-redirect/CJADAM.MP3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Scicomm Media</string>
+			<key>collectionId</key>
+			<string>1545953110</string>
+			<key>collectionName</key>
+			<string>Huberman Lab</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Dr. Paul Conti, MD, is a board-certified psychiatrist and an expert in how to improve mental health and increase your sense of agency and wellbeing. He is also an expert in trauma treatment. We discuss practical tools you can use to gain insight into your natural strengths and to make better life choices on your own behalf. We explore how these tools can help overcome low motivation, intrusive thoughts and self-destructive bad habits. We also discuss how to balance internal reflection and external action to ensure you move your life forward in the right directions.Thank you to our sponsorsAG1: https://drinkag1.com/hubermanHelix Sleep: https://helixsleep.com/hubermanBetterHelp: https://betterhelp.com/hubermanFunction: https://functionhealth.com/hubermanRorra: https://rorra.com/hubermanTimestamps(00:00:00) Paul Conti(00:02:51) Self View; Tool: What's Going Right?; State Dependence(00:10:03) Sponsors: Helix Sleep &amp; BetterHelp(00:12:44) Tool: Compassionate Curiosity; Falseness; Social Media(00:21:00) Doing vs Thinking; Self-Reflection(00:29:55) External vs Internal Processing, Balance(00:40:42) Sponsor: AG1(00:42:26) Quiet vs Verbal; Questions to Learn About Self(00:53:17) Examined Life &amp; Reflection; Changing Unwanted Behavior(01:02:54) Making Positive Changes, Problem Solving(01:07:26) Sponsor: Function(01:09:03) Behavior Pattern Insight &amp; Reclaiming Agency(01:17:06) Agency &amp; Control; Getting in Your Own Way(01:22:49) Trauma, Living Intentionally; Internal Turmoil(01:29:08) Intrusive Thoughts, Tool: Self Talk Awareness; Dreams(01:34:10) Sponsor: Rorra(01:35:23) Trauma &amp; Emotions; Healing Childhood Trauma(01:43:32) Photographs, Positive Climate for the Mind; Spirituality, Good &amp; Evil(01:52:53) Happiness &amp; Expectations; Death, Living a Good Life(02:03:10) Book Writing; Acknowledgements(02:07:25) Zero-Cost Support, YouTube, Spotify &amp; Apple Follow, Reviews &amp; Feedback, Sponsors, Protocols Book, Social Media, Neural Network NewsletterDisclaimer &amp; DisclosuresLearn more about your ad choices. Visit megaphone.fm/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>7817</integer>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/SCIM9301011958.mp3?updated=1777872876</string>
+					<key>publishedEpoch</key>
+					<real>1777881600.0</real>
+					<key>title</key>
+					<string>Tools to Bolster Your Mental Health &amp; Confidence | Dr. Paul Conti</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>In this Huberman Lab Essentials episode, I explain how the body senses and uses sugar, and why understanding those mechanisms can help reduce sugar cravings. I discuss different types of sugar and how they are processed by pathways in the gut and the brain to shape appetite and the desire for specific foods. I also share many science-based tools to help curb sugar cravings and support healthy blood sugar regulation.Read the show notes at hubermanlab.com.Thank you to our sponsorsAG1: https://drinkag1.com/hubermanLingo: https://hellolingo.com/hubermanLMNT: https://drinklmnt.com/hubermanTimestamps(00:00:00) Sugar(00:00:37) Hunger, Hormones &amp; Blood Glucose(00:03:03) Fructose vs Glucose, Controlling Hunger(00:06:30) Sponsor: AG1(00:07:54) Brain Circuits: Sweet Taste &amp; Nutritive Pathways(00:10:51) Sweet Taste &amp; Dopamine(00:13:22) Gut &amp; Blood Glucose; Tool: Sugar Cravings &amp; Hidden Sugars(00:15:44) Sponsor: Lingo(00:16:53) Glycemic Index, Tool: Food Choices, Fiber &amp; Sugar Intake(00:20:55) Glutamine Supplementation, Leaky Gut &amp; Sugar Cravings(00:23:17) Tool: Lemon Juice to Blunt Blood Glucose(00:26:44) Sponsor: LMNT(00:28:16) Tool: Reduce Blood Sugar Cravings with Cinnamon(00:29:10) Berberine &amp; Potent Molecules to Regulate Blood Glucose(00:30:52) Tool: Quality Sleep &amp; Sugar CravingsDisclaimer &amp; DisclosuresLearn more about your ad choices. Visit megaphone.fm/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>2038</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/996cb320-444e-11f1-9918-8b74615a3b82/image/c939ff80ce31857dd7c3855498b342f4.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/SCIM2821501065.mp3?updated=1777524623</string>
+					<key>publishedEpoch</key>
+					<real>1777536000.0</real>
+					<key>title</key>
+					<string>Essentials: Control Sugar Cravings &amp; Metabolism with Science-Based Tools</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Scott Galloway is a professor of marketing at New York University's Stern School of Business. We discuss masculine roles and obligations of past, present and future. We explore which are timeless and which are changing, and positive steps boys and men can take to create meaning and stability in their lives. We cover work, finances, health and relationships to build a grounded, purposeful life. We also discuss tech, social media, alcohol, cannabis and porn. Throughout, we emphasize specific daily practices for building mental, physical and economic resilience, compassion for others, and for navigating key life decisions in every realm.Thank you to our sponsorsAG1: https://drinkag1.com/hubermanDavid: https://davidprotein.com/hubermanWealthfront*: https://wealthfront.com/hubermanFunction: https://functionhealth.com/hubermanLMNT: https://drinklmnt.com/hubermanTimestamps(00:00:00) Scott Galloway(00:02:45) Mentoring Young Men(00:06:16) Positive Masculinity Defined(00:13:37) Sponsors: David &amp; Wealthfront(00:16:33) Men &amp; Goals, Role Models, Technology; Relationships(00:26:34) Elon Musk; Big Tech(00:31:53) Varying Role Models, Flaws; Criticism, Big Tech &amp; Incendiary Content(00:43:33) Sponsor: AG1(00:44:57) Fear, Dating &amp; Rejection, Relationship Dynamics(00:53:39) Social Media Impacts on Kids; Regulation(01:06:03) Phone, Dopamine &amp; Pseudo-OCD; Solutions(01:14:03) Sponsor: Function(01:15:14) Naval Academy &amp; Lifestyle Protocols, Mandatory National Service(01:23:08) Alcohol Phones &amp; Professional Considerations(01:33:43) Drinking Age; Cannabis, THC(01:37:16) Sponsor: LMNT(01:38:36) Cannabis; Porn, Addiction(01:46:14) Anger; Testosterone; Aspirational Masculinity, Toxic Femininity(01:56:25) Advocating for Young Men, Economic Opportunity, Gerontocracy(02:04:43) Generation Gaps, Retirement, "Vampire" Generation(02:10:30) Bet on Unremarkable, Universities &amp; Vocations; Gerontocracy(02:18:48) Aging; Paying it Forward &amp; Male Mentorship(02:25:33) Seeking Mentors, Young Men; Acknowledgments(02:33:13) Zero-Cost Support, YouTube, Spotify &amp; Apple Follow, Reviews &amp; Feedback, Sponsors, Protocols Book, Social Media, Neural Network Newsletter*This experience may not be representative of other Wealthfront clients, and there is no guarantee of future performance or success. Experiences will vary. Andrew Huberman receives cash compensation from Wealthfront Brokerage for paid testimonials in his podcast, creating a conflict of interest. The Cash Account, which is not a deposit account, is offered by Wealthfront Brokerage LLC, member FINRA/SIPC.  Wealthfront Brokerage is not a bank. The base APY is 3.30% on cash deposits as of January 30, 2026, is representative, subject to change, and requires no minimum. If eligible for the overall boosted rate of 4.05% offered in connection with this promo, your boosted rate is also subject to change if the base rate decreases during the 3 month promo period. Additional terms and conditions apply, which can be found on Wealthfront.com/Huberman.  Funds in the Cash Account are swept to program banks, where it earns the variable APY. Same-day withdrawal or instant payment transfers may be limited by destination institutions, daily transaction caps, and by participating entities such as Wells Fargo, the RTP® Network, and FedNow® Service. New Cash Account deposits are subject to a 2-4 day holding period before becoming available for transfer. Investment advisory services are provided by Wealthfront Advisers LLC, an SEC-registered investment adviser. Securities investments: not bank deposits, bank-guaranteed or FDIC-insured, and may lose value.Disclaimer &amp; DisclosuresLearn more about your ad choices. Visit megaphone.fm/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>9366</integer>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/SCIM7501986841.mp3?updated=1777260985</string>
+					<key>publishedEpoch</key>
+					<real>1777276800.0</real>
+					<key>title</key>
+					<string>Male Roles, Obligations and Options for Building a Fulfilling Life | Scott Galloway</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.megaphone.fm/hubermanlab</string>
+			<key>genres</key>
+			<array>
+				<string>Health &amp; Fitness</string>
+				<string>Podcasts</string>
+				<string>Science</string>
+				<string>Life Sciences</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9a/d3/19/9ad31912-0b5a-a16e-2d7c-9fd074698b9c/mza_8994222203629500925.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-30</string>
+			<key>selectedName</key>
+			<string>Huberman Lab</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>CBC Radio 1 HF</string>
+				<key>station_ct</key>
+				<string>Halifax</string>
+				<key>station_id</key>
+				<string>4833</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>CBC Radio 1 HF</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Canada ATL</string>
+				<key>station_source_genre_id</key>
+				<string>143</string>
+				<key>station_source_row_id</key>
+				<string>4833</string>
+				<key>station_url</key>
+				<string>https://cbcradiolive.akamaized.net/hls/live/2040987/ES_R1AHF/master.m3u8</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>CHFI 98.1 FM</string>
+				<key>station_ct</key>
+				<string>Toronto - AC</string>
+				<key>station_id</key>
+				<string>5585</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>CHFI 98.1 FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Canada ON</string>
+				<key>station_source_genre_id</key>
+				<string>67</string>
+				<key>station_source_row_id</key>
+				<string>5585</string>
+				<key>station_url</key>
+				<string>https://rogers-hls.leanstream.co/rogers/tor981.stream/playlist.m3u8?</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>CFAX 1070 AM</string>
+				<key>station_ct</key>
+				<string>Victoria - News, Talk</string>
+				<key>station_id</key>
+				<string>6609</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>CFAX 1070 AM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Canada BC</string>
+				<key>station_source_genre_id</key>
+				<string>141</string>
+				<key>station_source_row_id</key>
+				<string>6609</string>
+				<key>station_url</key>
+				<string>https://playerservices.streamtheworld.com/api/livestream-redirect/CFAXAMAAC_SC.aac</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>CFTR 680 AM</string>
+				<key>station_ct</key>
+				<string>Toronto - News</string>
+				<key>station_id</key>
+				<string>5802</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>CFTR 680 AM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Canada ON</string>
+				<key>station_source_genre_id</key>
+				<string>67</string>
+				<key>station_source_row_id</key>
+				<string>5802</string>
+				<key>station_url</key>
+				<string>https://rogers-hls.leanstream.co/rogers/tor680.stream/playlist.m3u8?</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Joe Rogan</string>
+			<key>collectionId</key>
+			<string>360084272</string>
+			<key>collectionName</key>
+			<string>The Joe Rogan Experience</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Shane Gillis is the co-host of “Matt and Shane’s Secret Podcast,” a creator and star of Netflix’s comedy series “Tires,” and one half of the sketch comedy duo “Gilly and Keeves.” His most recent special, “Beautiful Dogs,” is streaming on Netflix.www.netflix.com/title/81635847https://www.youtube.com/@MSsecretpodwww.youtube.com/@GillyandKeeveswww.shanemgillis.comMark Normand is the co-host of “Tuesdays with Stories!” and “We Might Be Drunk” podcasts. His new special, “None Too Pleased,” is streaming on Netflix.www.netflix.com/title/82155387www.youtube.com/@TuesdayswithStorieswww.youtube.com/@WeMightBeDrunkPodwww.youtube.com/@marknormandwww.marknormandcomedy.comAri Shaffir is the host of the “You Be Trippin’” podcast. His seven-episode live storytelling series, “The End,” is available now from YMH Studios.https://theend.ymhstudios.comwww.youtube.com/@youbetrippinpodwww.youtube.com/@arishaffirwww.arishaffir.comLearn more about your ad choices. Visit podcastchoices.com/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>12206</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/ae65c5d0-450e-11f1-9052-470cd9d9bdf0/image/dd575cf33376ac916a6e7e2d290d758a.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/GLT1105574712.mp3?updated=1777655527</string>
+					<key>publishedEpoch</key>
+					<real>1777654800.0</real>
+					<key>title</key>
+					<string>#2493 - Protect Our Parks 16</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Ari Shaffir is a comedian, writer, and host of “You Be Trippin’.” His seven-episode live storytelling series, “The End,” is available now from YMH Studios.https://theend.ymhstudios.comwww.youtube.com/@youbetrippinpodwww.youtube.com/@arishaffirwww.arishaffir.comPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.Get a free welcome kit with your first subscription of AG1 at drinkag1.com/joeroganLearn more about your ad choices. Visit podcastchoices.com/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>9665</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/4ecd300a-443b-11f1-bc0d-0febb072d159/image/c4e5cfb867116b00ae3305b8d944b6c3.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/GLT1035374307.mp3?updated=1777566754</string>
+					<key>publishedEpoch</key>
+					<real>1777568400.0</real>
+					<key>title</key>
+					<string>#2492 - Ari Shaffir</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Brian Simpson is a comedian, writer, host of the “Bottom of the Barrel” comedy show at The Comedy Mothership, and his own podcast, “BS with Brian Simpson.” His most recent special, “Live from The Comedy Mothership,” is streaming on Netflix.www.netflix.com/title/81684893www.youtube.com/@bswithbriansimpsonwww.briansimpsoncomedy.comPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.Visit https://ketone.com/Rogan for 30% OFF, or find Ketone-IQ at Target nationwide.Learn more about your ad choices. Visit podcastchoices.com/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>9470</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/ada2b96e-436a-11f1-be06-7ff08097d2d1/image/6a5cbaf722d0e31ca328d2f0d6d93d14.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/GLT8544541239.mp3?updated=1777480862</string>
+					<key>publishedEpoch</key>
+					<real>1777482000.0</real>
+					<key>title</key>
+					<string>#2491 - Brian Simpson</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.megaphone.fm/GLT1412515089</string>
+			<key>genres</key>
+			<array>
+				<string>Comedy</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d8/67/8f/d8678f67-ec2b-f9a7-b057-5397a2fea77e/mza_11180070932421401344.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-01</string>
+			<key>selectedName</key>
+			<string>The Joe Rogan Experience</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>CIGM 93.5 FM</string>
+				<key>station_ct</key>
+				<string>Sudbury - Top 40</string>
+				<key>station_id</key>
+				<string>6603</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>CIGM 93.5 FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Canada ON</string>
+				<key>station_source_genre_id</key>
+				<string>67</string>
+				<key>station_source_row_id</key>
+				<string>6603</string>
+				<key>station_url</key>
+				<string>http://newcap.leanstream.co/CIGMFM</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Team Coco &amp; Earwolf</string>
+			<key>collectionId</key>
+			<string>1438054347</string>
+			<key>collectionName</key>
+			<string>Conan O’Brien Needs A Friend</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Actor and comedian Zach Galifianakis feels Zach Galifianakis about being Conan O’Brien’s friend.       Zach sits down with Conan once more to discuss his early days as a busboy at a strip joint, why it’s so important for comics to take on the powerful, and pouring his passion for gardening into his new show This Is a Gardening Show.     For Conan videos, tour dates and more visit  TeamCoco.com .  Got a question for Conan? Call our voicemail: (669) 587-2847.   Get access to all the podcasts you love, music channels and radio shows with the SiriusXM App! Get 3 months free using this show link:  https://siriusxm.com/conan .     Hosted by Simplecast, an AdsWizz company. See  pcm.adswizz.com  for information about our collection and use of personal data for advertising.</string>
+					<key>episodeDuration</key>
+					<integer>3826</integer>
+					<key>link</key>
+					<string>https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/deb9e22c-9759-4738-ad58-48fc5fe4333d/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&amp;awEpisodeId=deb9e22c-9759-4738-ad58-48fc5fe4333d&amp;feed=dHoohVNH</string>
+					<key>publishedEpoch</key>
+					<real>1777867500.0</real>
+					<key>title</key>
+					<string>Zach Galifianakis Returns Again</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Conan talks to Phillip from Colonial Williamsburg about relic hunting for lost treasures (and sometimes live hand grenades) and why you should always fill in your holes after a search.        Wanna get a chance to talk to Conan? Submit here:   teamcoco.com/apply     Get access to all the podcasts you love, music channels and radio shows with the SiriusXM App! Get 3 months free using this show link:  https://siriusxm.com/conan .     Hosted by Simplecast, an AdsWizz company. See  pcm.adswizz.com  for information about our collection and use of personal data for advertising.</string>
+					<key>episodeDuration</key>
+					<integer>1302</integer>
+					<key>link</key>
+					<string>https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/3367bae0-e383-4365-9258-0f787babf644/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&amp;awEpisodeId=3367bae0-e383-4365-9258-0f787babf644&amp;feed=dHoohVNH</string>
+					<key>publishedEpoch</key>
+					<real>1777521900.0</real>
+					<key>title</key>
+					<string>Cover Your Hole</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Actor and comedian Ike Barinholtz feels bullish about being Conan O’Brien’s friend.     Ike sits down with Conan to discuss his game show victories, how the comedy scene in Amsterdam taught him to perform for the masses, the inspiration for his character Sal Saperstein in  The Studio , and his new podcast  Funny You Ask . Later, David Melmed follows up with the team about the dos and dont’s of podcast-related tax write-offs.     For Conan videos, tour dates and more visit  TeamCoco.com .  Got a question for Conan? Call our voicemail: (669) 587-2847.   Get access to all the podcasts you love, music channels and radio shows with the SiriusXM App! Get 3 months free using this show link:  https://siriusxm.com/conan .     Hosted by Simplecast, an AdsWizz company. See  pcm.adswizz.com  for information about our collection and use of personal data for advertising.</string>
+					<key>episodeDuration</key>
+					<integer>4098</integer>
+					<key>link</key>
+					<string>https://pdrl.fm/f3efd0/dts.podtrac.com/redirect.mp3/arttrk.com/p/ST44R/claritaspod.com/measure/stitcher.simplecastaudio.com/c945bd13-c7f3-4f22-95b5-4bf98e12b21f/episodes/40bdca82-4e79-4fe3-9930-9f645766aa99/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=c945bd13-c7f3-4f22-95b5-4bf98e12b21f&amp;awEpisodeId=40bdca82-4e79-4fe3-9930-9f645766aa99&amp;feed=dHoohVNH</string>
+					<key>publishedEpoch</key>
+					<real>1777262700.0</real>
+					<key>title</key>
+					<string>Ike Barinholtz</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.simplecast.com/dHoohVNH</string>
+			<key>genres</key>
+			<array>
+				<string>Comedy</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c6/02/8a/c6028ab7-bffd-db83-53e4-34a4ea9bef21/mza_16944101310108746053.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-10</string>
+			<key>selectedName</key>
+			<string>Conan O’Brien Needs A Friend</string>
+		</dict>
+	</array>
+</dict>
+</plist>

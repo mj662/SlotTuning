@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>BR</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>JP FM Avaré 102.1</string>
+				<key>station_ct</key>
+				<string>SP - Pop/Top 40</string>
+				<key>station_id</key>
+				<string>6434</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>JP FM Avaré 102.1</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Brazil</string>
+				<key>station_source_genre_id</key>
+				<string>1</string>
+				<key>station_source_row_id</key>
+				<string>6434</string>
+				<key>station_url</key>
+				<string>https://ice.fabricahost.com.br/jovempanavare</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Déia Freitas</string>
+			<key>collectionId</key>
+			<string>1498261768</string>
+			<key>collectionName</key>
+			<string>Não Inviabilize</string>
+			<key>episodes</key>
+			<array/>
+			<key>feedUrl</key>
+			<string>https://anchor.fm/s/44064584/podcast/rss</string>
+			<key>genres</key>
+			<array>
+				<string>Ficção cômica</string>
+				<string>Podcasts</string>
+				<string>Ficção</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/75/d3/76/75d376e6-3695-afe6-e1e7-722094849d7d/mza_13789298122083723167.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-30</string>
+			<key>selectedName</key>
+			<string>Não Inviabilize</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Hunter.FM 80s</string>
+				<key>station_ct</key>
+				<string>Online - 80s Hits</string>
+				<key>station_id</key>
+				<string>6483</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Hunter.FM 80s</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Brazil</string>
+				<key>station_source_genre_id</key>
+				<string>1</string>
+				<key>station_source_row_id</key>
+				<string>6483</string>
+				<key>station_url</key>
+				<string>https://live.hunter.fm/80s_high</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>JP News Londrina 104.5</string>
+				<key>station_ct</key>
+				<string>PR -News</string>
+				<key>station_id</key>
+				<string>6387</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>JP News Londrina 104.5</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Brazil</string>
+				<key>station_source_genre_id</key>
+				<string>1</string>
+				<key>station_source_row_id</key>
+				<string>6387</string>
+				<key>station_url</key>
+				<string>https://play.wisestream.io/pannewslondrina</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>BBC World Service</string>
+				<key>station_ct</key>
+				<string>BBC</string>
+				<key>station_id</key>
+				<string>466</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>BBC      World Service</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>UK National</string>
+				<key>station_source_genre_id</key>
+				<string>103</string>
+				<key>station_source_row_id</key>
+				<string>466</string>
+				<key>station_url</key>
+				<string>http://wsdownload.bbc.co.uk/worldservice/meta/live/shoutcast/mp3/eieuk.pls</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>92.5 Rádio CBN</string>
+				<key>station_ct</key>
+				<string>Rio de Janeiro</string>
+				<key>station_id</key>
+				<string>5366</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>92.5 Rádio CBN</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Brazil</string>
+				<key>station_source_genre_id</key>
+				<string>1</string>
+				<key>station_source_row_id</key>
+				<string>5366</string>
+				<key>station_url</key>
+				<string>https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_RJ_ADP.m3u8</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Junior Rostirola</string>
+			<key>collectionId</key>
+			<string>1715521195</string>
+			<key>collectionName</key>
+			<string>Café Com Deus Pai | Podcast oficial</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>VEJA PELA FÉA visão sempre será maior para aqueles que olham pela ótica de Deus.2 CORÍNTIOS 5.7Neste podcast, que é um dos mais ouvidos do mundo, Junior traz mensagens que irão tocar sua alma e fortalecer sua fé, ajudando a vencer os desafios da vida através de um relacionamento íntimo e profundo com Deus Pai.Confira a agenda do autor em: ⁠juniorrostirola.com ⁠Conheça a coleção completa no Brasil: ⁠cafecomdeuspai.com ⁠Utilize o cupom PODCAST no site oficial e garanta desconto exclusivo!Garanta o seu no exterior: ⁠lp.cafecomdeuspai.com/amz-paisesLearn more about your ad choices. Visit megaphone.fm/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>264</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/8500eb84-45b8-11f1-93ab-a3cfeaed99de/image/b8331937ab1cc36f2768b6353742be7d.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/ZIONCOMERCIODELIVROSOUTROSLTDA3055455133.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777694400.0</real>
+					<key>title</key>
+					<string>Café com Deus Pai | 02 de maio</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>DIAS COMUNSO extraordinário de Deus pode se revelar nos detalhes da vida.EFÉSIOS 2.10Neste podcast, que é um dos mais ouvidos do mundo, Junior traz mensagens que irão tocar sua alma e fortalecer sua fé, ajudando a vencer os desafios da vida através de um relacionamento íntimo e profundo com Deus Pai.Confira a agenda do autor em: ⁠juniorrostirola.com ⁠Conheça a coleção completa no Brasil: ⁠cafecomdeuspai.com ⁠Utilize o cupom PODCAST no site oficial e garanta desconto exclusivo!Garanta o seu no exterior: ⁠lp.cafecomdeuspai.com/amz-paisesLearn more about your ad choices. Visit megaphone.fm/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>422</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/3c48e680-451d-11f1-bd31-57b58c654845/image/b75944178dda2097a0bb2a03e0c9f78b.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/ZIONCOMERCIODELIVROSOUTROSLTDA1834971095.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777612680.0</real>
+					<key>title</key>
+					<string>Café com Deus Pai | 01 de maio</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>AMOR EM AÇÃOReciprocidade não deve ser a condição do amor. Simplesmente ame!LUCAS 10.33Neste podcast, que é um dos mais ouvidos do mundo, Junior traz mensagens que irão tocar sua alma e fortalecer sua fé, ajudando a vencer os desafios da vida através de um relacionamento íntimo e profundo com Deus Pai.Confira a agenda do autor em: ⁠juniorrostirola.com ⁠Conheça a coleção completa no Brasil: ⁠cafecomdeuspai.com ⁠Utilize o cupom PODCAST no site oficial e garanta desconto exclusivo!Garanta o seu no exterior: ⁠lp.cafecomdeuspai.com/amz-paisesLearn more about your ad choices. Visit megaphone.fm/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>209</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/b6cf0100-43fb-11f1-8068-03821d8834ab/image/e93c0c76aaa28cb517762b0730a87c1d.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/ZIONCOMERCIODELIVROSOUTROSLTDA1648702219.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777608600.0</real>
+					<key>title</key>
+					<string>Café com Deus Pai | Bem-vindo maio</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.megaphone.fm/ZIONCOMERCIODELIVROSOUTROSLTDA2312146188</string>
+			<key>genres</key>
+			<array>
+				<string>Religião e espiritualidade</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c8/6f/65/c86f6539-6362-4581-b44c-49afe8ed9263/mza_10814374570282812992.jpeg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-01</string>
+			<key>selectedName</key>
+			<string>Café Com Deus Pai | Podcast oficial</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>JP Classic Pan Sorocaba 105.9</string>
+				<key>station_ct</key>
+				<string>SP - Classic Hits</string>
+				<key>station_id</key>
+				<string>6469</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>JP Classic Pan Sorocaba 105.9</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Brazil</string>
+				<key>station_source_genre_id</key>
+				<string>1</string>
+				<key>station_source_row_id</key>
+				<string>6469</string>
+				<key>station_url</key>
+				<string>https://stm14.xcast.com.br:10338/stream</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>tns</string>
+			<key>collectionId</key>
+			<string>1728539426</string>
+			<key>collectionName</key>
+			<string>the news</string>
+			<key>episodes</key>
+			<array/>
+			<key>feedUrl</key>
+			<string>https://anchor.fm/s/e80cf13c/podcast/rss</string>
+			<key>genres</key>
+			<array>
+				<string>Notícias diárias</string>
+				<string>Podcasts</string>
+				<string>Notícias</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3b/0e/04/3b0e0419-97cb-e1a7-31a5-590626e84757/mza_15817934406797407768.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-01</string>
+			<key>selectedName</key>
+			<string>the news</string>
+		</dict>
+	</array>
+</dict>
+</plist>

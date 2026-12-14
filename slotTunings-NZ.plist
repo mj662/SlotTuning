@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>NZ</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>The Wireless 90.4FM</string>
+				<key>station_ct</key>
+				<string>Mangawhai, Northland – nostalgic music</string>
+				<key>station_id</key>
+				<string>7239</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Wireless  90.4 FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>New Zealand – Northland</string>
+				<key>station_source_genre_id</key>
+				<string>184</string>
+				<key>station_source_row_id</key>
+				<string>7239</string>
+				<key>station_url</key>
+				<string>https://thewireless.radioca.st/stream</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Heads 106.4 FM</string>
+				<key>station_ct</key>
+				<string>Mangahai - Community</string>
+				<key>station_id</key>
+				<string>5799</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Heads FM  106.4</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>New Zealand – Northland</string>
+				<key>station_source_genre_id</key>
+				<string>184</string>
+				<key>station_source_row_id</key>
+				<string>5799</string>
+				<key>station_url</key>
+				<string>https://headsfm.radioca.st/stream</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>RNZ Concert</string>
+				<key>station_ct</key>
+				<string>National - Classical</string>
+				<key>station_id</key>
+				<string>6081</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Concert   RNZ</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>New Zealand</string>
+				<key>station_source_genre_id</key>
+				<string>77</string>
+				<key>station_source_row_id</key>
+				<string>6081</string>
+				<key>station_url</key>
+				<string>http://radionz-ice.streamguys.com/Concert_aac128</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>RNZ National</string>
+				<key>station_ct</key>
+				<string>National - News, Talk</string>
+				<key>station_id</key>
+				<string>6079</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>RNZ National</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>New Zealand</string>
+				<key>station_source_genre_id</key>
+				<string>77</string>
+				<key>station_source_row_id</key>
+				<string>6079</string>
+				<key>station_url</key>
+				<string>http://radionz-ice.streamguys.com/national.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Newstalk ZB CHC</string>
+				<key>station_ct</key>
+				<string>Christchurch - News</string>
+				<key>station_id</key>
+				<string>6337</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Newstalk ZB CHC</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>New Zealand</string>
+				<key>station_source_genre_id</key>
+				<string>77</string>
+				<key>station_source_row_id</key>
+				<string>6337</string>
+				<key>station_url</key>
+				<string>https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_01AAC.m3u8?aw_0_1st.playerid=iHeartRadioWebPlayer&amp;aw_0_1st.skey=9631949606&amp;clientType=web&amp;companionAds=false&amp;deviceName=web-desktop&amp;dist=iheart&amp;host=webapp.NZ&amp;listenerId=&amp;playedFrom=157&amp;pname=live_profile&amp;profileId=9631949606&amp;stationid=6187&amp;terminalId=162&amp;territory=NZ</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Tiri 2</string>
+				<key>station_ct</key>
+				<string>Auckland - 80s</string>
+				<key>station_id</key>
+				<string>6151</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Tiri 2</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>New Zealand</string>
+				<key>station_source_genre_id</key>
+				<string>77</string>
+				<key>station_source_row_id</key>
+				<string>6151</string>
+				<key>station_url</key>
+				<string>https://servidor34-4.brlogic.com:7138/live?source=website</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Steven Holloway &amp; Seamus Marten</string>
+			<key>collectionId</key>
+			<string>1490487324</string>
+			<key>collectionName</key>
+			<string>Between Two Beers Podcast</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Steve cold emailed Jason Paris, the CEO of One New Zealand. He replied in three minutes. In this episode, Seamus and Steve sit down with business coach Di Foster to unpack what landing the biggest naming rights deal in Between Two Beers history actually means for the business, and what it exposes about everything they still haven't figured out.   Di doesn't let the celebration last long. With a One NZ contract signed, she turns the lens on the stuff both of them have been avoiding: Steve's got no emergency fund, no real Plan B, and a YOLO attitude to financial planning that works fine until it doesn't.    Seamus' catastrophising about $200 oil and backyard bunkers while quietly knowing the business needs reserves. And Di, despite decades of business experience, admits she's never actually felt financially secure either.   Thanks to our friends at Odoo for supporting the show!    Hosted on Acast. See  acast.com/privacy  for more information.</string>
+					<key>episodeDuration</key>
+					<integer>2469</integer>
+					<key>image</key>
+					<string>https://assets.pippa.io/shows/6775cb68499663105e17ae63/1777466986777-556f5cfb-1fe5-4a0a-a0e1-54fa94d5cc3d.jpeg</string>
+					<key>link</key>
+					<string>https://sphinx.acast.com/p/open/s/6775cb68499663105e17ae63/e/69f1fc9c86da057bd53a1dd6/media.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777496032.0</real>
+					<key>title</key>
+					<string>How a Cold Email Landed One NZ as Our Biggest Sponsor</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>We landed him. Steven Adams, New Zealand's most beloved basketball export and our number one dream guest for years, is coming to Between Two Beers.   In this episode of Hambassadors, Seamus and Steve take you behind the scenes of the biggest week in the podcast’s history. Four recordings in six days, a surprise Easter weekend email that changed everything, eight steaks on order, and two and a half hours with a seven-foot legend who had a flight to Houston that night.   Plus, a live appearance on TVNZ Breakfast, the Stacey Jones recording, a World Cup update, love languages, and a new full-time hire joining the team.   Hambassadors is proudly brought to you by Stark Property.--    Hosted on Acast. See  acast.com/privacy  for more information.</string>
+					<key>episodeDuration</key>
+					<integer>2511</integer>
+					<key>image</key>
+					<string>https://assets.pippa.io/shows/6775cb68499663105e17ae63/1776852965471-eeb5383b-d7ce-4c77-954c-aaf859dd22f0.jpeg</string>
+					<key>link</key>
+					<string>https://sphinx.acast.com/p/open/s/6775cb68499663105e17ae63/e/69e89b60fe6fe30523b78ab0/media.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1776853053.0</real>
+					<key>title</key>
+					<string>We Landed Steven Adams... Behind The Scenes of Our Biggest Episode</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Steve and Seamus sit down with coach Di Foster for their unofficial Q1 review - and it's a big one. New naming sponsor (they can't tell you who yet), a TV deal in the works, and their first ever full-time hire. On paper, the best quarter Between Two Beers has ever had.   But Di isn't letting them off that easy.   In this episode: why securing long-term partnerships changes everything, the embarrassing process breakdown that quietly cost them sales, what it actually means to understand your own value, and why getting what you want is just the beginning.    Hosted on Acast. See  acast.com/privacy  for more information.</string>
+					<key>episodeDuration</key>
+					<integer>2733</integer>
+					<key>image</key>
+					<string>https://assets.pippa.io/shows/6775cb68499663105e17ae63/1776251236549-12601ef4-4231-4357-a927-f23691f00048.jpeg</string>
+					<key>link</key>
+					<string>https://sphinx.acast.com/p/open/s/6775cb68499663105e17ae63/e/69df7145b09ed19d706fbb99/media.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1776254975.0</real>
+					<key>title</key>
+					<string>We Smashed Our Goals... Then Got A Reality Check</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.acast.com/public/shows/6775cb68499663105e17ae63</string>
+			<key>genres</key>
+			<array>
+				<string>Personal Journals</string>
+				<string>Podcasts</string>
+				<string>Society &amp; Culture</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/88/6c/38/886c3857-8906-77bf-ccb7-6558c07070bb/mza_13887709494350497666.jpeg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-29</string>
+			<key>selectedName</key>
+			<string>Between Two Beers Podcast</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>MIX FM 88.3</string>
+				<key>station_ct</key>
+				<string>Wellington - Top 40</string>
+				<key>station_id</key>
+				<string>886</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>MIX FM 88.3</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>New Zealand</string>
+				<key>station_source_genre_id</key>
+				<string>77</string>
+				<key>station_source_row_id</key>
+				<string>886</string>
+				<key>station_url</key>
+				<string>http://stream.mixfm.nz/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Mel Robbins</string>
+			<key>collectionId</key>
+			<string>1646101002</string>
+			<key>collectionName</key>
+			<string>The Mel Robbins Podcast</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Today's episode is going to completely change the way you think about every conversation you've been too afraid to have.  Ever wonder why your relationships feel surface level, even after years?   Why you feel lonely, even when you're surrounded by people?   Why you say “I’m fine,” even when you’re not?  Why some people earn trust instantly, while you struggle to be taken seriously?  Harvard Business School’s Dr. Leslie K. John, a behavioral scientist who has spent decades studying honesty, trust, privacy, regret, and decision-making, is here to teach you the answer – and it's not what you think.  In today’s episode, you will learn the surprising science of honesty, vulnerability, and human connection.   Her research has found why the things you don't say are quietly hurting your health, your relationships, and your career – and exactly what to do about it.  For years, the advice has been: don't overshare, at work or with friends. Keep things private. But decades of Harvard research say that advice is backwards.   Dr. John's findings are shocking, and reveal that the real problem, the one deepening loneliness and costing you the career and connections you want, is undersharing.  In this episode, you’ll learn that 89% of people would choose to work with, trust, and hire someone who reveals something difficult, even something unflattering, over someone who stays quiet.     That keeping secrets doesn't just feel heavy. Research shows it lowers cognitive performance, IQ, and is linked to measurable declines in physical health.  That one of the most common deathbed regrets is “I wish I had shared my feelings more.”  That you can use The Disclosure Matrix, which is the exact decision-making tool Dr. John teaches at Harvard Business School, so you always know when to speak up and when to stay quiet.  And, you’ll learn the 2-sentence framework that makes any hard conversation easier to start.  If you've ever held something back because you didn't want to make things awkward, said "I'm fine" when you weren't, or wished your relationships felt deeper and more honest, this episode will change the way you communicate forever.  For more resources related to today’s episode,  click here  for the podcast episode page. Get Dr. John's book Revealing  here .  If you liked the episode, check out this one next:  Stanford Luck Researcher: How to Manifest the Life You Want   Connect with Mel:          Get Pure Genius Protein     Get Mel’s newsletter, packed with tools, coaching, and inspiration.     Get Mel’s #1 bestselling book, The Let Them Theory     Watch the episodes on YouTube     Follow Mel on Instagram      The Mel Robbins Podcast Instagram     Mel's TikTok      Subscribe to SiriusXM Podcasts+ to listen to new episodes ad-free     Disclaimer      Hosted by Simplecast, an AdsWizz company. See  pcm.adswizz.com  for information about our collection and use of personal data for advertising.</string>
+					<key>episodeDuration</key>
+					<integer>3945</integer>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/pdst.fm/e/stitcher.simplecastaudio.com/b9de9f5f-6dab-4833-b4c2-05f1d28dd998/episodes/41169406-78ca-49de-b3c7-ee61b5a201eb/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=b9de9f5f-6dab-4833-b4c2-05f1d28dd998&amp;awEpisodeId=41169406-78ca-49de-b3c7-ee61b5a201eb&amp;feed=UCwaTX1J</string>
+					<key>publishedEpoch</key>
+					<real>1777867500.0</real>
+					<key>title</key>
+					<string>Harvard Business School Professor: This One Research Study Will Change Your Life and Career</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>You have more control over your life and future than you think – and it’s sitting on your plate.   If you want to lose weight, feel energized, crush cravings, clear brain fog, calm inflammation, slow aging naturally, enjoy your life, and finally stop feeling confused about what to eat, this episode will change your relationship with food forever.   Today, Stanford epigenetics scientist and nutrition researcher Dr. Lucia Aronica joins Mel for a research-backed, hope-filled conversation about how to eat to live longer, stay young, and feel better than ever.   She says food isn’t just fuel – it’s information. Every bite sends signals to your body that shape your energy, your metabolism, your focus, and how fast you age.   Dr. Aronica says that means you are never stuck – not because of your family history, not because of the current state of your health, and not because you’ve resigned yourself to “this is just how it is now.”   Every meal is a chance to send a different signal to your genes. And when you start doing that consistently, you become a different person at the cellular level.    In this episode, Dr. Aronica will reveal her Stanford framework for eating your way to younger genes, including the everyday foods that deliver the biggest payoff and the sneaky mistakes that can strip those foods of their benefits if you’re not careful.    You’ll also learn:   -The #1 reason losing weight feels hard and why Dr. Aronica says you’ll never need a diet again   -Why inflammation ages you faster than time, and what to do about it   -The egg myth keeping you from a stronger brain and healthier aging     -The anti-aging kitchen hacks that will change the way you see tomatoes, broccoli, garlic, and other foods   -The surprising truth about dark chocolate    -How to make eating healthy easy and fun   -How to help someone you love make positive changes    Dr. Aronica says you’re in charge of your health story.    Once you learn the framework that sets you up for success, you’ll be able to make your life a masterpiece, one bite at a time.    For more resources related to today’s episode,  click here  for the podcast episode page.     If you liked the episode, check out this one next:  #1 Body Image Expert: How to Repair Your Relationship With Your Body &amp; Food .   Connect with Mel:          Order Mel’s new product, Pure Genius Protein     Get Mel’s newsletter, packed with tools, coaching, and inspiration.     Get Mel’s #1 bestselling book, The Let Them Theory     Watch the episodes on YouTube     Follow Mel on Instagram      The Mel Robbins Podcast Instagram     Mel's TikTok      Subscribe to SiriusXM Podcasts+ to listen to new episodes ad-free     Disclaimer      Hosted by Simplecast, an AdsWizz company. See  pcm.adswizz.com  for information about our collection and use of personal data for advertising.</string>
+					<key>episodeDuration</key>
+					<integer>4088</integer>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/pdst.fm/e/stitcher.simplecastaudio.com/b9de9f5f-6dab-4833-b4c2-05f1d28dd998/episodes/05cd463c-711f-48f4-9c2d-69496b1be07d/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=b9de9f5f-6dab-4833-b4c2-05f1d28dd998&amp;awEpisodeId=05cd463c-711f-48f4-9c2d-69496b1be07d&amp;feed=UCwaTX1J</string>
+					<key>publishedEpoch</key>
+					<real>1777521900.0</real>
+					<key>title</key>
+					<string>Eat This to Live Longer, Stay Young, and Transform Your Health</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>What you learn today will make you forever calmer and more in control of your emotions.   If you’ve ever had a moment where you thought:   “Why does one email, one comment…ruin my day?”   “Why do I always get overwhelmed by the littlest things?”   “Why am I like this?”   This conversation gives you the answer.  In this episode, Dr. Burke Harris explains why so many of the patterns you hate, like being reactive, shutting down, people-pleasing, not being able to follow through, and feeling dread for no reason, are not your “personality flaws” – and give you the truth.  Dr. Nadine Burke Harris, MD is one of the most important voices in trauma science and public health. She’s a pediatrician, who conducted pioneering research on Adverse Childhood Experiences (ACEs), the founder of the Center for Youth Wellness, and the former Surgeon General of the State of California.   She is here to tell you that your body is running an overactive stress response that got wired in childhood, and never got turned off.  Dr. Burke Harris gives you research-backed tools that help your body re-regulate, calm down, and feel safe, so stress stops driving your life.  You will be able to start rewiring your nervous system today, with one powerful, 3-word sentence you can say to yourself. It takes less than a few minutes and reverses the feelings that make life harder than it should be.   In this episode, you’ll learn:  -Why you shut down sometimes, get emotional, “triggered”, or overwhelmed  (and why it’s not your fault)  -Why you procrastinate even when it feels bad  -How childhood trauma affects health across a lifetime  -Why trauma is (Mel had it wrong for decades) and how childhood trauma is keeping you stuck  -How to help your body return to balance after being upset  -The 3 essential words that rewire your nervous system  -The 7 evidence-based things you can do to regulate your nervous system  -How to support someone you love who’s stuck, shut down, or overwhelmed in their life  This episode is hopeful, practical, and empowering.   You will get a playbook that helps you rewire your nervous system so you feel less stress and more in control of your emotions.  When you finally understand what’s happening in your body, you can have a different life.  For more resources related to today’s episode,  click here  for the podcast episode page.   If you liked the episode, check out this one next:   Why You Feel Lost in Life: Dr. Gabor Maté on Trauma &amp; How to Heal   Connect with Mel:          Order Mel’s new product, Pure Genius Protein     Get Pure Genius Protein at Target     Get Mel’s newsletter, packed with tools, coaching, and inspiration.     Get Mel’s #1 bestselling book, The Let Them Theory     Watch the episodes on YouTube     Follow Mel on Instagram      The Mel Robbins Podcast Instagram     Mel's TikTok      Subscribe to SiriusXM Podcasts+ to listen to new episodes ad-free     Disclaimer      Hosted by Simplecast, an AdsWizz company. See  pcm.adswizz.com  for information about our collection and use of personal data for advertising.</string>
+					<key>episodeDuration</key>
+					<integer>4479</integer>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/pdst.fm/e/stitcher.simplecastaudio.com/b9de9f5f-6dab-4833-b4c2-05f1d28dd998/episodes/b75f4e25-bb9e-41cf-bc9a-0b44beced89c/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=b9de9f5f-6dab-4833-b4c2-05f1d28dd998&amp;awEpisodeId=b75f4e25-bb9e-41cf-bc9a-0b44beced89c&amp;feed=UCwaTX1J</string>
+					<key>publishedEpoch</key>
+					<real>1777262700.0</real>
+					<key>title</key>
+					<string>Do THIS Every Day to Rewire Your Brain From Stress and Anxiety</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.simplecast.com/UCwaTX1J</string>
+			<key>genres</key>
+			<array>
+				<string>Self-Improvement</string>
+				<string>Podcasts</string>
+				<string>Education</string>
+				<string>Health &amp; Fitness</string>
+				<string>Mental Health</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/2a/9f/c7/2a9fc792-c6a7-e159-0e10-a4442eec27d5/mza_5919882476720095362.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-03</string>
+			<key>selectedName</key>
+			<string>The Mel Robbins Podcast</string>
+		</dict>
+	</array>
+</dict>
+</plist>

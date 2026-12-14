@@ -1,0 +1,554 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>AE</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio AYK</string>
+				<key>station_ct</key>
+				<string>news talk folk</string>
+				<key>station_id</key>
+				<string>5522</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>AYK       Radio</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>UAE</string>
+				<key>station_source_genre_id</key>
+				<string>130</string>
+				<key>station_source_row_id</key>
+				<string>5522</string>
+				<key>station_url</key>
+				<string>https://listen.streamaudio.co/proxy/radioayk/stream</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Anas Bukhash</string>
+			<key>collectionId</key>
+			<string>1456108932</string>
+			<key>collectionName</key>
+			<string>#ABtalks</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>“I didn't make my family suffer just to be average." French-Algerian F1 Red Bull Racing driver Isack Hadjar reflects on the family of four who carried his dream with no money and no shortcuts: a mother who funded his career by herself, and a father who knew nothing about motorsport but drove him through the night to race and still make it to school. He opens up about the silent 1,000 km drives home after disaster weekends, being too small to reach the pedals, the guilt of feeling his dream was hurting his family, and crashing before his very first Formula 1 race. Isack also shares why he is addicted to competition more than winning, and how pressure can steal the joy of living the dream.
+
+#ABtalks is a YouTube interview show hosted by Anas Bukhash that shines a spotlight on the raw side of celebrities, influencers, and achievers as human beings.
+_____
+
+Join #ABtalks+:
+
+https://joinplus.abtalks.ae?utm_source=youtube&amp;utm_medium=organic&amp;utm_campaign=membership&amp;utm_content=brand&amp;utm_term=episode_desc
+
+Be one of the first to join our community and unlock exclusive content, personal growth experiences, and a special LIVE call with Anas on December 21st, exclusively for our founding members!
+
+And this is only the beginning!
+
+Download the Dubai Calendar App:
+
+https://bit.ly/4CL4z88
+
+Website: https://www.abtalks.ae | Buy the Card Game: https://shop.abtalks.ae/</string>
+					<key>episodeDuration</key>
+					<integer>4095</integer>
+					<key>episodeGUID</key>
+					<string>b5e53bc6-f31c-11f1-91fa-6b0e8868977b</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://megaphone-images.spotifycdn.com/podcasts/b5e53bc6-f31c-11f1-91fa-6b0e8868977b/image/63191a9d8f6dd2b476b1efcbd929edfe.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/AMA9767280406.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796779980.0</real>
+					<key>title</key>
+					<string>#ABtalks with Isack Hadjar | Chapter 271 | مع إسحاق حجار</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string></string>
+					<key>episodeDuration</key>
+					<integer>6952</integer>
+					<key>episodeGUID</key>
+					<string>ca704e9a-eda0-11f1-9061-9fb2274d414e</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://megaphone-images.spotifycdn.com/podcasts/ca704e9a-eda0-11f1-9061-9fb2274d414e/image/2aad9b9c2376efaf46af39f9cebf7722.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/AMA2651989880.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796173200.0</real>
+					<key>title</key>
+					<string>#ABtalks Untold Stories with Mama Shamsa | Story 23 | مع ماما شمسة</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string></string>
+					<key>episodeDuration</key>
+					<integer>6766</integer>
+					<key>episodeGUID</key>
+					<string>5c4752d0-e826-11f1-b846-9b90ab2d9f79</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://megaphone-images.spotifycdn.com/podcasts/5c4752d0-e826-11f1-b846-9b90ab2d9f79/image/730875a22fc9bea05ffc1980869dc915.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/AMA2175726497.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1795568400.0</real>
+					<key>title</key>
+					<string>#ABtalks Together with Lana &amp; Leen | مع لانا ولين</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.megaphone.fm/ab-podcasts</string>
+			<key>genres</key>
+			<array>
+				<string>Society &amp; Culture</string>
+				<string>Podcasts</string>
+				<string>Business</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/26/68/fb/2668fba8-4373-3d4f-847e-0f0c842041a3/mza_2338773077973709823.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-08</string>
+			<key>selectedName</key>
+			<string>ABtalks</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Al Khaleejiya</string>
+				<key>station_ct</key>
+				<string>news talk folk</string>
+				<key>station_id</key>
+				<string>5534</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>الخليجية</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>UAE</string>
+				<key>station_source_genre_id</key>
+				<string>130</string>
+				<key>station_source_row_id</key>
+				<string>5534</string>
+				<key>station_url</key>
+				<string>https://n06.radiojar.com/5wpf9e4erxquv?</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Global Digital Media</string>
+			<key>collectionId</key>
+			<string>1847596356</string>
+			<key>collectionName</key>
+			<string>El Daheeh - الدحيح</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>في هذه الحلقة من برنامج الدحيح مع أحمد الغندور، نتتبع جذور جرائم القتل نتيجة الرفض التي يرتكبها بعض المجرمين الذكور تجاه الإناث، ونفهم كيف  يمكن أن تتأسس فكرة الرجولة السامة من الطفولة إلى المراهقة، وكيف يمكن تشجيع الثقافة والتربية وضغوط المجتمع في بعض الأحيان إلى ارتكاب العنف ضد المرأة Hosted by Simplecast, an AdsWizz company. See https://pcm.adswizz.com
+for information about our collection and use of personal data for
+advertising.</string>
+					<key>episodeDuration</key>
+					<integer>1569</integer>
+					<key>episodeGUID</key>
+					<string>265d1de0-8e8b-45b5-a4db-9e2b91a2649a</string>
+					<key>episodePageURL</key>
+					<string>https://el-daheeh-ldhyh.simplecast.com</string>
+					<key>image</key>
+					<string>https://image.simplecastcdn.com/images/0b0468bd-763b-435b-9ade-6cefe7854c47/17e53699-c441-457e-8800-5c758e7cb08e/3000x3000/jpg.jpg?aid=rss_feed</string>
+					<key>link</key>
+					<string>https://injector.simplecastaudio.com/fed18968-49e3-4b13-aa50-407d64fbfe46/episodes/ea7c1a3f-eace-4fb1-a128-56190235bcbf/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fed18968-49e3-4b13-aa50-407d64fbfe46&amp;awEpisodeId=ea7c1a3f-eace-4fb1-a128-56190235bcbf&amp;feed=97g_Tzxn</string>
+					<key>publishedEpoch</key>
+					<real>1782297109.0</real>
+					<key>title</key>
+					<string>الدحيح | كيف يمكن للرجال أن يتعاملوا مع الرفض؟</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>في هذه الحلقة من برنامج الدحيح مع أحمد الغندور، نغوص في جراح الذاكرة الصينية لكشف كواليس ما يُعرف بـ “قرن الإذلال“، حين دمرت حروب الأفيون والمجازر اليابانية الإمبراطورية وحولتها لدولة مسلوبة الإرادة. كيف تحول هذا الماضي المظلم إلى وقود دافع صنع وحش الاقتصاد الصيني الحديث الذي ينافس أمريكا على زعامة العالم؟ وكيف تشكل هذه الصدمات التاريخية ملامح السياسة الصينية الحالية.  Hosted by Simplecast, an AdsWizz company. See https://pcm.adswizz.com
+for information about our collection and use of personal data for
+advertising.</string>
+					<key>episodeDuration</key>
+					<integer>3256</integer>
+					<key>episodeGUID</key>
+					<string>de0fa539-0f9b-45dc-b60b-07955af8832d</string>
+					<key>episodePageURL</key>
+					<string>https://el-daheeh-ldhyh.simplecast.com</string>
+					<key>image</key>
+					<string>https://image.simplecastcdn.com/images/0b0468bd-763b-435b-9ade-6cefe7854c47/f7246fc9-64b8-4dff-bab1-3db1b7230709/3000x3000/jpg.jpg?aid=rss_feed</string>
+					<key>link</key>
+					<string>https://injector.simplecastaudio.com/fed18968-49e3-4b13-aa50-407d64fbfe46/episodes/c0468d14-612b-4528-9255-3be4e339f50e/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fed18968-49e3-4b13-aa50-407d64fbfe46&amp;awEpisodeId=c0468d14-612b-4528-9255-3be4e339f50e&amp;feed=97g_Tzxn</string>
+					<key>publishedEpoch</key>
+					<real>1782041196.0</real>
+					<key>title</key>
+					<string>الدحيح | كيف نفهم الصين؟ وما علاقة الأفيون؟</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>في هذه الحلقة من برنامج الدحيح مع أحمد الغندور، نكشف السر وراء تدهور منصات التواصل الاجتماعي وتحولها إلى سجون احتكارية تستنزف الأموال عبر ما يُعرف بظاهرة “الإنشتفيكيشن“. نستكشف كيف تستخدم شركات مثل فيسبوك وأمازون خوارزمياتها لزيادة أرباح المساهمين على حساب المستخدمين، وكيف يمكن أن يمثل بروتوكول “الفيديفيرس” أملاً محتملاً للنجاة من هذا الفخ الرقمي. كيف حدث ذلك؟ ولماذا الآن؟. Hosted by Simplecast, an AdsWizz company. See https://pcm.adswizz.com
+for information about our collection and use of personal data for
+advertising.</string>
+					<key>episodeDuration</key>
+					<integer>1964</integer>
+					<key>episodeGUID</key>
+					<string>e8795852-2466-4776-9904-557b5f6f07f0</string>
+					<key>episodePageURL</key>
+					<string>https://el-daheeh-ldhyh.simplecast.com</string>
+					<key>image</key>
+					<string>https://image.simplecastcdn.com/images/0b0468bd-763b-435b-9ade-6cefe7854c47/80bc9f1b-f225-4d50-9a52-3490d5d8c422/3000x3000/jpg.jpg?aid=rss_feed</string>
+					<key>link</key>
+					<string>https://injector.simplecastaudio.com/fed18968-49e3-4b13-aa50-407d64fbfe46/episodes/ced79fdf-6eb5-47e1-b836-ef244c23392a/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=fed18968-49e3-4b13-aa50-407d64fbfe46&amp;awEpisodeId=ced79fdf-6eb5-47e1-b836-ef244c23392a&amp;feed=97g_Tzxn</string>
+					<key>publishedEpoch</key>
+					<real>1782029266.0</real>
+					<key>title</key>
+					<string>الدحيح | لماذا لا نستطيع الهروب من فيسبوك؟</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.simplecast.com/97g_Tzxn</string>
+			<key>genres</key>
+			<array>
+				<string>Education</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5d/1f/f4/5d1ff410-a22e-ce15-939e-e20a7ec271bc/mza_16941440897472819675.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-07-21</string>
+			<key>selectedName</key>
+			<string>الدحيح</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Sky News Arabia</string>
+				<key>station_ct</key>
+				<string>Abu Dhabi</string>
+				<key>station_id</key>
+				<string>5544</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>سكاي      نيوز عربية</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>UAE</string>
+				<key>station_source_genre_id</key>
+				<string>130</string>
+				<key>station_source_row_id</key>
+				<string>5544</string>
+				<key>station_url</key>
+				<string>https://radio.skynewsarabia.com/stream/radio/skynewsarabia</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>ثمانية/ thmanyah</string>
+			<key>collectionId</key>
+			<string>985515827</string>
+			<key>collectionName</key>
+			<string>فنجان مع عبدالرحمن أبومالح</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string> في التاريخ الإسلامي، امتدت اللغة العربية من المغرب إلى حدود إيران وأفغانستان.  فكيف أصبح معظم علماء الإسلام أعاجمًا؟  ولماذا اختفت أسماء القبائل وانتسب العلماء إلى المدن؟      في هذه الحلقة ضيفي المؤرخ العراقي،  بشار عواد معروف،  الذي أمضى أكثر من 70 عامًا بين المخطوطات والكتب، وأنتج قرابة 400 مجلد في التراث والتاريخ الإسلامي. يكشف لنا أشهر المغالطات في التاريخ الإسلامي، وكيف تحولت إيران من مذهب الأحناف والشوافع إلى التشيّع، وما حقيقة وجود المهدي المنتظر في الأحاديث النبوية؟      يروي لنا قصصًا ملهمة عن بداياته، حين سافر إلى مصر للإشراف على المخطوطات وكيف اضطر في الإسكندرية إلى نسخ آلاف الصفحات بيده من الفجر حتى الليل لعدم وجود آلات تصوير، وكيف عاش في القاهرة لستة أشهر كاملة بمبلغ 50 جنيهًا فقط.  حلقة تجمع بين التاريخ والعقيدة والسياسة، يقدم فيها الدكتور بشار عواد خلاصة سبعة عقود من البحث والتحقيق، ويُفكك أشهر الأفكار التي نعدّها اليوم مسلّمات في التاريخ الإسلامي.     —     • تابع البطولات السعودية وغيرها من المحتوى الأصيل على  تطبيق ثمانية .     •  المجموعة الرقمية الرائدة  في الشرق الأوسط.     •  صفا للاستثمار ، حلول سكنية راقية تلبي احتياجك وتسبق توقعاتك. </string>
+					<key>episodeDuration</key>
+					<integer>7985</integer>
+					<key>episodeGUID</key>
+					<string>37c66119-fcef-4eba-8000-91ecae9ec5a6</string>
+					<key>episodePageURL</key>
+					<string>https://hosting.thmanyah.com</string>
+					<key>image</key>
+					<string>https://files.hosting.thmanyah.com/images/episodes/1774706545118-4299.jpg</string>
+					<key>link</key>
+					<string>https://api.hosting.thmanyah.com/episodeAudioFile/9327/file.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1775358050.0</real>
+					<key>title</key>
+					<string>لماذا تخلّى علماء الإسلام عن عروبتهم</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string> حدثت في العصر العباسي فتنةٌ عظيمة امتحنت المسلمين، وأراقت الدماء وقتلت كبار العلماء، وهي فتنة خلق القرآن التي ادَّعت أن القرآن مخلوق مُحدَث. هذه الفتنة، مع أنها امتحنت المسلمين في عقيدتهم، يرى ضيفي أنها كانت أكبر من مجرد قضية عقائدية، وإنما قضية وُظفت لأغراض سياسية أيضًا!     يعود ضيفي  بشار عواد ، المؤرخ والباحث العراقي في هذه الحلقة إلى سياقات تاريخية طويلة لفهم هذه الفتنة، ويسرد القصة الكاملة لنشأتها وأصلها ونهايتها.     بعد النزاع الشهير بين الخليفتين الأمين والمأمون، كان الأخير تبنَّى فكرة خلق القرآن، وجاهد في نشرها وعزل من لم يؤمن بها، غير أن ضيفي يشكّك أصلًا في اعتناق المأمون هذا المعتقد، حيث يقول إن شخصية المأمون معقدة ودراماتيكية، وكانت له مصالح معيّنة في نشره هذه الفتنة.     وعلى مدى حكم المأمون، تأذَّى الكثير من كبار العلماء، وعُوقبوا وسجنوا لمقاومتهم الفتنة، وحتى بعد مماته وانتهاء حكمه، استمرَّت هذه السياسة في عهد المعتصم ثم الواثق. لماذا التزموا باتباع النهج نفسه، وخصوصًا في عدائهم للإمام أحمد بن حنبل؟     اشتهر الإمام أحمد بن حنبل بمقاومة فتنة خلق القرآن، وإصراره على رفض القول بذلك رغم السجن والجلد والتعذيب، لكن لماذا برز اسمه مع أن كثيرًا من العلماء عارضوا هذه الفكرة وقُتل بعضهم من أجلها؟ كيف كانت طبيعة المواجهة بين الإمام أحمد وبين الخلفاء؟ وكيف أنهى معه الخليفة المتوكل الفتنة؟      -  نشرة بريدية  منّي عبدالرحمن أبومالح ومن فريق فنجان لجمهور البودكاست المقربين.  - شاركني  ضيفًا أو موضوعًا  ترغب بسماعه في فنجان.     ــــ     • اسمع الموسم الجديد من  بودكاست «أصوات»  على راديو ثمانية.     •  نشرة بريدية  منّي عبدالرحمن أبومالح ومن فريق فنجان، لجمهور البودكاست المقربين.     • تابع البطولات السعودية وغيرها من المحتوى الأصيل على  تطبيق ثمانية      • تابع أخبار الكرة وسياقاتها أولًا بأول في نشرة « مصدر مطلع »     •  المجموعة الرقمية الرائدة  في الشرق الأوسط.     •  صفا للاستثمار ، حلول سكنية راقية تلبي احتياجك وتسبق توقعاتك. </string>
+					<key>episodeDuration</key>
+					<integer>6730</integer>
+					<key>episodeGUID</key>
+					<string>dc11ea31-c52d-47fd-8c79-bccfa2c08742</string>
+					<key>episodePageURL</key>
+					<string>https://hosting.thmanyah.com</string>
+					<key>image</key>
+					<string>https://files.hosting.thmanyah.com/images/episodes/1771736295465-7437.jpg</string>
+					<key>link</key>
+					<string>https://api.hosting.thmanyah.com/episodeAudioFile/7037/file.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1772341200.0</real>
+					<key>title</key>
+					<string>لماذا خلق العباسيون فتنة خلق القرآن</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string> في كل رمضان، ندخل في سباق مع الزمن لختم القرآن، لكن هل سألت نفسك: لماذا يصعب علينا تدبر الآيات؟ هل تحول القرآن في حياتنا إلى مجرد واجب رمضاني نؤديه لتجميع الحسنات، أم أننا نرى القرآن بنظرة معاصرة ونعتبره مرجعاً واقعيًا يوجّه قراراتنا ويعالج صراعاتنا؟     في هذه الحلقة، نستضيف   الدكتور فهد القحطاني   أكاديمي تربوي دفعه شغفه بالدراسات القرآنية المعاصرة للبحث في عمق الآيات، يرى أن تدبر القرآن ليس حكرًا على العلماء والمتخصصين بل خطوة أساسية للاستفادة من هدي القرآن كمنهج حياة واقعي، متكامل، ومُيسّر لكل إنسان.      الدكتور فهد القحطاني يكشف لنا العوائق النفسية التي تحجب عنا التدبر، ويعطينا منظورًا رائعًا لقصص الأنبياء التي يعتبرها رسائل من الله لنا في جميع الأزمات التي نواجهها، يُوضح كيف نصل إلى قوة اليقين، وكيف نجمع بين ختم القرآن وفهم الآيات حتى نرى الأثر الحقيقي للقرآن في حياتنا.     حلقة رائعة تنقل علاقتك مع القرآن من القراءة السريعة إلى لذة الفهم والتدبر.     ـــــ     • اسمع الموسم الجديد من  بودكاست «أصوات»  على راديو ثمانية.     •  نشرة بريدية  منّي عبدالرحمن أبومالح ومن فريق فنجان، لجمهور البودكاست المقربين.     • تابع البطولات السعودية وغيرها من المحتوى الأصيل على  تطبيق ثمانية      • تابع أخبار الكرة وسياقاتها أولًا بأول في نشرة « مصدر مطلع »     •  المجموعة الرقمية الرائدة  في الشرق الأوسط.     • « سبل » مجموعة وطنية تقدّم حلول لوجستية وجيومكانية متكاملة.     •  صفا للاستثمار ، حلول سكنية راقية تلبي احتياجك وتسبق توقعاتك. </string>
+					<key>episodeDuration</key>
+					<integer>7799</integer>
+					<key>episodeGUID</key>
+					<string>8d139b02-48aa-4a15-9ee0-02f86f03c172</string>
+					<key>episodePageURL</key>
+					<string>https://hosting.thmanyah.com</string>
+					<key>image</key>
+					<string>https://files.hosting.thmanyah.com/images/episodes/1771124328118-6628.jpg</string>
+					<key>link</key>
+					<string>https://api.hosting.thmanyah.com/episodeAudioFile/7013/file.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1771383601.0</real>
+					<key>title</key>
+					<string>كيف نجعل القرآن أسلوب حياة</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://files.hosting.thmanyah.com/podcasts/89/1713955813943-768/rss-feed.rss</string>
+			<key>genres</key>
+			<array>
+				<string>Society &amp; Culture</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/fa/cf/81/facf8123-54f3-caeb-8779-dc090bad60c1/mza_3145696609880249843.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-03-01</string>
+			<key>selectedName</key>
+			<string>فنجان</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Sharjah Radio</string>
+				<key>station_ct</key>
+				<string>talk arabic</string>
+				<key>station_id</key>
+				<string>5836</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>الشارقة</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>UAE</string>
+				<key>station_source_genre_id</key>
+				<string>130</string>
+				<key>station_source_row_id</key>
+				<string>5836</string>
+				<key>station_url</key>
+				<string>https://l3.itworkscdn.net/smcradiolive/smcradiolive/icecast.audio</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>ابو طلال الحمراني</string>
+			<key>collectionId</key>
+			<string>1702294864</string>
+			<key>collectionName</key>
+			<string>سوالف طريق - ابو طلال الحمراني</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>2162 - قصة ثمن  الثقة  Powered by  Podeo  —  Listen to this episode  </string>
+					<key>episodeDuration</key>
+					<integer>131</integer>
+					<key>episodeGUID</key>
+					<string>https://media.podeo.co/episodes/MTQ1Mjk5/audio</string>
+					<key>episodePageURL</key>
+					<string>https://podeo.co</string>
+					<key>image</key>
+					<string>https://media.podeo.co/episodes/MTQ1Mjk5/image.jpg?ivc=1794941629</string>
+					<key>link</key>
+					<string>https://media.podeo.co/episodes/MTQ1Mjk5/audio.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1794941529.0</real>
+					<key>title</key>
+					<string>2162 - قصة ثمن  الثقة</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>2161 - قصة الليلة السوداء   Powered by  Podeo  —  Listen to this episode  </string>
+					<key>episodeDuration</key>
+					<integer>2376</integer>
+					<key>episodeGUID</key>
+					<string>https://media.podeo.co/episodes/MTQ1Mjk2/audio</string>
+					<key>episodePageURL</key>
+					<string>https://podeo.co</string>
+					<key>image</key>
+					<string>https://media.podeo.co/episodes/MTQ1Mjk2/image.jpg?ivc=1794941291</string>
+					<key>link</key>
+					<string>https://media.podeo.co/episodes/MTQ1Mjk2/audio.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1794941232.0</real>
+					<key>title</key>
+					<string>2161 - قصة الليلة السوداء</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>2160 - قصة صاحب الظل القاتل  Powered by  Podeo  —  Listen to this episode  </string>
+					<key>episodeDuration</key>
+					<integer>2397</integer>
+					<key>episodeGUID</key>
+					<string>https://media.podeo.co/episodes/MTQ1Mjk1/audio</string>
+					<key>episodePageURL</key>
+					<string>https://podeo.co</string>
+					<key>image</key>
+					<string>https://media.podeo.co/episodes/MTQ1Mjk1/image.jpg?ivc=1794941190</string>
+					<key>link</key>
+					<string>https://media.podeo.co/episodes/MTQ1Mjk1/audio.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1794941126.0</real>
+					<key>title</key>
+					<string>2160 - قصة صاحب الظل القاتل</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://media.podeo.co/rss/MTU2NzI</string>
+			<key>genres</key>
+			<array>
+				<string>True Crime</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c4/21/23/c4212314-2f88-fe7e-437c-c46c48a0e7c1/mza_12386914378479725566.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-11-17</string>
+			<key>selectedName</key>
+			<string>سوالف</string>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Mics مايكس</string>
+			<key>collectionId</key>
+			<string>1529103794</string>
+			<key>collectionName</key>
+			<string>جناية</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string> لفهم الاقتصاد وأثره في حياتنا اليومية، يقدّم محمد آل جابر وهادي فقيهي في بودكاست «لو حسبناها» من مايكس، قراءة تحليلية للقضايا الاقتصادية والاجتماعية، مستندة إلى الأرقام والأبحاث والأمثلة الواقعية.      يسعدنا استماعكم للحلقة عبر:   https://apple.co/4kWuWkV       أو مشاهدتها عبر يوتيوب:   https://youtu.be/SVh6v8UKJKI    Powered by  Podeo  —  Listen to this episode  </string>
+					<key>episodeDuration</key>
+					<integer>26</integer>
+					<key>episodeGUID</key>
+					<string>https://media.podeo.co/episodes/MTQ3Mzg2/audio</string>
+					<key>episodePageURL</key>
+					<string>https://podeo.co</string>
+					<key>image</key>
+					<string>https://media.podeo.co/episodes/MTQ3Mzg2/image.jpg?ivc=1796822945</string>
+					<key>link</key>
+					<string>https://media.podeo.co/episodes/MTQ3Mzg2/audio.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796822909.0</real>
+					<key>title</key>
+					<string>توصية | بودكاست لو حسبناها</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string> في هالحلقة من «لعبة جناية»، سولفوا لنا أبو نورة وعزيز الرومي مع د. محمد البيز وعبدالعزيز الهديّان عن تصرفات الأخوياء اللي تخرّب الكشتة، وكشفوا لنا عن الشخصيات اللي تلقاها في كل استراحة، وشاركونا أغرب التعليقات اللي وصلتهم من المتابعين، وطلعت شخصياتهم التنافسية وهم يحاولون يحلّون القضية!      هذه الحلقة برعاية:  - سلالات   نشارككم جودة الحياة.  https://sulalat.com/       اطلبوا لعبة جناية الآن من المتجر:   https://alaabokitha.com/products/جناية-1         حلقة جديدة  من بودكاست «جناية» مع د. محمد البيز يهمنا معرفة رأيك عن الحلقات بالتعليقات أو تقييمك على Apple Podcast. كما بوسعك تقديم اقتراحك لبودكاست جناية  بمراسلتنا على: suggest@micspod.com       تابع محمد البيز على:   انستقرام: https://www.instagram.com/m.albaiz    سناب شات: https://www.snapchat.com/add/albaizlaw    تيك اوك: https://www.tiktok.com/@albaizlaw           شركة حقيق للمحاماة والاستشارات القانونيةواتساب 0500333558   ايميل info@haqiq.lawالرياض حي الربيع طريق الملك عبدالعزيز          لمعرفة جديد شبكة مايكس تابعنا على منصات التواصل الاجتماعي،   اكس:  https://twitter.com/MicsPod    انستقرام:  https://www.instagram.com/micspod    فيس بوك:  https://www.facebook.com/Micspodoffic    لينكد ان:  https://www.linkedin.com/company/micspod    تيك توك:  https://vm.tiktok.com/ZSehjfoBt/         Powered by  Podeo  —  Listen to this episode  </string>
+					<key>episodeDuration</key>
+					<integer>5872</integer>
+					<key>episodeGUID</key>
+					<string>https://media.podeo.co/episodes/MTQ3MjM4/audio</string>
+					<key>episodePageURL</key>
+					<string>https://podeo.co</string>
+					<key>image</key>
+					<string>https://media.podeo.co/episodes/MTQ3MjM4/image.jpg?ivc=1796648152</string>
+					<key>link</key>
+					<string>https://media.podeo.co/episodes/MTQ3MjM4/audio.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796647949.0</real>
+					<key>title</key>
+					<string>جرائم الكشتة والاستراحة</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string> جثة عريس في شقته قبل الزفاف تفتح الباب أمام احتمالات كثيرة، لكن ورقة صغيرة تحمل رسمة غريبة تغيّر مسار التحقيق بالكامل، وتربط جريمة الحاضر باختفاء غريب منذ ست سنوات!فما سر تلك الرسمة؟ وكيف قادت المحققين إلى كشف لغز ظل غامضًا طوال تلك السنوات؟      هذه الحلقة برعاية:-   سلالات نشارككم جودة الحياة.  https://sulalat.com/       اطلبوا لعبة جناية الآن من المتجر: https://alaabokitha.com/products/جناية  -1       حلقة جديدة  من بودكاست «جناية» مع د. محمد البيز يهمنا معرفة رأيك عن الحلقات بالتعليقات أو تقييمك على Apple Podcast. كما بوسعك تقديم اقتراحك لبودكاست جناية  بمراسلتنا على: suggest@micspod.com       تابع محمد البيز على:   انستقرام: https://www.instagram.com/m.albaiz    سناب شات: https://www.snapchat.com/add/albaizlaw    تيك اوك: https://www.tiktok.com/@albaizlaw        شركة حقيق للمحاماة والاستشارات القانونيةواتساب0500333558ايميل info@haqiq.lawالرياض حي الربيع طريق الملك عبدالعزيزلمعرفة جديد شبكة مايكس تابعنا على منصات التواصل الاجتماعي،اكس:  https://twitter.com/MicsPod انستقرام:  https://www.instagram.com/micspod فيس بوك:  https://www.facebook.com/Micspodoffic لينكد ان:  https://www.linkedin.com/company/micspod تيك توك:  https://vm.tiktok.com/ZSehjfoBt/      Powered by  Podeo  —  Listen to this episode  </string>
+					<key>episodeDuration</key>
+					<integer>5499</integer>
+					<key>episodeGUID</key>
+					<string>https://media.podeo.co/episodes/MTQ2NzE5/audio</string>
+					<key>episodePageURL</key>
+					<string>https://podeo.co</string>
+					<key>image</key>
+					<string>https://media.podeo.co/episodes/MTQ2NzE5/image.jpg?ivc=1796042788</string>
+					<key>link</key>
+					<string>https://media.podeo.co/episodes/MTQ2NzE5/audio.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796042603.0</real>
+					<key>title</key>
+					<string>شقة العريس</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://media.podeo.co/rss/MjIzNTA</string>
+			<key>genres</key>
+			<array>
+				<string>Personal Journals</string>
+				<string>Podcasts</string>
+				<string>Society &amp; Culture</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b6/7b/87/b67b87b3-27ae-5d62-d4eb-882915e3686d/mza_13698824529504964039.png/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-07</string>
+			<key>selectedName</key>
+			<string>جناية</string>
+		</dict>
+	</array>
+</dict>
+</plist>

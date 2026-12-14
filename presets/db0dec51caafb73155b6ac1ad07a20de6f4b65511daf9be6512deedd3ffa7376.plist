@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>DK</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>ANR	</string>
+				<key>station_ct</key>
+				<string>Alborg</string>
+				<key>station_id</key>
+				<string>2396</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>ANR	</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Denmark</string>
+				<key>station_source_genre_id</key>
+				<string>87</string>
+				<key>station_source_row_id</key>
+				<string>2396</string>
+				<key>station_url</key>
+				<string>http://stream.anr.dk/anr</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Camilla og Kristine</string>
+			<key>collectionId</key>
+			<string>1350835571</string>
+			<key>collectionName</key>
+			<string>Mørkeland</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Indeholder reklame for Netflix.  Den rystende nyhed spredte sig som en steppebrand i den fredelige by. To legende børn havde fundet liget af en 13-årig pige under et hegn med sine egne shorts viklet om halsen. Hvem kunne finde på at begå så grufuld en forbrydelse i et lille samfund, hvor alle kendte alle? Bagefter handler det om en 89-årig kvinde fra Over Fussing, der blev angrebet i sit eget hjem af en mand, der tvang hende udenfor og voldtog hende i haven foran hendes afsidesliggende landejendom. I mere end 10 år var gerningsmanden ukendt og på fri fod. Indtil han blev indhentet af dna fra sine egne sædrester. Dommen faldt i sidste uge.   Assisterende klip: Anders Eske Musik: Bensound  Sag 1: 00:02:50 Sag 2: 00:54:24  Bemærk: Tidsangivelserne kan flytte sig lidt som følge af indlagte reklamepauser.</string>
+					<key>episodeDuration</key>
+					<integer>6829</integer>
+					<key>link</key>
+					<string>https://bauernordic-pods.sharp-stream.com/dk/1032/moerkelandepisode316_c4a901a7_normal.mp3?aw_0_1st.episodeid=374367&amp;aw_0_1st.collectionid=1032&amp;aw_0_1st.bauer_context_ag=%5B%22c%22%2C%22e%22%5D&amp;aw_0_1st.bauer_context_g=b</string>
+					<key>publishedEpoch</key>
+					<real>1777851000.0</real>
+					<key>title</key>
+					<string>Episode 316: 13-årig pige fundet under hegn og postbud afsløret som voldtægtsmand</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>De seneste uger er nettet flydt over med afsløringer om internationale netværk af mænd, der på tvivlsomme, men vidtåbne og lettilgængelige hjemmesider og i chatgrupper udveksler tips, tricks og viden om, hvordan man bedøver og voldtager sin kone.   I grupperne bliver der handlet med bedøvelsesmidler, medlemmer fra hele verden kan betale for at se livestreams af overgreb på sovende kvinder og komme med input og ønsker, og ligesom i den franske Gisèle Pelicot-sag inviterer ægtemænd andre mænd indenfor i deres soveværelser til fysisk at deltage i voldtægterne af deres bevidstløse hustruer.   De her mørke fællesskaber på nettet, der bliver kaldt voldtægtsakademier, er omdrejningspunktet for dagens ekstraafsnit, hvor vi taler om, hvad CNN præcis har afdækket den seneste tid, hvilke sager tyske journalister allerede afslørede for flere år siden, og så forklarer retspsykolog Tine Wøbbe, hvad der driver de her mænd. Hvordan kan de finde på det? Hvem er de? Hvad får de ud af det?   Assisterende klip: Anders Eske  Musik: Bensound   Hvis du har været udsat for et seksuelt overgreb, kan du få hjælp og rådgivning hos Center for Voldtægtsofre døgnet rundt. Læs mere på   www.voldtaegt.dk   .  Du kan ringe til Lev Uden Vold på 1888, også døgnet rundt, hvis du er berørt af vold i en nær relation. Ring altid 112 eller 114 i akutte situationer.</string>
+					<key>episodeDuration</key>
+					<integer>3851</integer>
+					<key>link</key>
+					<string>https://bauernordic-pods.sharp-stream.com/dk/1032/xtrarapeacademies_8cd8c637_normal.mp3?aw_0_1st.episodeid=373778&amp;aw_0_1st.collectionid=1032&amp;aw_0_1st.bauer_context_ag=%5B%22c%22%2C%22e%22%5D&amp;aw_0_1st.bauer_context_g=b</string>
+					<key>publishedEpoch</key>
+					<real>1777500600.0</real>
+					<key>title</key>
+					<string>Xtra: Mænd deler tips og tricks til voldtægt af bedøvede koner</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Da en yngre kvinde ikke dukkede op til sin egen mors begravelse, blev hendes familie bekymret. Efter længere tid uden lyd og uden aktivitet på hendes konto blev hun meldt savnet. Familien troede ikke på, at hun frivilligt ville forlade alle uden et farvel. Men det troede politiet, så sagen blev ikke for alvor efterforsket, pressen skrev næsten intet om hendes forsvinden, og myndighederne afventede blot, at den 36-årige mor selv dukkede op. Det gjorde hun ikke. Bagefter handler det om en 20-årig kvinde fra København med et ulykkeligt liv. Hun var blevet fyret, hun var alvorligt syg, og hun kunne ikke få den mand, hun elskede. Til sidst valgte hun at indgå en dødspagt med en jævnaldrende mand for at gøre en ende på det hele.&amp;nbsp;  Assisterende klip: Anders Eske Musik: Bensound  Sag 1: 00:12:11 Sag 2: 01:20:40  Bemærk: Tidsangivelserne kan flytte sig lidt som følge af indlagte reklamepauser.  Obs: Episoden indeholder omtale af selvmord. Hvis du har akutte tanker om selvmord, skal du ringe 112. Livslinien er åben for rådgivning fra klokken 11 til 05 på telefon 70 201 201. Mange lokale psykiatriske skadestuer har døgnåbent, også på telefonen. Find mere info om mulighederne for akut hjælp hos Psykiatrifonden  lige her .</string>
+					<key>episodeDuration</key>
+					<integer>7496</integer>
+					<key>link</key>
+					<string>https://bauernordic-pods.sharp-stream.com/dk/1032/moerkelandepisode315_61c2972a_normal.mp3?aw_0_1st.episodeid=373195&amp;aw_0_1st.collectionid=1032&amp;aw_0_1st.bauer_context_ag=%5B%22c%22%2C%22e%22%5D&amp;aw_0_1st.bauer_context_g=b</string>
+					<key>publishedEpoch</key>
+					<real>1777279800.0</real>
+					<key>title</key>
+					<string>Episode 315: Mor forsvinder og dødspagt med kæreste</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://rss.podplaystudio.com/1032.xml</string>
+			<key>genres</key>
+			<array>
+				<string>True Crime</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f1/4e/e6/f14ee6d7-0cde-525e-d094-2e1cbc59e424/mza_3180602248978488067.jpeg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-03</string>
+			<key>selectedName</key>
+			<string>Mørkeland</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>DR P2</string>
+				<key>station_ct</key>
+				<string>Classical music</string>
+				<key>station_id</key>
+				<string>2371</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>DR P2</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Denmark</string>
+				<key>station_source_genre_id</key>
+				<string>87</string>
+				<key>station_source_row_id</key>
+				<string>2371</string>
+				<key>station_url</key>
+				<string>https://live-icy.dr.dk/A/A04H.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>DR P4 Fyn</string>
+				<key>station_ct</key>
+				<string>Fyn Odense</string>
+				<key>station_id</key>
+				<string>4864</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>DR P4 Fyn</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Denmark</string>
+				<key>station_source_genre_id</key>
+				<string>87</string>
+				<key>station_source_row_id</key>
+				<string>4864</string>
+				<key>station_url</key>
+				<string>https://live-icy.dr.dk/A/A07H.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Pop FM</string>
+				<key>station_ct</key>
+				<string>Copenhagen</string>
+				<key>station_id</key>
+				<string>2382</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Pop FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Denmark</string>
+				<key>station_source_genre_id</key>
+				<string>87</string>
+				<key>station_source_row_id</key>
+				<string>2382</string>
+				<key>station_url</key>
+				<string>http://live-bauerdk.sharp-stream.com/popfm128.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio Als</string>
+				<key>station_ct</key>
+				<string>Nordborg</string>
+				<key>station_id</key>
+				<string>2404</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Radio Als</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Denmark</string>
+				<key>station_source_genre_id</key>
+				<string>87</string>
+				<key>station_source_row_id</key>
+				<string>2404</string>
+				<key>station_url</key>
+				<string>http://media.wlmm.dk:80/radioals</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>DR</string>
+			<key>collectionId</key>
+			<string>1500746737</string>
+			<key>collectionName</key>
+			<string>Genstart</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>En russisk influencers opsang til Putin går verden rundt og bliver fortolket som en trussel mod regimet. Men der er også folk, der begynder at spekulere i, om hun i virkeligheden er i ledtog med de russiske myndigheder og bliver brugt som en form for ventilation. Hendes kritik kommer nemlig på et tidspunkt, hvor den russiske befolkning for alvor er begyndt at mærke konsekvenserne af krigen i Ukraine. Så hvem bruger hvem? Det spørger vi Berlingskes Ruslands-korrespondent Emil Rottbøll om i dagens Genstart. Vært: Simon Stefanski.Program publiceret i DR Lyd d. 30. april 2026.</string>
+					<key>episodeDuration</key>
+					<integer>1518</integer>
+					<key>link</key>
+					<string>https://api.dr.dk/podcasts/v1/assets/urn:dr:podcast:item:11802660104/77a1a4b6b8de47a98f2d66acbcdd3ce1266aab0c1961b0c65272e29b6c38f589.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777856400.0</real>
+					<key>title</key>
+					<string>Putins influencer?</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Der går ikke længe før førerløse biler vil køre på de danske veje. I Holland sender man allerede næsten selvkørende biler ud på landets veje og i London tester man den førerløse taxa. Men måske er biler uden chauffører ikke helt så selvkørende, som man kunne gå og drømme om. I dagens Genstart spørger vi journalist og tidligere vært på So en ding, Nikolaj Sonne, om de førerløse biler egentlig er så revolutionerende, som  tech-folkene stillede os i udsigt?Vært: Anna Ingrisch.Program publiceret i DR Lyd d. 29. april 2026.</string>
+					<key>episodeDuration</key>
+					<integer>1528</integer>
+					<key>link</key>
+					<string>https://api.dr.dk/podcasts/v1/assets/urn:dr:podcast:item:11802660103/18c951c3f8aa17adc51da4d5199ff9369d607a7e9811997ba7b0ec7196e394de.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777770000.0</real>
+					<key>title</key>
+					<string>Førerløse biler på vej</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Det lyder først som bakker, der falder til jorden. Men så vælter det ind med sikkerhedsfolk i gallatøj og panikken spreder sig. Det ligner endnu et attentatforsøg på Donald Trump. Særligt da den formodede gerningsmands manifest bliver delt af anonyme kilder. Alligevel kaster et hav af amerikanske borgere sig omgående ud i spekulationer om, at skuddramaet i virkeligheden er...iscenesat. Lasse Engelbrecht, USA journalist i DR, udlægger skudepisoden på Hilton hotel i Washington.Vært: Simon Stefanski.Program publiceret i DR Lyd d. 28. april 2026.</string>
+					<key>episodeDuration</key>
+					<integer>1324</integer>
+					<key>link</key>
+					<string>https://api.dr.dk/podcasts/v1/assets/urn:dr:podcast:item:11802660102/fd5a5924d4542ccb3d76320bb25996d87cb31f059881549065a1a69873442ce8.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777597200.0</real>
+					<key>title</key>
+					<string>Skuddrama til Trump-gallafest</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://api.dr.dk/podcasts/v1/feeds/genstart.xml?format=podcast</string>
+			<key>genres</key>
+			<array>
+				<string>News</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/5f/80/46/5f8046e2-fe5f-584a-2f6f-7c3d63597e6c/mza_4934954313151401315.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-02</string>
+			<key>selectedName</key>
+			<string>Genstart</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Solo FM</string>
+				<key>station_ct</key>
+				<string>Randers</string>
+				<key>station_id</key>
+				<string>2420</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Solo FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Denmark</string>
+				<key>station_source_genre_id</key>
+				<string>87</string>
+				<key>station_source_row_id</key>
+				<string>2420</string>
+				<key>station_url</key>
+				<string>https://radioserver.dk/solo</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>DR</string>
+			<key>collectionId</key>
+			<string>1641067726</string>
+			<key>collectionName</key>
+			<string>Tiden</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>I sager om alvorlig vold mod børn er familier med minoritetsbaggrund overrepræsenteret. Det viser en ny rapport, og det handler blandt andet om berøringsangst, mener Børns Vilkår, som står bag rapporten.Russerne har fået begrænset adgang til en række apps og hjemmesider de seneste måneder, og det har fremkaldt modstand mod det russiske styre. Olie -og gaspriserne stiger, fordi meget af det sidder fast i Hormuzstrædet. Det mærker man tydeligt i Indien, hvor det ikke længere er så nemt at få sig en butter chicken. Vært: Amalie Schroll Munk. Medvirkende: Rasmus Kjeldahl, direktør, Børns Vilkår. Alexander Sjöberg, Asienkorrespondent, Berlingske.</string>
+					<key>episodeDuration</key>
+					<integer>945</integer>
+					<key>link</key>
+					<string>https://api.dr.dk/podcasts/v1/assets/urn:dr:podcast:item:11802651086/c3c30c82ef644b8ad9c0eec872a1330a5f27bd87c7279f44a4d05a3354bab32f.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777856400.0</real>
+					<key>title</key>
+					<string>Ulige børn, russere uden Google og kyllingekrise</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Siden Store Bededag blev afskaffet, har beslutningen været til debat. Faktisk vil et flertal i folketinget have helligdagen tilbage, så hvad står alligevel i vejen for det?De Forenede Arabiske Emirater er ikke længere med i oliesamarbejdet, OPEC. Hvad fortæller det om landets politiske kurs? Og om forholdet til storebroren, Saudi Arabien?Fodbold er følelser, og for AGF-fans sidder både følelser og nerver uden på fodboldtrøjen i de her uger. Aarhusianerne har ikke vundet mesterskabet i snart fire årtier, og lige nu er de så tæt på, at de samtidig risikerer at snuble på målstregen.Vært: Amalie Schroll Munk.Medvirkende: Pia Glud Munksgaard, politisk analytiker, DR.Michael 'Jøden', rapper og AGF-fan.Fannie Agerschou-Madsen, postdoc, RUC.</string>
+					<key>episodeDuration</key>
+					<integer>1090</integer>
+					<key>link</key>
+					<string>https://api.dr.dk/podcasts/v1/assets/urn:dr:podcast:item:11802651085/5c600d7fbad3185f0e90756e295c79ee86f747ea6345946195c786d0932d63b0.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777597200.0</real>
+					<key>title</key>
+					<string>Varm hvede, olie mellem venner og håb i Aarhus</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Den britiske kong Charles besøger i de her dage USA og den amerikanske præsident. På besøget har han leveret nogle opsigtsvækkende politiske budskaber.I mange år har den afdøde narkokonge Pablo Escobars flodheste formeret og bredt sig i Colombia, og den colombianske regering vil have mange af dem aflivet. Men måske kan en indisk rigmand blive flodhestenes redning.Det går lynhurtigt på det kinesiske elbilmarked, og fabrikanterne kæmper særligt om at udvikle de allerbedste batterier, for vinder man batterikrigen, er der meget mere at vinde.Vært: Adrian Busk.Medvirkende: Morten Rønnelund, Storbritnnienkommentator.Philip Róin, Asienkorrespondent, DR.</string>
+					<key>episodeDuration</key>
+					<integer>848</integer>
+					<key>link</key>
+					<string>https://api.dr.dk/podcasts/v1/assets/urn:dr:podcast:item:11802651084/f3f8aadd356e7d38346109b1d53c9d3a8ced5dd468cc789f4ec0cc571a3b6755.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777510800.0</real>
+					<key>title</key>
+					<string>Kongens tale, kokainflodheste og Kinas bilræs</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://api.dr.dk/podcasts/v1/feeds/tiden.xml?format=podcast</string>
+			<key>genres</key>
+			<array>
+				<string>News</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/41/d4/4a/41d44a24-3585-b6d0-b9dc-81a569e89ce2/mza_1050826531220953296.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-03</string>
+			<key>selectedName</key>
+			<string>Tiden</string>
+		</dict>
+	</array>
+</dict>
+</plist>

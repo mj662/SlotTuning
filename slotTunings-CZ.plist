@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>CZ</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>AI REVIVAL Radio (FLAC)</string>
+				<key>station_ct</key>
+				<string>Czechia-AI REVIVAL Radio-AI music</string>
+				<key>station_id</key>
+				<string>7401</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>AI REVIV            AI REVIVAL Radio</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Czech Republic</string>
+				<key>station_source_genre_id</key>
+				<string>96</string>
+				<key>station_source_row_id</key>
+				<string>7401</string>
+				<key>station_url</key>
+				<string>https://stream.airevival.eu/radio.flac</string>
+				<key>station_website</key>
+				<string>https://www.airevival.eu/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>RETRO DJ Rádio (FLAC)</string>
+				<key>station_ct</key>
+				<string>Czechia-RETRO DJ Rádio-Retro</string>
+				<key>station_id</key>
+				<string>7403</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>RETRO DJ            RETRO DJ Rádio</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Czech Republic</string>
+				<key>station_source_genre_id</key>
+				<string>96</string>
+				<key>station_source_row_id</key>
+				<string>7403</string>
+				<key>station_url</key>
+				<string>https://stream.retrodjradio.cz/stream.flac</string>
+				<key>station_website</key>
+				<string>https://retrodjradio.cz/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Kiss 98FM</string>
+				<key>station_ct</key>
+				<string>Czechia-Rádio Kiss-Pop/Dance</string>
+				<key>station_id</key>
+				<string>4092</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Kiss            Kiss</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Czech Republic</string>
+				<key>station_source_genre_id</key>
+				<string>96</string>
+				<key>station_source_row_id</key>
+				<string>4092</string>
+				<key>station_url</key>
+				<string>http://icecast2.play.cz:8000/kiss128aac</string>
+				<key>station_website</key>
+				<string>https://www.kiss.cz/online/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Club Radio</string>
+				<key>station_ct</key>
+				<string>Rosice-ClubRadio-Dance</string>
+				<key>station_id</key>
+				<string>4069</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Club            ClubRadio</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Czech Republic</string>
+				<key>station_source_genre_id</key>
+				<string>96</string>
+				<key>station_source_row_id</key>
+				<string>4069</string>
+				<key>station_url</key>
+				<string>http://radio.ipip.cz:7996/</string>
+				<key>station_website</key>
+				<string>https://www.clubradio.cz/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Expres Radio</string>
+				<key>station_ct</key>
+				<string>Praha-Expres FM-Alternative</string>
+				<key>station_id</key>
+				<string>4082</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Expres            Expres FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Czech Republic</string>
+				<key>station_source_genre_id</key>
+				<string>96</string>
+				<key>station_source_row_id</key>
+				<string>4082</string>
+				<key>station_url</key>
+				<string>http://icecast5.play.cz:8000/expres128mp3</string>
+				<key>station_website</key>
+				<string>https://www.expresfm.cz/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio Impuls</string>
+				<key>station_ct</key>
+				<string>Czechia-Rádio Impuls-Czech pop</string>
+				<key>station_id</key>
+				<string>4106</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Impuls            Rádio Impuls</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Czech Republic</string>
+				<key>station_source_genre_id</key>
+				<string>96</string>
+				<key>station_source_row_id</key>
+				<string>4106</string>
+				<key>station_url</key>
+				<string>https://stream.sepia.sk:8000/impuls128.mp3</string>
+				<key>station_website</key>
+				<string>https://www.impuls.cz/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>RockZone 105.9</string>
+				<key>station_ct</key>
+				<string>Praha-RockZone-Rock</string>
+				<key>station_id</key>
+				<string>4115</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>RockZone            RockZone 105.9</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Czech Republic</string>
+				<key>station_source_genre_id</key>
+				<string>96</string>
+				<key>station_source_row_id</key>
+				<string>4115</string>
+				<key>station_url</key>
+				<string>http://stream.sepia.sk:8000/rockzone128.mp3</string>
+				<key>station_website</key>
+				<string>https://www.rockzone.cz/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Český rozhlas</string>
+			<key>collectionId</key>
+			<string>1458203948</string>
+			<key>collectionName</key>
+			<string>Vinohradská 12</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Koupili firmu za peníze firmy. Umožnila to Zemanova vláda. Tunel jménem Mostecká uhelná. Její vrcholový manažer nakonec odešel od soudu s podmínkou. Jak se dělá bouda na stát? Ve Vinohradské 12 o tom mluví Jana Klímová, hlavní ekonomická analytička Radiožurnálu. Ptá se Matěj Skalický.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Vinohradská 12 můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/ee6095c0-33ac-3526-b8bf-df233af38211?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=375ac25c-cc9f-344e-858e-729a9d3d56e4"&gt;mujRozhlas.cz&lt;/a&gt;.</string>
+					<key>episodeDuration</key>
+					<integer>1375</integer>
+					<key>episodeGUID</key>
+					<string>9662691</string>
+					<key>episodePageURL</key>
+					<string>https://www.mujrozhlas.cz/rapi/view/episode/375ac25c-cc9f-344e-858e-729a9d3d56e4</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bc/66/7c/bc667cc5-0ec8-8b2b-ca13-227b97127337/mza_8980760201968473595.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/media.blubrry.com/vinohradska12/api.rozhlas.cz/data/v2/tools/aod/aHR0cHM6Ly9wbHVzLnJvemhsYXMuY3ovc2l0ZXMvZGVmYXVsdC9maWxlcy9hdWRpb3MvNTA1MTkzYjM0MWY1OWNhMDZlYjc4YzZlODlmYWI5ZDcubXAz.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1797202860.0</real>
+					<key>title</key>
+					<string>Mostecká uhelná: Uhlobaron a bouda na stát</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Akcie, dluhopisy, medvědi a býci. Zisky i pády. Burzovní hazard. Kde se vzaly cenné papíry? A proč jejich hodnotu rozhází pár tweetů Donalda Trumpa? Odpovídá v další epizodě série PRACHY Pavel Hnát z VŠE v Praze. Ptá se Matěj Skalický.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Vinohradská 12 můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/ee6095c0-33ac-3526-b8bf-df233af38211?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=46724bd8-c608-31d3-9a4b-825113a4fd79"&gt;mujRozhlas.cz&lt;/a&gt;.</string>
+					<key>episodeDuration</key>
+					<integer>1462</integer>
+					<key>episodeGUID</key>
+					<string>9658788</string>
+					<key>episodePageURL</key>
+					<string>https://www.mujrozhlas.cz/rapi/view/episode/46724bd8-c608-31d3-9a4b-825113a4fd79</string>
+					<key>image</key>
+					<string>https://portal.rozhlas.cz/sites/default/files/styles/mr_square_large/public/uploader/prachy_final_261021-153337_jneumann.jpg?itok=hrUt2iP2</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/media.blubrry.com/vinohradska12/api.rozhlas.cz/data/v2/tools/aod/aHR0cHM6Ly9wbHVzLnJvemhsYXMuY3ovc2l0ZXMvZGVmYXVsdC9maWxlcy9hdWRpb3MvZDQ1NWEyNTc0ODUzNGQ0YjBmZWJlOWMxNDJlMzc2OGEubXAz.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1797030060.0</real>
+					<key>title</key>
+					<string>PRACHY, VIII. díl: Burzy</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Vize a vyhazovy ministra Klempíře. Proč dal za jediný rok sbohem tolika lidem? Jaký je jeho dlouhodobý plán, jak vést ministerstvo kultury? A nehrozí mu, že by dostal padáka on sám? Hostem Vinohradské 12 je komentátor magazínu Euro a šéfredaktor časopisu Přítomnost Petr Fischer. Ptá se Matěj Skalický.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Vinohradská 12 můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/ee6095c0-33ac-3526-b8bf-df233af38211?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=716299a3-9be7-333a-a88e-6174945dae0a"&gt;mujRozhlas.cz&lt;/a&gt;.</string>
+					<key>episodeDuration</key>
+					<integer>1403</integer>
+					<key>episodeGUID</key>
+					<string>9662407</string>
+					<key>episodePageURL</key>
+					<string>https://www.mujrozhlas.cz/rapi/view/episode/716299a3-9be7-333a-a88e-6174945dae0a</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bc/66/7c/bc667cc5-0ec8-8b2b-ca13-227b97127337/mza_8980760201968473595.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/media.blubrry.com/vinohradska12/api.rozhlas.cz/data/v2/tools/aod/aHR0cHM6Ly9wbHVzLnJvemhsYXMuY3ovc2l0ZXMvZGVmYXVsdC9maWxlcy9hdWRpb3MvOGFjYzVhODY4ZWZkMzk0Y2NhMDY0ZTI1NTA2MzVmZmIubXAz.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796943660.0</real>
+					<key>title</key>
+					<string>Vize a vyhazovy ministra Klempíře</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://api.mujrozhlas.cz/rss/podcast/ee6095c0-33ac-3526-b8bf-df233af38211.rss</string>
+			<key>genres</key>
+			<array>
+				<string>News</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bc/66/7c/bc667cc5-0ec8-8b2b-ca13-227b97127337/mza_8980760201968473595.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-13</string>
+			<key>selectedName</key>
+			<string>Vinohrad</string>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Seznam Zprávy</string>
+			<key>collectionId</key>
+			<string>1510803097</string>
+			<key>collectionName</key>
+			<string>Vlevo dole</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>&lt;p&gt;Skoro nemine den, kdy by někdo neoznámil přestup mezi národoveckými a krajně pravicovými stranami. Evidentně vypukl nelítostný souboj o to, kdo se stane nástupcem Tomia Okamury.&lt;/p&gt;
+&lt;p&gt;Největší ambice dnes mají šéf hnutí PRO Jindřich Rajchl a předseda Svobodných Libor Vondráček. Pikantní je, že do tohohle hemžení se zapojili i dva bývalí prezidenti. Miloš Zeman podporuje tvrďáka Rajchla, Václav Klaus zas vidí budoucnost v mladším Vondráčkovi.&lt;/p&gt;
+&lt;p&gt;Co a proč se to děje? Rozhodne ve volbách cena kostky másla, nebo rasismus a nenávist k migrantům? A víte, kdo vedle vás sedí v divadle? Pusťte si celou epizodu Vlevo dole.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;---&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;👉🏻 &lt;strong&gt;Přidejte se do&lt;/strong&gt; &lt;strong&gt;&lt;a href="https://www.facebook.com/groups/850405531335206" target="_blank"&gt;FB skupiny Vlevo dole&lt;/a&gt;.&lt;/strong&gt; 👈🏻&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;---&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.seznamzpravy.cz/sekce/vlevo-dole" target="_blank"&gt;Vlevo dole&lt;/a&gt; řeší politické kauzy, boje o vliv i šeptandu z kuloárů Sněmovny. Vychází každou středu v poledne.&lt;/li&gt;
+&lt;li&gt;Podcast pro vás připravují Lucie Stuchlíková (&lt;a href="https://twitter.com/StuchlikovLucie" target="_blank"&gt;@StuchlikovLucie&lt;/a&gt;) a Václav Dolejší (&lt;a href="https://twitter.com/vacdol" target="_blank"&gt;@VacDol&lt;/a&gt;), reportéři Seznam Zpráv.&lt;/li&gt;
+&lt;li&gt;Trojnásobný vítěz soutěže Podcast roku ve zpravodajské kategorii.&lt;/li&gt;
+&lt;li&gt;Další podcasty, ale taky články, komentáře a videa najdete na zpravodajském serveru Seznam Zprávy. Poslouchejte nás na &lt;a href="https://www.seznamzpravy.cz/sekce/podcasty-rozhovory-audio" target="_blank"&gt;webu Seznam Zpráv&lt;/a&gt;, na &lt;a href="https://podcasty.seznam.cz/" target="_blank"&gt;Podcasty.cz&lt;/a&gt; nebo ve své oblíbené podcastové aplikaci.&lt;/li&gt;
+&lt;li&gt;Své názory, návrhy, otázky, stížnosti nebo pochvaly nám můžete posílat na adresu &lt;a href="mailto:audio@sz.cz" target="_blank"&gt;audio@sz.cz&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Sledujte @SeznamZpravy na sociálních sítích: &lt;a href="http://twitter.com/seznamzpravy" target="_blank"&gt;Twitter&lt;/a&gt; // &lt;a href="http://facebook.com/seznamzpravy" target="_blank"&gt;Facebook&lt;/a&gt; // &lt;a href="http://instagram.com/seznamzpravy" target="_blank"&gt;Instagram&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Seznam Zprávy jsou zdrojem původních informací, nezávislé investigace, originální publicistiky.&lt;/li&gt;
+&lt;/ul&gt;
+</string>
+					<key>episodeDuration</key>
+					<integer>3134</integer>
+					<key>episodeGUID</key>
+					<string>9c2256e4-6b9a-493f-bf6a-691e49033c9c</string>
+					<key>episodePageURL</key>
+					<string>https://www.seznamzpravy.cz/clanek/322451</string>
+					<key>image</key>
+					<string>https://d47-a.sdn.cz/d_47/c_img_qC_A/nO2CysqjGrBgjUXF5wG0Hpfs/8683.jpeg?fl=crr,1%7Cres,1400,1400,1,,1</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/media.podcasty.seznam.cz/asset/878772.mp3?l=76610443</string>
+					<key>publishedEpoch</key>
+					<real>1796797200.0</real>
+					<key>title</key>
+					<string>Kdo nahradí Okamuru v čele ultrapravice? Hledají i Zeman a Klaus</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>&lt;p&gt;V tuzemské politické debatě bylo dlouho téma zvyšování daní naprosté tabu. Teď nastal zlom: politici napříč stranami se už nebojí mluvit o vyšších odvodech státu. Co se změnilo?&lt;/p&gt;
+&lt;p&gt;Možná i ti nejpravicovější bijci nakonec zjistili, že jinak každoroční stamiliardové schodky - rozdíly mezi příjmy a výdaji státu - prostě zlikvidovat nejde. Teprve po příchodu k moci jim došlo, že škrtat desítky miliard není tak snadné, jak se to zdálo z opozičních lavic.&lt;/p&gt;
+&lt;p&gt;Jak chtějí s daněmi zacházet vládní i opoziční strany? Dozvíte se v Reaktoru.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;---&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;👉🏻 &lt;strong&gt;Přidejte se do&lt;/strong&gt; &lt;strong&gt;&lt;a href="https://www.facebook.com/groups/850405531335206" target="_blank"&gt;FB skupiny Vlevo dole&lt;/a&gt;.&lt;/strong&gt; 👈🏻&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;---&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.seznamzpravy.cz/sekce/vlevo-dole" target="_blank"&gt;Vlevo dole&lt;/a&gt; řeší politické kauzy, boje o vliv i šeptandu z kuloárů Sněmovny. Vychází každou středu v poledne.&lt;/li&gt;
+&lt;li&gt;Podcast pro vás připravují Lucie Stuchlíková (&lt;a href="https://twitter.com/StuchlikovLucie" target="_blank"&gt;@StuchlikovLucie&lt;/a&gt;) a Václav Dolejší (&lt;a href="https://twitter.com/vacdol" target="_blank"&gt;@VacDol&lt;/a&gt;), reportéři Seznam Zpráv.&lt;/li&gt;
+&lt;li&gt;Trojnásobný vítěz soutěže Podcast roku ve zpravodajské kategorii.&lt;/li&gt;
+&lt;li&gt;Další podcasty, ale taky články, komentáře a videa najdete na zpravodajském serveru Seznam Zprávy. Poslouchejte nás na &lt;a href="https://www.seznamzpravy.cz/sekce/podcasty-rozhovory-audio" target="_blank"&gt;webu Seznam Zpráv&lt;/a&gt;, na &lt;a href="https://podcasty.seznam.cz/" target="_blank"&gt;Podcasty.cz&lt;/a&gt; nebo ve své oblíbené podcastové aplikaci.&lt;/li&gt;
+&lt;li&gt;Své názory, návrhy, otázky, stížnosti nebo pochvaly nám můžete posílat na adresu &lt;a href="mailto:audio@sz.cz" target="_blank"&gt;audio@sz.cz&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Sledujte @SeznamZpravy na sociálních sítích: &lt;a href="http://twitter.com/seznamzpravy" target="_blank"&gt;Twitter&lt;/a&gt; // &lt;a href="http://facebook.com/seznamzpravy" target="_blank"&gt;Facebook&lt;/a&gt; // &lt;a href="http://instagram.com/seznamzpravy" target="_blank"&gt;Instagram&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Seznam Zprávy jsou zdrojem původních informací, nezávislé investigace, originální publicistiky.&lt;/li&gt;
+&lt;/ul&gt;
+</string>
+					<key>episodeDuration</key>
+					<integer>2300</integer>
+					<key>episodeGUID</key>
+					<string>4d6da55d-4ed1-41eb-b2e0-8af00b59ab08</string>
+					<key>episodePageURL</key>
+					<string>https://www.seznamzpravy.cz/clanek/322187</string>
+					<key>image</key>
+					<string>https://d47-a.sdn.cz/d_47/c_img_qI_A/n10alaFkC3TSsDLYIihXT7/2398.png?fl=crr,1%7Cres,1400,1400,1,,1</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/media.podcasty.seznam.cz/asset/875310.mp3?l=56589120</string>
+					<key>publishedEpoch</key>
+					<real>1796388000.0</real>
+					<key>title</key>
+					<string>Daně se budou zvyšovat. Je to jisté, ať už bude u vlády kdokoliv</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>&lt;p&gt;Situace na ministerstvu obrany znepokojila prezidenta natolik, že veřejně vyrazil s kritikou Jaromíra Zůny. Spokojený s řízením ministerstva není ani premiér Andrej Babiš.&lt;/p&gt;
+&lt;p&gt;Jak v minulých dnech popsaly Seznam Zprávy, skutečným „ministrem“ je náměstek Radovan Vích, bývalý poslanec SPD s proruskými názory a prodloužená ruka šéfa strany Tomia Okamury.&lt;/p&gt;
+&lt;p&gt;Jak silná opravdu je Zůnova pozice? Jak Okamura obchází Andreje Babiše? A jak je možné, že si to premiér nechá líbit? Poslechněte si celou epizodu Vlevo dole!&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;---&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;👉🏻 &lt;strong&gt;Přidejte se do&lt;/strong&gt; &lt;strong&gt;&lt;a href="https://www.facebook.com/groups/850405531335206" target="_blank"&gt;FB skupiny Vlevo dole&lt;/a&gt;.&lt;/strong&gt; 👈🏻&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;---&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.seznamzpravy.cz/sekce/vlevo-dole" target="_blank"&gt;Vlevo dole&lt;/a&gt; řeší politické kauzy, boje o vliv i šeptandu z kuloárů Sněmovny. Vychází každou středu v poledne.&lt;/li&gt;
+&lt;li&gt;Podcast pro vás připravují Lucie Stuchlíková (&lt;a href="https://twitter.com/StuchlikovLucie" target="_blank"&gt;@StuchlikovLucie&lt;/a&gt;) a Václav Dolejší (&lt;a href="https://twitter.com/vacdol" target="_blank"&gt;@VacDol&lt;/a&gt;), reportéři Seznam Zpráv.&lt;/li&gt;
+&lt;li&gt;Trojnásobný vítěz soutěže Podcast roku ve zpravodajské kategorii.&lt;/li&gt;
+&lt;li&gt;Další podcasty, ale taky články, komentáře a videa najdete na zpravodajském serveru Seznam Zprávy. Poslouchejte nás na &lt;a href="https://www.seznamzpravy.cz/sekce/podcasty-rozhovory-audio" target="_blank"&gt;webu Seznam Zpráv&lt;/a&gt;, na &lt;a href="https://podcasty.seznam.cz/" target="_blank"&gt;Podcasty.cz&lt;/a&gt; nebo ve své oblíbené podcastové aplikaci.&lt;/li&gt;
+&lt;li&gt;Své názory, návrhy, otázky, stížnosti nebo pochvaly nám můžete posílat na adresu &lt;a href="mailto:audio@sz.cz" target="_blank"&gt;audio@sz.cz&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Sledujte @SeznamZpravy na sociálních sítích: &lt;a href="http://twitter.com/seznamzpravy" target="_blank"&gt;Twitter&lt;/a&gt; // &lt;a href="http://facebook.com/seznamzpravy" target="_blank"&gt;Facebook&lt;/a&gt; // &lt;a href="http://instagram.com/seznamzpravy" target="_blank"&gt;Instagram&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Seznam Zprávy jsou zdrojem původních informací, nezávislé investigace, originální publicistiky.&lt;/li&gt;
+&lt;/ul&gt;
+</string>
+					<key>episodeDuration</key>
+					<integer>2597</integer>
+					<key>episodeGUID</key>
+					<string>03604836-4ac2-4332-8d0c-866b49340671</string>
+					<key>episodePageURL</key>
+					<string>https://podcasty.seznam.cz/podcast/vlevo-dole/873315</string>
+					<key>image</key>
+					<string>https://d47-a.sdn.cz/d_47/c_img_qC_A/nO2CysqjGrBgjUXF5wG0Hpfs/8683.jpeg?fl=crr,1%7Cres,1400,1400,1,,1</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/media.podcasty.seznam.cz/asset/873315.mp3?l=63728732</string>
+					<key>publishedEpoch</key>
+					<real>1796192400.0</real>
+					<key>title</key>
+					<string>Nespokojený prezident zaútočil na Zůnu. Co byla poslední kapka?</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://rss.podcasty.seznam.cz/podcast/vlevo-dole/id5.rss</string>
+			<key>genres</key>
+			<array>
+				<string>News Commentary</string>
+				<string>Podcasts</string>
+				<string>News</string>
+				<string>Government</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3f/5f/db/3f5fdb8a-d5a6-1238-b8ea-78506e713fd9/mza_13632375387459427737.jpeg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-09</string>
+			<key>selectedName</key>
+			<string>Vlevo</string>
+		</dict>
+	</array>
+</dict>
+</plist>

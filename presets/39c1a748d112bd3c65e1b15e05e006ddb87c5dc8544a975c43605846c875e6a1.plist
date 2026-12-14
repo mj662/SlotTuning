@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>DE</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Charivari 95.5</string>
+				<key>station_ct</key>
+				<string>München-Pop</string>
+				<key>station_id</key>
+				<string>2599</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>95.5      Charivari</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Germany South</string>
+				<key>station_source_genre_id</key>
+				<string>155</string>
+				<key>station_source_row_id</key>
+				<string>2599</string>
+				<key>station_url</key>
+				<string>https://live.stream.charivari.de/955charivari-webradio?aggregator=other</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Charivari 95.5</string>
+				<key>station_ct</key>
+				<string>München-Party Hit Mix</string>
+				<key>station_id</key>
+				<string>2600</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>PartyMix  Charivari Partyhitmix</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Germany South</string>
+				<key>station_source_genre_id</key>
+				<string>155</string>
+				<key>station_source_row_id</key>
+				<string>2600</string>
+				<key>station_url</key>
+				<string>https://live.stream.charivari.de/955charivari-partyhitmix?aggregator=other</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>FFH Jazz</string>
+				<key>station_ct</key>
+				<string>Frankfurt-Jazz</string>
+				<key>station_id</key>
+				<string>729</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>FFH Jazz</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Germany Central</string>
+				<key>station_source_genre_id</key>
+				<string>153</string>
+				<key>station_source_row_id</key>
+				<string>729</string>
+				<key>station_url</key>
+				<string>https://mp3.ffh.de/radioffh/hqlivestream.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>HitRadio</string>
+				<key>station_ct</key>
+				<string>Niedersachsen Hannover</string>
+				<key>station_id</key>
+				<string>2649</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>HitRadio</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Germany Central</string>
+				<key>station_source_genre_id</key>
+				<string>153</string>
+				<key>station_source_row_id</key>
+				<string>2649</string>
+				<key>station_url</key>
+				<string>https://stream.antenne.com/hra-nds/mp3-128/listenliveeu/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>NDR 1 95.8</string>
+				<key>station_ct</key>
+				<string>Niedersachsen Osnabrück</string>
+				<key>station_id</key>
+				<string>5699</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>NDR 1 95.8</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Germany Central</string>
+				<key>station_source_genre_id</key>
+				<string>153</string>
+				<key>station_source_row_id</key>
+				<string>5699</string>
+				<key>station_url</key>
+				<string>https://www.ndr.de/resources/metadaten/audio/m3u/ndr1niedersachsen_os.m3u</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>DLF</string>
+				<key>station_ct</key>
+				<string>Koeln-News speech</string>
+				<key>station_id</key>
+				<string>2625</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>DLF</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Germany Natl</string>
+				<key>station_source_genre_id</key>
+				<string>75</string>
+				<key>station_source_row_id</key>
+				<string>2625</string>
+				<key>station_url</key>
+				<string>https://st01.dlf.de/dlf/01/128/mp3/stream.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Leonie Bartsch &amp; Linn Schütze</string>
+			<key>collectionId</key>
+			<string>1486608425</string>
+			<key>collectionName</key>
+			<string>MORD AUF EX</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>#301: Im August 2017 will die junge Investigativjournalistin Kim Wall den bekannten dänischen Erfinder Peter Madsen zum Interview treffen. Er lädt sie auf eine Fahrt mit seinem selbstgebauten U-Boot ein. Kim ist begeistert. Sie lässt die Abschiesparty, die sie und ihr Freund heute Abend veranstalten, sausen und geht die wenigen Meter zum Bootsanleger.Doch nach mehreren Stunden kehrt die 30-Jährige nicht zurück. Auch das U-Boot bleibt verschwunden. Zuerst sucht nur Kims Freund nach ihr, bald schon Hubschrauber und Polizeiboote. Schließlich taucht Madsen wieder auf. Allein. Seine widersprüchlichen Aussagen werfen schnell Fragen auf. Was ist in der UC3 Nautilus passiert? Und wo ist Kim?Triggerwarnung: Sexuelle GewaltQuellen (Auswahl)Buch “Kim Wall” von Ingrid und Joachim Wall[Doku](https://www.netflix.com/de/title/80239100) “In die Tiefe: Der Mord auf dem U-Boot” [Artikel](https://www.spiegel.de/panorama/kim-wall-interview-mit-den-eltern-der-ermordeten-schwedischen-journalistin-a-62ba83c8-324e-4947-aaed-0cfd0be9d23a) Der SpiegelEine Produktion von Auf Ex ProductionsHosts: Leonie Bartsch, Linn SchützeRecherche: Antonia Fischer, Anja SchaubergerRedaktion: Antonia FischerProduktion: Lorenz SchützeMehr Informationen, Bilder und Videos zum Fall findet ihr auf Social Media unter @mordaufexpodcastPrivat könnt ihr uns auch auf Instagram folgen: @leonie_bartsch &amp; @linnschuetzeDu möchtest mehr über unsere Werbepartner erfahren? [**Hier findest du alle Infos &amp; Rabatte!**](https://linktr.ee/MordaufEx)Du möchtest Werbung in diesem Podcast schalten? [**Dann erfahre hier mehr über die Werbemöglichkeiten bei Seven.One Audio!**](https://www.seven.one/portfolio/sevenone-audio)</string>
+					<key>episodeDuration</key>
+					<integer>4632</integer>
+					<key>link</key>
+					<string>https://audio.podigee-cdn.net/2468044-m-ffb6a057fcb3711f2e2a23d82c19e113.mp3?source=feed</string>
+					<key>publishedEpoch</key>
+					<real>1777845660.0</real>
+					<key>title</key>
+					<string>Unter Wasser</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>#300: Seit 16 Jahren gibt es für Andreas Darsow keine Freiheit. Er wurde 2010 für den Doppelmord an dem Ehepaar Toll und den versuchten Mord an ihrer Tochter verhaftet und anschließend verurteilt. Aber das könnte sich bald ändern. Denn am 22. November 2024 hat das Landgericht Marburg entschieden, dass Andreas Darsow auf Bewährung freikommen könnte. Das könnte im Mai 2026 so weit sein. Also: Wenn ihr jetzt die Folge hört, in wenigen Tagen. Bei all den Geschichten, die wir bisher erzählt haben, hat uns und anscheinend auch euch ein Fall nicht mehr losgelassen. Immer wieder habt ihr uns gefragt: Wann kommt ein Update zu Andreas Darsow? Wann kommt er frei? In unserer Jubiläumsfolge werden wir genau diese Fragen beantworten. Dafür haben wir mit Expert:innen und mit Andreas Darsow selbst gesprochen.DANKE, dass ihr uns schon seit 300 Folgen begleitet! 🫶 Wir sind überwältig davon, was wir alles in den letzten Jahren gemeinsam und vor allem dank euch erleben durften. Wir freuen uns jedes Mal aufs Neue, dass ihr uns zuhört und Teil unseres Monday Morning Podcastclubs seid. ❤️Eine Produktion von Auf Ex ProductionsHosts: Leonie Bartsch, Linn SchützeRecherche: Linn SchützeRedaktion: Antonia FischerProduktion: Lorenz SchützeInterviewpartner:innen: Andreas und Anja Darsow, Dr. Thomas Galli, Laura Farina DiederichsRechtliche Abnahme: Jan-Christian HochmannMehr Informationen, Bilder und Videos zum Fall findet ihr auf Social Media unter @mordaufexpodcastPrivat könnt ihr uns auch auf Instagram folgen: @leonie_bartsch &amp; @linnschuetzeDu möchtest mehr über unsere Werbepartner erfahren? [**Hier findest du alle Infos &amp; Rabatte!**](https://linktr.ee/MordaufEx)Du möchtest Werbung in diesem Podcast schalten? [**Dann erfahre hier mehr über die Werbemöglichkeiten bei Seven.One Audio!**](https://www.seven.one/portfolio/sevenone-audio)</string>
+					<key>episodeDuration</key>
+					<integer>3056</integer>
+					<key>link</key>
+					<string>https://audio.podigee-cdn.net/2455592-m-d109f80e709fb8d25c2e314421915a55.mp3?source=feed</string>
+					<key>publishedEpoch</key>
+					<real>1777240860.0</real>
+					<key>title</key>
+					<string>Freiheit für Andreas Darsow?</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>#299: Doan hat einen großen Traum: Sie will Schauspielerin werden und berühmt sein. Deshalb kommt es der 28-Jährigen gerade recht, als sie das Angebot bekommt, für eine japanische TV-Sendung Prankvideos zu drehen. Gemeinsam mit dem Produzenten dreht sie ein paar Übungsvideos. Am finalen Drehtag soll Doan am Flughafen von Kuala Lumpur einem Schauspieler Babyöl ins Gesicht schmieren. Der Mann wirkt überrascht, er taumelt. Doan ist stolz: Der Prank war ein voller Erfolg! Doch zwei Tage später wird Doan verhaftet. Der Tatvorwurf lautet: Mord. Der Fall wird schnell zu einem politischen Skandal – denn der angebliche Schauspieler ist jemand ganz anderes.Quellen (Auswahl)Doku "Assasins: Brudermord in Kuala Lumpur" Interview [Japan Forward](https://www.youtube.com/watch?v=FX13K7OdoRs)Artikel [DW](https://www.dw.com/de/das-nervengift-vx-zehnmal-giftiger-als-sarin/a-37705524)Artikel [Der Spiegel](https://www.spiegel.de/politik/ausland/kim-attentat-vietnamesin-zu-drei-jahren-und-vier-monaten-haft-verurteilt-a-1260591.html)Eine Produktion von Auf Ex ProductionsHosts: Leonie Bartsch, Linn SchützeRecherche: Leonie Bartsch, Maike FryeRedaktion: Antonia FischerProduktion: Lorenz SchützeMehr Informationen, Bilder und Videos zum Fall findet ihr auf Social Media unter @mordaufexpodcastPrivat könnt ihr uns auch auf Instagram folgen: @leonie_bartsch &amp; @linnschuetzeDu möchtest mehr über unsere Werbepartner erfahren? [**Hier findest du alle Infos &amp; Rabatte!**](https://linktr.ee/MordaufEx)Du möchtest Werbung in diesem Podcast schalten? [**Dann erfahre hier mehr über die Werbemöglichkeiten bei Seven.One Audio!**](https://www.seven.one/portfolio/sevenone-audio)</string>
+					<key>episodeDuration</key>
+					<integer>6513</integer>
+					<key>link</key>
+					<string>https://audio.podigee-cdn.net/2444785-m-5d61f65166e0af2ec770e133752fb659.mp3?source=feed</string>
+					<key>publishedEpoch</key>
+					<real>1776636060.0</real>
+					<key>title</key>
+					<string>Tödlicher Prank</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://mordaufex.podigee.io/feed/mp3</string>
+			<key>genres</key>
+			<array>
+				<string>Wahre Kriminalfälle</string>
+				<string>Podcasts</string>
+				<string>Geschichte</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b9/17/07/b91707ba-b4bf-2021-bafe-b4dd1e1f0196/mza_6370841172422755338.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-26</string>
+			<key>selectedName</key>
+			<string>MORD AUF EX</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio Teddy</string>
+				<key>station_ct</key>
+				<string>Livestream</string>
+				<key>station_id</key>
+				<string>2707</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Radio Teddy</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Germany Natl</string>
+				<key>station_source_genre_id</key>
+				<string>75</string>
+				<key>station_source_row_id</key>
+				<string>2707</string>
+				<key>station_url</key>
+				<string>https://streamtdy.ir-media-tec.com/live/mp3-128/web/play.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>WELT</string>
+			<key>collectionId</key>
+			<string>1549709271</string>
+			<key>collectionName</key>
+			<string>Alles auf Aktien – Die täglichen Finanzen-News</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>In der heutigen Folge sprechen die Finanzjournalisten Daniel Eckert und Lea Oetjen über die Lehren aus der ersten Hauptversammlung von Berkshire Hathaway nach Warren Buffett, einen Kurssprung bei Atlassian und die Wahrheit hinter der „Sell in May“-Börsenweisheit. Außerdem geht es um Microsoft, Meta, Amazon, Alphabet, Apple, Volkswagen, Porsche, Traton, Stellantis, BASF, Vincorion, Colgate-Palmolive, Beiersdorf, BMW, Mercedes-Benz, American Express, Coca-Cola, Munich Re und Amundi Core Stoxx Europe 600 ETF thesaurierend (WKN: LYX0Q0). Anzeige: Diese Folge enthält Werbung für Smartbroker+. Depot eröffnen &amp; 60 € ETF sichern! Riesige ETF-Auswahl, flexible Trades &amp; persönlicher Support bei Smartbroker+. Alle Informationen gibt es unter: https://get.smartbrokerplus.de/triple-aaa-podcast/Noch mehr "Alles auf Aktien" findet Ihr bei WELTplus und Apple Podcasts – inklusive aller Artikel der Hosts. Hier bei WELT: https://www.welt.de/podcasts/alles-auf-aktien/plus247399208/Boersen-Podcast-AAA-Bonus-Folgen-Jede-Woche-noch-mehr-Antworten-auf-Eure-Boersen-Fragen.html.Hier könnt ihr den AAA-Newsletter abonnieren: https://www.welt.de/newsletter/article232797673/Alles-auf-Aktien-Der-taegliche-Boersen-Newsletter-fuer-WELTplus-Abonnenten.htmlUnd - ganz neu: AAA gibt es jetzt auch auf Instagram: https://www.instagram.com/alles_auf_aktien/Disclaimer: Die im Podcast besprochenen Aktien und Fonds stellen keine spezifischen Kauf- oder Anlage-Empfehlungen dar. Die Moderatoren und der Verlag haften nicht für etwaige Verluste, die aufgrund der Umsetzung der Gedanken oder Ideen entstehen.Hörtipps: Für alle, die noch mehr wissen wollen: Holger Zschäpitz können Sie jede Woche im Finanz- und Wirtschaftspodcast "Deffner&amp;Zschäpitz" hören. +++ Werbung +++Du möchtest mehr über unsere Werbepartner erfahren? Hier findest du alle Infos &amp; Rabatte! https://linktr.ee/alles_auf_aktienImpressum: https://www.welt.de/services/article7893735/Impressum.htmlDatenschutz: https://www.welt.de/services/article157550705/Datenschutzerklaerung-WELT-DIGITAL.html</string>
+					<key>episodeDuration</key>
+					<integer>1708</integer>
+					<key>image</key>
+					<string>https://images.podigee-cdn.net/0x,sT2mFweW_EpDntljnp472I-UX6s4WXLqr_wCbnZ5BW9k=/https://main.podigee-cdn.net/uploads/u2251/13c787e8-4bc1-40d8-ae71-493720935bc9.jpg</string>
+					<key>link</key>
+					<string>https://audio.podigee-cdn.net/2468393-m-47c83feed893afb48fec3acdcecb5492.mp3?source=feed</string>
+					<key>publishedEpoch</key>
+					<real>1777863540.0</real>
+					<key>title</key>
+					<string>Zollschock für deutsche Autobauer und der paradoxe NACHO-Trade</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>In dieser Samstagsfolge von “Alles auf Aktien” feiern wir ein Comeback. Die Rückkehr der Klartexters aus der Podcast-Rente. Wir haben ihn gelockt und er hat angebissen. Zu spannend ist die aktuelle Lage. Der Megatrend KI disruptiert die Welt, der Standort Deutschland schwächelt wie nie und die digitale Elite trifft sich in drei Tagen zum großen OMR-Event. Da musste er einfach zu AAA kommen. Und er wird Euch nicht enttäuschen. Unser Gast kritisiert das Homeoffice-Risiko, stellt eine Polen-These auf und wagt eine Akademiker-Handwerker-Analyse. Später dann wird es laut – und emotional. Es geht um das Ende aller Feiertage, eine Kündigungsschutz-Reform und das Wunderspritzer-Geständnis. Ein Gespräch mit Sven Schmidt.Wir freuen uns an Feedback über aaa@welt.de.Noch mehr "Alles auf Aktien" findet Ihr bei WELTplus und Apple Podcasts – inklusive aller Artikel der Hosts. Hier bei WELT: https://www.welt.de/podcasts/alles-auf-aktien/plus247399208/Boersen-Podcast-AAA-Bonus-Folgen-Jede-Woche-noch-mehr-Antworten-auf-Eure-Boersen-Fragen.html.Hier könnt ihr den AAA-Newsletter abonnieren: https://www.welt.de/newsletter/article232797673/Alles-auf-Aktien-Der-taegliche-Boersen-Newsletter-fuer-WELTplus-Abonnenten.htmlUnd - ganz neu: AAA gibt es jetzt auch auf Instagram: https://www.instagram.com/alles_auf_aktien/Disclaimer: Die im Podcast besprochenen Aktien und Fonds stellen keine spezifischen Kauf- oder Anlage-Empfehlungen dar. Die Moderatoren und der Verlag haften nicht für etwaige Verluste, die aufgrund der Umsetzung der Gedanken oder Ideen entstehen.Hörtipps: Für alle, die noch mehr wissen wollen: Holger Zschäpitz können Sie jede Woche im Finanz- und Wirtschaftspodcast "Deffner&amp;Zschäpitz" hören. +++ Werbung +++Du möchtest mehr über unsere Werbepartner erfahren? Hier findest du alle Infos &amp; Rabatte! https://linktr.ee/alles_auf_aktienImpressum: https://www.welt.de/services/article7893735/Impressum.htmlDatenschutz: https://www.welt.de/services/article157550705/Datenschutzerklaerung-WELT-DIGITAL.html</string>
+					<key>episodeDuration</key>
+					<integer>6684</integer>
+					<key>link</key>
+					<string>https://audio.podigee-cdn.net/2468390-m-ba18187e8afcec31c8a1b8a65dfc9e55.mp3?source=feed</string>
+					<key>publishedEpoch</key>
+					<real>1777690740.0</real>
+					<key>title</key>
+					<string>Wunderspritze, Polen-Jubel, AAA-Angst – das Klartexter-Comeback</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>In der heutigen Folge sprechen die Finanzjournalisten Lea Oetjen und Holger Zschäpitz über resiliente Börsen, das „graue Nashorn“ in China und ein dickes Versprechen bei Qualcomm. Außerdem geht es um Alphabet, Amazon, Microsoft, Meta, Robinhood, Bloom Energy, Plug Power, Fuelcell Energy, Siemens Healthineers, GE HealthCare, Adidas, Scout24, Mercedes-Benz, Deutsche Bank, DWS, Inovance, Siasun Robot &amp; Automation, Estun Automation, iShares Automation &amp; Robotics ETF (WKN: A2ANH0) und L&amp;G ROBO Global Robotics and Automation ETF (WKN: A12DB1). Wir freuen uns an Feedback über aaa@welt.de.Noch mehr "Alles auf Aktien" findet Ihr bei WELTplus und Apple Podcasts – inklusive aller Artikel der Hosts. Hier bei WELT: https://www.welt.de/podcasts/alles-auf-aktien/plus247399208/Boersen-Podcast-AAA-Bonus-Folgen-Jede-Woche-noch-mehr-Antworten-auf-Eure-Boersen-Fragen.html.Hier könnt ihr den AAA-Newsletter abonnieren: https://www.welt.de/newsletter/article232797673/Alles-auf-Aktien-Der-taegliche-Boersen-Newsletter-fuer-WELTplus-Abonnenten.htmlUnd - ganz neu: AAA gibt es jetzt auch auf Instagram: https://www.instagram.com/alles_auf_aktien/Disclaimer: Die im Podcast besprochenen Aktien und Fonds stellen keine spezifischen Kauf- oder Anlage-Empfehlungen dar. Die Moderatoren und der Verlag haften nicht für etwaige Verluste, die aufgrund der Umsetzung der Gedanken oder Ideen entstehen.Hörtipps: Für alle, die noch mehr wissen wollen: Holger Zschäpitz können Sie jede Woche im Finanz- und Wirtschaftspodcast "Deffner&amp;Zschäpitz" hören. +++ Werbung +++Du möchtest mehr über unsere Werbepartner erfahren? Hier findest du alle Infos &amp; Rabatte! https://linktr.ee/alles_auf_aktienImpressum: https://www.welt.de/services/article7893735/Impressum.htmlDatenschutz: https://www.welt.de/services/article157550705/Datenschutzerklaerung-WELT-DIGITAL.html</string>
+					<key>episodeDuration</key>
+					<integer>1619</integer>
+					<key>image</key>
+					<string>https://images.podigee-cdn.net/0x,sv_sH7GTeTeOapxXzWSiPTCtZfJw5snYM7LSnb0SwHSE=/https://main.podigee-cdn.net/uploads/u2251/10d28367-0a6c-459c-94f2-5474294b4522.jpg</string>
+					<key>link</key>
+					<string>https://audio.podigee-cdn.net/2468380-m-48f9650dd1bbbb3c2fed844067927a65.mp3?source=feed</string>
+					<key>publishedEpoch</key>
+					<real>1777517940.0</real>
+					<key>title</key>
+					<string>Die große Big-Tech-Analyse und ein politisches Beben bei der Fed</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://allesaufaktien.podigee.io/feed/mp3</string>
+			<key>genres</key>
+			<array>
+				<string>Geldanlage</string>
+				<string>Podcasts</string>
+				<string>Wirtschaft</string>
+				<string>Nachrichten</string>
+				<string>Wirtschaftsnachrichten</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b2/58/51/b25851aa-8d3c-e07c-32ca-6448fd13ae58/mza_17262563778469826471.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-03</string>
+			<key>selectedName</key>
+			<string>Alles auf Aktien – Die täglichen Finanzen-News</string>
+		</dict>
+	</array>
+</dict>
+</plist>

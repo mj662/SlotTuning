@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>BE</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>WabiSabi Radio</string>
+				<key>station_ct</key>
+				<string>Belgium</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>WabiSabi  Radio</string>
+				<key>station_url</key>
+				<string>https://s4.radio.co/sd1a7a0223/listen</string>
+				<key>station_website</key>
+				<string>https://www.wabisabiradio.com/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Radio 1</string>
+			<key>collectionId</key>
+			<string>1518548267</string>
+			<key>collectionName</key>
+			<string>Weetikveel</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>De Antwerpse haven is 'n economische levensader voor België en 'n cruciale schakel in de internationale handel. Hoe groeide Antwerpen uit van een middeleeuwse rivierhaven tot een van de belangrijkste havens ter wereld? Van de 16e-eeuwse bloeiperiode en de sluiting van de Schelde tot de wereldoorlogen en de enorme uitbreiding. Kobe praat met maritiem jurist Eric Van Hooydonk, auteur van 'De maritieme canon van Vlaanderen'. 
+
+'Weetikveel', live vanuit het belevingscentrum Havenwereld in Antwerpen.</string>
+					<key>episodeDuration</key>
+					<integer>2214</integer>
+					<key>episodeGUID</key>
+					<string>broadcast-aaf21961-c5f6-4337-8183-ad71d3b47357</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://images.vrt.be/podcast_max_overlay/2026/12/08/0775428e-147c-4005-a700-b68c869a66d6.jpg?v=1796795120942</string>
+					<key>link</key>
+					<string>https://vrt.simplecastaudio.com/3f513a1d-5003-4bf3-aa55-1e8077b5dc52/episodes/e2b26b7c-2fb2-4c45-8aa5-7809aa9fb85d/audio/128/default.mp3?awCollectionId=3f513a1d-5003-4bf3-aa55-1e8077b5dc52&amp;awEpisodeId=e2b26b7c-2fb2-4c45-8aa5-7809aa9fb85d</string>
+					<key>publishedEpoch</key>
+					<real>1796734800.0</real>
+					<key>title</key>
+					<string>Haven van Antwerpen</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>De doedelzak. Iedereen stelt er zich een Schot in kilt bij voor, maar Marieke Van Ransbeeck bewijst met haar band Marvara en haar nieuwste album 'Anthomania' dat het instrument ook in moderne muziek gebruikt kan worden. Maar hoe werkt zo'n doedelzak eigenlijk? Waarin verschilt de Belgische doedelzak van de Zweedse of de Schotse? En hoe komt het dat we meteen aan Schotland moeten denken, terwijl we eigenlijk niet met zekerheid weten waar het instrument vandaan komt? Ontdek het in deze aflevering!</string>
+					<key>episodeDuration</key>
+					<integer>2567</integer>
+					<key>episodeGUID</key>
+					<string>broadcast-f52d0865-62bc-46e4-8f12-4b52f6f950d0</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://images.vrt.be/podcast_max_overlay/2026/12/02/50208729-50fc-4bc5-a943-b545183fa996.jpg?v=1796216407461</string>
+					<key>link</key>
+					<string>https://vrt.simplecastaudio.com/3f513a1d-5003-4bf3-aa55-1e8077b5dc52/episodes/f388828d-f638-4597-8835-2be0a77fa76b/audio/128/default.mp3?awCollectionId=3f513a1d-5003-4bf3-aa55-1e8077b5dc52&amp;awEpisodeId=f388828d-f638-4597-8835-2be0a77fa76b</string>
+					<key>publishedEpoch</key>
+					<real>1796619600.0</real>
+					<key>title</key>
+					<string>De doedelzak</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Wie de ingrediëntenlijst van voedingsproducten wel eens bekijkt, heeft ze misschien al een keer zien staan: E-nummers. Maar wat doen die nummers daar eigenlijk? Zijn het schadelijke stoffen die we koste wat kost moeten vermijden, of juist onze belangrijkste beschermers tegen bederf? Kobe heeft het erover met prof. dr. Nina Hermans, farmacoloog aan de UAntwerpen. Deze aflevering is in samenwerking met de Universiteit van Vlaanderen.</string>
+					<key>episodeDuration</key>
+					<integer>2396</integer>
+					<key>episodeGUID</key>
+					<string>broadcast-15e96664-307e-4d59-b566-794a18bbf364</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://images.vrt.be/podcast_max_overlay/2026/12/02/c8924c67-bf63-4c6d-b768-d56b48536a52.jpeg?v=1796218527789</string>
+					<key>link</key>
+					<string>https://vrt.simplecastaudio.com/3f513a1d-5003-4bf3-aa55-1e8077b5dc52/episodes/5be4a679-4f0c-48d4-905a-e1d985b8ee70/audio/128/default.mp3?awCollectionId=3f513a1d-5003-4bf3-aa55-1e8077b5dc52&amp;awEpisodeId=5be4a679-4f0c-48d4-905a-e1d985b8ee70</string>
+					<key>publishedEpoch</key>
+					<real>1796619600.0</real>
+					<key>title</key>
+					<string>E-nummers</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://podcasts.vrt.be/v1/program-7f192e78-d07d-4d52-9e5e-1e9eb8c02b28</string>
+			<key>genres</key>
+			<array>
+				<string>Society &amp; Culture</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/76/22/bc/7622bc62-6c84-66e8-fdda-493572bf99f0/mza_15847456206759809884.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-08</string>
+			<key>selectedName</key>
+			<string>Weetveel</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>VRT Radio 1</string>
+				<key>station_ct</key>
+				<string>Flemish news, talk &amp; music</string>
+				<key>station_id</key>
+				<string>3187</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>VRT 1     Radio 1</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Belgium – National</string>
+				<key>station_source_genre_id</key>
+				<string>88</string>
+				<key>station_source_row_id</key>
+				<string>3187</string>
+				<key>station_url</key>
+				<string>https://icecast.vrtcdn.be/radio1-high.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>De Tijd</string>
+			<key>collectionId</key>
+			<string>1605778515</string>
+			<key>collectionName</key>
+			<string>De 7</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>  Vanochtend in  De 7 :        België heeft  nog nooit zo veel elektriciteit geïmporteerd  als dit jaar: zowat een derde van onze stroom komt uit het buitenland. En dat record brengt ook risico's met zich mee.       Vandaag wordt een  spannende dag voor beleggers in AI-aandelen . We krijgen namelijk een rentebesluit, resultaten van Broadcom, en Nvidia staat voor een cruciale deadline.       Fagron, wereldspeler in medicatie op maat, is  Onderneming van het Jaar . De CEO legt in deze podcast uit hoe hij de omzet van 1 miljard euro verder wil doen groeien.         Host: Roan Van Eyck Productie: Lara Droessaert        Check het mooiste aanbod van het jaar om De Tijd te lezen:  tijd.be/promo      See  omnystudio.com/listener  for privacy information. </string>
+					<key>episodeDuration</key>
+					<integer>1056</integer>
+					<key>episodeGUID</key>
+					<string>10feccb4-3f48-4131-a3e7-b51b00614eb2</string>
+					<key>episodePageURL</key>
+					<string>https://omny.fm/shows/de-7/09-12-belgi-importeerde-nog-nooit-zo-veel-stroom-spannende-dag-voor-ai-handel-fed-nvidia-n-broadcom-fagron-is-onderneming-van-het-jaar</string>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/clips/5978613f-cd11-4352-8f26-adb900fa9a58/3c1222e5-288f-4047-a2f0-ae1b00a91688/10feccb4-3f48-4131-a3e7-b51b00614eb2/image.jpg?t=1796795798&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/5978613f-cd11-4352-8f26-adb900fa9a58/3c1222e5-288f-4047-a2f0-ae1b00a91688/10feccb4-3f48-4131-a3e7-b51b00614eb2/audio.mp3?utm_source=Podcast&amp;in_playlist=a0389eb5-55da-493d-b7bb-ae1b00d0d95a</string>
+					<key>publishedEpoch</key>
+					<real>1796795895.0</real>
+					<key>title</key>
+					<string>09/12 | België importeerde nog nooit zo veel stroom | Spannende dag voor AI-handel: Fed, Nvidia én Broadcom | Fagron is Onderneming van het Jaar</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>  Vanochtend in  De 7 :        De West-Vlaamse multinational Bekaert  overweegt zijn staalkoorddivisie te verkopen . Die afdeling was vorig jaar goed voor bijna de helft van de groepsomzet.       Een nieuwe verkoopgolf in chipaandelen rolt over de wereldwijde beurzen, met Nvidia als  grootste verliezer . Dat was trouwens zondagnacht al eigenlijk al duidelijk, na de allereerste nachtsessie op Wall Street.       We praten in deze podcast met  Donna , een AI-assistent voor verkopers die veel op de baan zijn. De Gentse start-up die hem (of haar) ontwikkelde, haalt nu 12 miljoen euro op bij investeerders.         Host: Roan Van Eyck Productie: Lara Droessaert    See  omnystudio.com/listener  for privacy information. </string>
+					<key>episodeDuration</key>
+					<integer>933</integer>
+					<key>episodeGUID</key>
+					<string>d6b6ecdd-d45b-4181-be46-b51a005c568e</string>
+					<key>episodePageURL</key>
+					<string>https://omny.fm/shows/de-7/08-12-industriereus-bekaert-overweegt-verkoop-belangrijke-staalkoordtak-nvidia-grote-verliezer-op-allereerste-nachtbeurshandel-vlaamse-ai-donna-haalt-12-miljoen-op</string>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/clips/5978613f-cd11-4352-8f26-adb900fa9a58/3c1222e5-288f-4047-a2f0-ae1b00a91688/d6b6ecdd-d45b-4181-be46-b51a005c568e/image.jpg?t=1796708373&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/5978613f-cd11-4352-8f26-adb900fa9a58/3c1222e5-288f-4047-a2f0-ae1b00a91688/d6b6ecdd-d45b-4181-be46-b51a005c568e/audio.mp3?utm_source=Podcast&amp;in_playlist=a0389eb5-55da-493d-b7bb-ae1b00d0d95a</string>
+					<key>publishedEpoch</key>
+					<real>1796708428.0</real>
+					<key>title</key>
+					<string>08/12 | Industriereus Bekaert overweegt verkoop belangrijke staalkoordtak | Nvidia grote verliezer op allereerste 'nachtbeurshandel' | Vlaamse AI Donna haalt 12 miljoen op</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string> Op maandag blikken we in De 7 altijd vooruit naar de week die start, met een gast. En vandaag is dat  Chef Politiek en Economie Jasper D'Hoore van De Tijd.  De federale regering gaat deze week in conclaaf. Vindt ze nu wel 10 miljard euro om de begroting te saneren? Gaat extreemrechts in Duitsland voor het eerst sinds de tweede wereldoorlog besturen? Het zou zomaar kunnen, als het deelstaatparlement in Saksen-Anhalt deze week het licht op groen zet. En hoe moet het nu verder met Israël? Gadi Eisenkot, de uitdager van uittredend premier Netanyahu, kan een regering op de been brengen. Verder in deze aflevering van De 7: een nieuwe uitdager voor de Franse extreemrechtse politica Marine Le Pen, een rentebesluit van de Amerikaanse Bank, vragen over de Amerikaanse techsector en uitkijken naar een nieuwe Onderneming van het jaar.     Host: Bert Rymen     Productie: Joris Vanderpoorten    See  omnystudio.com/listener  for privacy information. </string>
+					<key>episodeDuration</key>
+					<integer>1145</integer>
+					<key>episodeGUID</key>
+					<string>13ab19be-dac4-4d17-8503-b519003f2f04</string>
+					<key>episodePageURL</key>
+					<string>https://omny.fm/shows/de-7/07-12-vooruitblik-met-chef-politiek-jasper-dhoore-ofwel-geraken-ze-eruit-in-dit-begrotingsconclaaf-ofwel-is-het-gedaan-met-arizona-afd-kan-deze-week-aan-de-macht-komen-in-duitsland-lisnard-zou-wel-eens-de-volgende-president-van-frankrijk-kunnen-worden</string>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/clips/5978613f-cd11-4352-8f26-adb900fa9a58/3c1222e5-288f-4047-a2f0-ae1b00a91688/13ab19be-dac4-4d17-8503-b519003f2f04/image.jpg?t=1796615498&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/5978613f-cd11-4352-8f26-adb900fa9a58/3c1222e5-288f-4047-a2f0-ae1b00a91688/13ab19be-dac4-4d17-8503-b519003f2f04/audio.mp3?utm_source=Podcast&amp;in_playlist=a0389eb5-55da-493d-b7bb-ae1b00d0d95a</string>
+					<key>publishedEpoch</key>
+					<real>1796622183.0</real>
+					<key>title</key>
+					<string>07/12 | Vooruitblik met Chef Politiek Jasper D'hoore | 'Ofwel geraken ze eruit in dit begrotingsconclaaf ofwel is het gedaan met Arizona' | 'AfD kan deze week aan de macht komen in Duitsland' | 'Lisnard zou wel eens de volgende president van Frankrijk kunnen worden'</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://www.omnycontent.com/d/playlist/5978613f-cd11-4352-8f26-adb900fa9a58/3c1222e5-288f-4047-a2f0-ae1b00a91688/a0389eb5-55da-493d-b7bb-ae1b00d0d95a/podcast.rss</string>
+			<key>genres</key>
+			<array>
+				<string>Daily News</string>
+				<string>Podcasts</string>
+				<string>News</string>
+				<string>Business News</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/87/2e/bf/872ebf0d-4058-9fa2-858f-19cd3a1c0c76/mza_17373948523849526479.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-08</string>
+			<key>selectedName</key>
+			<string>De 7</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Klara</string>
+				<key>station_ct</key>
+				<string>VRT classical &amp; culture</string>
+				<key>station_id</key>
+				<string>6765</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Klara</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Belgium – National</string>
+				<key>station_source_genre_id</key>
+				<string>88</string>
+				<key>station_source_row_id</key>
+				<string>6765</string>
+				<key>station_url</key>
+				<string>https://icecast.vrtcdn.be/klara-high.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>RTBF</string>
+			<key>collectionId</key>
+			<string>1409553727</string>
+			<key>collectionName</key>
+			<string>Les Clés</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Dans son dernier numéro, la revue Tchak publie l'enquête de Laurence Grun et Pierre Vanneste intitulée "Pesticides : ces malades que la Belgique refuse de voir". Nous nous intéressons à cette enquête et à la reconnaissance des maladies professionnelles liées à l'expostion aux pesticides avec Céline Bertrand, experte en santé publique au sein de la cellule environnement de la Société Scientifique de Médecine Générale et Laurence Grun, journaliste et réalisatrice indépendante, autrice de l'enquête.     Merci pour votre écoute   Retrouvez tous les contenus de la RTBF sur notre plateforme  Auvio.be       Retrouvez le podcast emblématique d'Arnaud Ruyssen:  Le Tournant  :  https://audmns.com/moqIRoC    Retrouvez tous les contenus de la RTBF sur notre plateforme  Auvio.be   Retrouvez également  notre offre info  ci-dessous :   Le Monde en Direct  :  https://audmns.com/TkxEWME    5 Minutes pour Comprendre  :  https://audmns.com/dHiHssr    Les couleurs de l’info  :  https://audmns.com/MYzowgw    Matin Première  :  https://audmns.com/aldzXlm   Et ses séquences-phares :     L’Invité Politique  :  https://audmns.com/LNCogwP     L’édito politique «  Les Coulisses du Pouvoir  » :  https://audmns.com/vXWPcqx      L’humour de Matin Première  :  https://audmns.com/tbdbwoQ     Transversales  : notre collection de reportages infos longue forme :  https://audmns.com/WgqwiUp    N’oubliez pas de vous y abonner pour ne rien manquer.  Et si vous avez apprécié ce podcast, n'hésitez pas à nous donner des étoiles ou des commentaires, cela nous aide à le faire connaître plus largement.    Hébergé par Audiomeans. Visitez  audiomeans.fr/politique-de-confidentialite  pour plus d'informations. </string>
+					<key>episodeDuration</key>
+					<integer>1550</integer>
+					<key>episodeGUID</key>
+					<string>https://auvio.rtbf.be/media/podcast-3575157</string>
+					<key>episodePageURL</key>
+					<string>https://auvio.rtbf.be/media/podcast-3575157</string>
+					<key>image</key>
+					<string>https://static.audiomeans.fr/img/episode/714e6736-6a45-411b-9f31-ee2d237671a9.jpg</string>
+					<key>link</key>
+					<string>https://audio.audiomeans.fr/file/xZoVUYNdSH/da6731e0-db91-4293-8cf1-c29c85ab5f26.mp3?_=1796835318</string>
+					<key>publishedEpoch</key>
+					<real>1796770800.0</real>
+					<key>title</key>
+					<string>Maladies professionnelles liées aux pesticides : un éléphant dans la pièce ?</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Gadi Eisenkot a annoncé dimanche au président israélien qu'il était en mesure de former le prochain gouvernement. Il s’agira d’un « gouvernement d’urgence » minoritaire pour remplacer au plus vite celui de Netanyahou, tout en continuant les tractations pour l’élargir dans un second temps. Ce gouvernement doit encore obtenir l'aval du Parlement avant d'entrer en vigueur. Nous découvrons qui est le futur premier ministre israélien avec Daniel Fontaine, journaliste à la rédaction internationale, spécialiste du Proche-Orient, et Rina Bassist, journaliste correspondante à Paris pour plusieurs médias israéliens.     Merci pour votre écoute   Retrouvez tous les contenus de la RTBF sur notre plateforme  Auvio.be       Retrouvez le podcast emblématique d'Arnaud Ruyssen:  Le Tournant  :  https://audmns.com/moqIRoC    Retrouvez tous les contenus de la RTBF sur notre plateforme  Auvio.be   Retrouvez également  notre offre info  ci-dessous :   Le Monde en Direct  :  https://audmns.com/TkxEWME    5 Minutes pour Comprendre  :  https://audmns.com/dHiHssr    Les couleurs de l’info  :  https://audmns.com/MYzowgw    Matin Première  :  https://audmns.com/aldzXlm   Et ses séquences-phares :     L’Invité Politique  :  https://audmns.com/LNCogwP     L’édito politique «  Les Coulisses du Pouvoir  » :  https://audmns.com/vXWPcqx      L’humour de Matin Première  :  https://audmns.com/tbdbwoQ     Transversales  : notre collection de reportages infos longue forme :  https://audmns.com/WgqwiUp    N’oubliez pas de vous y abonner pour ne rien manquer.  Et si vous avez apprécié ce podcast, n'hésitez pas à nous donner des étoiles ou des commentaires, cela nous aide à le faire connaître plus largement.    Hébergé par Audiomeans. Visitez  audiomeans.fr/politique-de-confidentialite  pour plus d'informations. </string>
+					<key>episodeDuration</key>
+					<integer>1754</integer>
+					<key>episodeGUID</key>
+					<string>https://auvio.rtbf.be/media/podcast-3574686</string>
+					<key>episodePageURL</key>
+					<string>https://auvio.rtbf.be/media/podcast-3574686</string>
+					<key>image</key>
+					<string>https://static.audiomeans.fr/img/episode/89f09cfd-7c3f-455e-a473-378d68ac68e8.jpg</string>
+					<key>link</key>
+					<string>https://audio.audiomeans.fr/file/xZoVUYNdSH/2b9ff027-1a7b-423c-a267-775e10ca8101.mp3?_=1796746146</string>
+					<key>publishedEpoch</key>
+					<real>1796684400.0</real>
+					<key>title</key>
+					<string>Israël : Qui est Gadi Eisenkot ?</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>La dernière tentative de Bart de Wever pour parvenir à un accord budgétaire est de convoquer un conclave avec les différents vice-premiers. Tous les partis y ont répondu favorablement, y compris Vooruit. Cette technique de négociation en vase clos est-elle la meilleure pour parvenir à un accord ? Ce secret des échanges est-il tout à fait démocratique ? Nous en discutons avec Pierre-Etienne Vandamme, chercheur en philosophie politique et chargé de cours à l'UCLouvain.     Merci pour votre écoute   Retrouvez tous les contenus de la RTBF sur notre plateforme  Auvio.be       Retrouvez le podcast emblématique d'Arnaud Ruyssen:  Le Tournant  :  https://audmns.com/moqIRoC    Retrouvez tous les contenus de la RTBF sur notre plateforme  Auvio.be   Retrouvez également  notre offre info  ci-dessous :   Le Monde en Direct  :  https://audmns.com/TkxEWME    5 Minutes pour Comprendre  :  https://audmns.com/dHiHssr    Les couleurs de l’info  :  https://audmns.com/MYzowgw    Matin Première  :  https://audmns.com/aldzXlm   Et ses séquences-phares :     L’Invité Politique  :  https://audmns.com/LNCogwP     L’édito politique «  Les Coulisses du Pouvoir  » :  https://audmns.com/vXWPcqx      L’humour de Matin Première  :  https://audmns.com/tbdbwoQ     Transversales  : notre collection de reportages infos longue forme :  https://audmns.com/WgqwiUp    N’oubliez pas de vous y abonner pour ne rien manquer.  Et si vous avez apprécié ce podcast, n'hésitez pas à nous donner des étoiles ou des commentaires, cela nous aide à le faire connaître plus largement.    Hébergé par Audiomeans. Visitez  audiomeans.fr/politique-de-confidentialite  pour plus d'informations. </string>
+					<key>episodeDuration</key>
+					<integer>1696</integer>
+					<key>episodeGUID</key>
+					<string>https://auvio.rtbf.be/media/podcast-3574308</string>
+					<key>episodePageURL</key>
+					<string>https://auvio.rtbf.be/media/podcast-3574308</string>
+					<key>image</key>
+					<string>https://static.audiomeans.fr/img/episode/024a9b1b-7ec5-467c-a7e1-3366dbdf3619.jpg</string>
+					<key>link</key>
+					<string>https://audio.audiomeans.fr/file/xZoVUYNdSH/643489f8-a9ec-483e-80ce-326253b5eae1.mp3?_=1796662365</string>
+					<key>publishedEpoch</key>
+					<real>1796598000.0</real>
+					<key>title</key>
+					<string>Le conclave : symptôme d'un système politique en crise ?</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.audiomeans.fr/feed/50a12f62-cf6f-45e5-ba82-43d7b79a40ef.xml</string>
+			<key>genres</key>
+			<array>
+				<string>News Commentary</string>
+				<string>Podcasts</string>
+				<string>News</string>
+				<string>Society &amp; Culture</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f1/7e/a5/f17ea53d-08d4-b536-3426-851034185b4d/mza_16761076233287661823.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-08</string>
+			<key>selectedName</key>
+			<string>Les Clés</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>FM Goud</string>
+				<key>station_ct</key>
+				<string>Limburg hits; seasonal Xmas</string>
+				<key>station_id</key>
+				<string>6171</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>FM Goud</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Belgium – Vlaanderen</string>
+				<key>station_source_genre_id</key>
+				<string>210</string>
+				<key>station_source_row_id</key>
+				<string>6171</string>
+				<key>station_url</key>
+				<string>https://stream.fmgoud.be/fm-goud-noord-limburg</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Classic 21 Noir Jaune Rock</string>
+				<key>station_ct</key>
+				<string>Classic 21 Noir Jaune Rock</string>
+				<key>station_id</key>
+				<string>3756</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Classc21  Classic 21 Noir Jaune Rock</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Belgium – National</string>
+				<key>station_source_genre_id</key>
+				<string>88</string>
+				<key>station_source_row_id</key>
+				<string>3756</string>
+				<key>station_url</key>
+				<string>https://radio.rtbf.be/c21-njr/mp3-128/me</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Mint</string>
+				<key>station_ct</key>
+				<string>Brussels-Pop Rock</string>
+				<key>station_id</key>
+				<string>3774</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Mint</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Belgium – National</string>
+				<key>station_source_genre_id</key>
+				<string>88</string>
+				<key>station_source_row_id</key>
+				<string>3774</string>
+				<key>station_url</key>
+				<string>https://mint.ice.infomaniak.ch/mint-mp3-128.mp3</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>AU</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>2BS 95.1 FM</string>
+				<key>station_ct</key>
+				<string>Bathurst - News, Hits</string>
+				<key>station_id</key>
+				<string>6052</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>2BS 95.1 FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>AU NSW</string>
+				<key>station_source_genre_id</key>
+				<string>70</string>
+				<key>station_source_row_id</key>
+				<string>6052</string>
+				<key>station_url</key>
+				<string>https://usa20.fastcast4u.com/stream?x=1733621389087</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Casefile Presents</string>
+			<key>collectionId</key>
+			<string>998568017</string>
+			<key>collectionName</key>
+			<string>Casefile True Crime</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>[Part 3 of 3]  *** Content warning: Gun violence, sexual abuse, child sexual abuse, child abuse ***  The standoff between the FBI and the Branch Davidians held firm for more than a month, with David Koresh and his followers refusing to surrender. After attempting both negotiation tactics and more aggressive approaches for 51 days, the FBI implements a plan to force the Branch Davidians out, a plan that will have devastating consequences and will change the face of the United States forever.   ---   Narration –  Anonymous Host   Research &amp;amp; writing – Erin Munro  Production &amp;amp; music –  Mike Migas   Audio editing – Anthony Telfer   Sign up for Casefile Premium:    Apple Premium    Spotify Premium    Patreon    For all credits and sources, please visit  https://casefilepodcast.com/case-339-waco-part-3-3     Hosted on Acast. See  acast.com/privacy  for more information.</string>
+					<key>episodeDuration</key>
+					<integer>6548</integer>
+					<key>image</key>
+					<string>https://assets.pippa.io/shows/679acff465f74095106abfaa/1777706192698-e8c42cc2-c9b8-49c1-885b-40cfce285869.jpeg</string>
+					<key>link</key>
+					<string>https://sphinx.acast.com/p/open/s/679acff465f74095106abfaa/e/69f5a66a9dcd58edd92679ed/media.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777706602.0</real>
+					<key>title</key>
+					<string>Case 339: Waco (Part 3/3)</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>[Part 2 of 3]  *** Content warning: Gun violence, sexual abuse, child sexual abuse, child abuse ***  In 1992, a chance discovery by a UPS delivery driver would lead to the Bureau of Alcohol, Tobacco, Firearms and Explosives – commonly known as the ATF – launching an investigation into David Koresh’s activities at Mount Carmel in Waco, Texas. Upon discovering that Koresh’s Branch Davidians were stockpiling illegal weapons, the agency began planning a raid that was also intended to boost their image with the public… but the consequences would be disastrous.   ---   Narration –  Anonymous Host   Research &amp;amp; writing – Erin Munro  Production &amp;amp; music –  Mike Migas   Audio editing – Anthony Telfer   Sign up for Casefile Premium:    Apple Premium    Spotify Premium    Patreon    For all credits and sources, please visit  https://casefilepodcast.com/case-339-waco-part-2-3     Hosted on Acast. See  acast.com/privacy  for more information.</string>
+					<key>episodeDuration</key>
+					<integer>5344</integer>
+					<key>image</key>
+					<string>https://assets.pippa.io/shows/679acff465f74095106abfaa/1776941045090-86f408b4-6b31-436b-a39b-03cd33ff7eb0.jpeg</string>
+					<key>link</key>
+					<string>https://sphinx.acast.com/p/open/s/679acff465f74095106abfaa/e/69e9f9f40b4baf3bf2b8737d/media.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777096800.0</real>
+					<key>title</key>
+					<string>Case 339: Waco (Part 2/3)</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>[Part 1 of 3]  *** Content warning: Gun violence, sexual abuse, child sexual abuse, child abuse ***  In 1981, a 20-year-old named Vernon Howell drove more than two hours from his hometown in east Texas to visit a church near Waco that was home to a group known as the Branch Davidians. Vernon would be welcomed into the church’s fold, setting off a course of events that would ultimately end in tragedy and permanently alter the United States of America.   ---   Narration –  Anonymous Host   Research &amp;amp; writing – Erin Munro  Production &amp;amp; music –  Mike Migas   Audio editing – Anthony Telfer   Sign up for Casefile Premium:    Apple Premium    Spotify Premium    Patreon    For all credits and sources, please visit  https://casefilepodcast.com/case-339-waco-part-1-3     Hosted on Acast. See  acast.com/privacy  for more information.</string>
+					<key>episodeDuration</key>
+					<integer>5342</integer>
+					<key>image</key>
+					<string>https://assets.pippa.io/shows/679acff465f74095106abfaa/1776497059394-90a4a248-efed-45bd-bc8f-1cea7a3cba4e.jpeg</string>
+					<key>link</key>
+					<string>https://sphinx.acast.com/p/open/s/679acff465f74095106abfaa/e/69e33290289eeb2c7b6d7ddf/media.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1776497296.0</real>
+					<key>title</key>
+					<string>Case 339: Waco (Part 1/3)</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.acast.com/public/shows/679acff465f74095106abfaa</string>
+			<key>genres</key>
+			<array>
+				<string>True Crime</string>
+				<string>Podcasts</string>
+				<string>Society &amp; Culture</string>
+				<string>Documentary</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/32/81/a3/3281a345-6fa5-1d0d-b0bc-f02b0850a0ae/mza_17562537467118278179.jpeg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-02</string>
+			<key>selectedName</key>
+			<string>Casefile True Crime</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>2RBR 88.9 FM</string>
+				<key>station_ct</key>
+				<string>Richmond - Adult Hits</string>
+				<key>station_id</key>
+				<string>579</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>2RBR 88.9 FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>AU NSW</string>
+				<key>station_source_genre_id</key>
+				<string>70</string>
+				<key>station_source_row_id</key>
+				<string>579</string>
+				<key>station_url</key>
+				<string>https://stream.radio889.org.au:9400/listen.aac?</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>ABC Jazz</string>
+				<key>station_ct</key>
+				<string>National - Jazz</string>
+				<key>station_id</key>
+				<string>551</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>ABC Jazz</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>AU National</string>
+				<key>station_source_genre_id</key>
+				<string>69</string>
+				<key>station_source_row_id</key>
+				<string>551</string>
+				<key>station_url</key>
+				<string>https://mediaserviceslive.akamaized.net/hls/live/2038319/abcjazz/master.m3u8</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>90.9 Sea FM HQ</string>
+				<key>station_ct</key>
+				<string>Gold Coast - Pop AC</string>
+				<key>station_id</key>
+				<string>5430</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>90.9 Sea FM HQ</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>AU QLD</string>
+				<key>station_source_genre_id</key>
+				<string>60</string>
+				<key>station_source_row_id</key>
+				<string>5430</string>
+				<key>station_url</key>
+				<string>https://wz4liw.scahw.com.au/live/4sea_128.stream/playlist.m3u8</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>2BL 702 AM</string>
+				<key>station_ct</key>
+				<string>Sydney - Talk, News</string>
+				<key>station_id</key>
+				<string>564</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>2BL 702 AM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>AU NSW</string>
+				<key>station_source_genre_id</key>
+				<string>70</string>
+				<key>station_source_row_id</key>
+				<string>564</string>
+				<key>station_url</key>
+				<string>https://mediaserviceslive.akamaized.net/hls/live/2038302/localsydney/master.m3u8</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Karl Stefanovic</string>
+			<key>collectionId</key>
+			<string>1872352760</string>
+			<key>collectionName</key>
+			<string>The Karl Stefanovic Show</string>
+			<key>episodes</key>
+			<array/>
+			<key>feedUrl</key>
+			<string>https://anchor.fm/s/10d9aaffc/podcast/rss</string>
+			<key>genres</key>
+			<array>
+				<string>Entertainment News</string>
+				<string>Podcasts</string>
+				<string>News</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/49/42/28/49422810-e515-6f55-4769-d640bdda7ddf/mza_18207238071325573543.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-04</string>
+			<key>selectedName</key>
+			<string>The Karl Stefanovic Show</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>2SM 1269 AM</string>
+				<key>station_ct</key>
+				<string>Sydney - News, Talk</string>
+				<key>station_id</key>
+				<string>575</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>2SM 1269 AM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>AU NSW</string>
+				<key>station_source_genre_id</key>
+				<string>70</string>
+				<key>station_source_row_id</key>
+				<string>575</string>
+				<key>station_url</key>
+				<string>https://cast4.asurahosting.com/proxy/2sm1269/stream</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Mamamia Podcasts</string>
+			<key>collectionId</key>
+			<string>995159486</string>
+			<key>collectionName</key>
+			<string>No Filter</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>You might know Patrick Brammall from  Offspring ,  No Activity , the global hit  Colin from Accounts , and as the voice of Uncle Rad on  Bluey .   Now, Patrick stars opposite Anne Hathaway in the sequel to  The Devil Wears Prada , a film with a global audience, a cultural legacy, and a level of attention he hasn&amp;rsquo;t experienced before.   And to think he originally turned it down.   In this conversation, recorded the day before the film&amp;rsquo;s release, Patrick talks to Kate Langbroek about the long road that got him here. From a childhood shaped by serious health challenges, to the uncertainty of an acting career, to finding his voice as a writer and creator.   He opens up about building a life and a family with Harriet Dyer, becoming a father, and how that&amp;rsquo;s changed the way he thinks about success, ambition, and the opportunities he chooses. He also shares what it was like stepping into a franchise like  The Devil Wears Prada , including the surprise of having a steamy scene cut from the final film.    The Devil Wears Prada 2 is in cinemas now.&amp;nbsp;    Take Mamamia's definitive The Devil Wears Prada quiz  here .    SUBSCRIBE here:   Support independent women's media &amp;nbsp;    You can now watch our show in full length video on the Apple Podcast app - make sure your phone is up to date and we can't wait for you to see.  CLICK HERE. &amp;nbsp;     What To Listen To Next:      Listen:  Dee Salmin Went &amp;lsquo;Boy Sober&amp;rsquo; For Three Years. This Is What She Learnt    Listen:&amp;nbsp; How Robin Bailey Survived Repeated, Unimaginable Loss    Listen:  Lisa Wilkinson Was Eveywhere. Then She Wasn't    Listen:&amp;nbsp; Natalie Bassingthwaighte: &amp;ldquo;The Night That Ended My Marriage&amp;rdquo;      Discover more  Mamamia Podcasts here .   Watch No Filter on  YouTube . Follow us on Instagram  here.  Follow us on TikTok  here .&amp;nbsp;   Feedback: podcast@mamamia.com.au   Share your story, feedback, or dilemma!  Send us a voice message , and one of our Podcast Producers will get back to you ASAP.   Rate or review us on Apple by clicking on the three dots in the top right-hand corner, click  Go To Show  then scroll down to the bottom of the page, click on the stars at the bottom and write a review.    CREDITS:    Guest:  Patrick Brammall    Host:  Kate Langbroek    Group Executive Producer:  Naima Brown    Executive Producer:  Bree Player    Assistant Producer: Coco Lavigne   Audio and Video Producer: Josh Green   Social Media Producer: Olivia Colman    Mamamia acknowledges the Traditional Owners of the Land on which we have recorded this podcast.    Become a Mamamia subscriber: https://www.mamamia.com.au/subscribe   See  omnystudio.com/listener  for privacy information.</string>
+					<key>episodeDuration</key>
+					<integer>2928</integer>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/programs/3ea926be-9be7-482a-8ac3-a44f016e43d1/e2603404-71ae-4e84-8bf7-a499005a57f4/image.jpg?t=1738473025&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/3ea926be-9be7-482a-8ac3-a44f016e43d1/e2603404-71ae-4e84-8bf7-a499005a57f4/6c428a28-fd67-4cf1-94eb-b43c00518ed6/audio.mp3?utm_source=Podcast&amp;in_playlist=2dca47ed-7358-40cf-9444-a4de0029d8aa</string>
+					<key>publishedEpoch</key>
+					<real>1777834800.0</real>
+					<key>title</key>
+					<string>Patrick Brammall Turned Down The Devil Wears Prada 2. Then He Got A Call</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Dee Salmin has spent years talking to other people about love, sex and relationships as the host of triple j&amp;rsquo;s  The Hook Up . But behind the mic, her own dating life was far more complicated than you might expect.   In her early twenties, Dee found herself stuck in a pattern &amp;mdash; chasing men who were hot and cold, accepting behaviour she now knows she deserved better than, and constantly seeking validation that never quite stuck.   So she made a radical decision.&amp;nbsp;She stopped dating entirely.   For nearly three years, Dee went &amp;ldquo;boy sober&amp;rdquo;, stepping away from apps, relationships and even casual flings to figure out who she was without men at the centre of her life.   In this conversation with Kate Langbroek, Dee opens up about what that time taught her, the therapy that helped her understand her patterns, and the moment everything shifted.   She also shares what it&amp;rsquo;s been like to find love again &amp;mdash; this time in the public eye &amp;mdash; and how she&amp;rsquo;s approached building a relationship on her own terms, without losing herself in it.   And beyond her own story, Dee reflects on the reality of modern dating, why so many women feel like the bar is on the floor, and what it actually takes to build a relationship that feels secure, respectful and real.   Dee Salmin's book is  It&amp;rsquo;s Not Love, Actually  is  out now .&amp;nbsp;    SUBSCRIBE here:   Support independent women's media &amp;nbsp;    SUBSCRIPTION GIVEAWAY:  Win a $2,000 Bed Threads voucher.  Subscribe to Mamamia here  before April 30 to be automatically entered. Current subscriber? You're already in the draw.  T&amp;amp;Cs apply     You can now watch our show in full length video on the Apple Podcast app - make sure your phone is up to date and we can't wait for you to see.  CLICK HERE. &amp;nbsp;     What To Listen To Next:      Listen:  How Robin Bailey Survived Repeated, Unimaginable Loss    Listen:  Lisa Wilkinson Was Eveywhere. Then She Wasn't    Listen:&amp;nbsp; Natalie Bassingthwaighte: &amp;ldquo;The Night That Ended My Marriage&amp;rdquo;    Listen:  Chlo&amp;eacute; Hayden Knows the Cost of Being the Autistic Woman Everyone Looks To    Listen:  Concetta Caristo Changed Her Name to Escape a Violent Home    Listen:  Rachel Ward Looks Her Age. When Did That Become Radical?    Listen:  For 15 Years, No One Was Listening To Lainey Wilson. Now She's Everywhere      Discover more  Mamamia Podcasts here .   Watch No Filter on  YouTube . Follow us on Instagram  here.  Follow us on TikTok  here .&amp;nbsp;   Feedback: podcast@mamamia.com.au   Share your story, feedback, or dilemma!  Send us a voice message , and one of our Podcast Producers will get back to you ASAP.   Rate or review us on Apple by clicking on the three dots in the top right-hand corner, click  Go To Show  then scroll down to the bottom of the page, click on the stars at the bottom and write a review.    CREDITS:    Guest:  Dee Salmin    Host:  Kate Langbroek    Group Executive Producer:  Naima Brown    Executive Producer:  Bree Player    Assistant Producer: Coco Lavigne   Audio and Video Producer: Josh Green   Social Media Producer: Olivia Colman    Mamamia acknowledges the Traditional Owners of the Land on which we have recorded this podcast.    &amp;nbsp;   Become a Mamamia subscriber: https://www.mamamia.com.au/subscribe   See  omnystudio.com/listener  for privacy information.</string>
+					<key>episodeDuration</key>
+					<integer>3910</integer>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/programs/3ea926be-9be7-482a-8ac3-a44f016e43d1/e2603404-71ae-4e84-8bf7-a499005a57f4/image.jpg?t=1738473025&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/3ea926be-9be7-482a-8ac3-a44f016e43d1/e2603404-71ae-4e84-8bf7-a499005a57f4/624739fc-31ec-47b7-a520-b43600543b52/audio.mp3?utm_source=Podcast&amp;in_playlist=2dca47ed-7358-40cf-9444-a4de0029d8aa</string>
+					<key>publishedEpoch</key>
+					<real>1777230000.0</real>
+					<key>title</key>
+					<string>Dee Salmin Went ‘Boy Sober’ For Three Years. This Is What She Learnt</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Robin Bailey is one of Australia&amp;rsquo;s most recognisable radio voices. Warm, open, and deeply relatable, she&amp;rsquo;s built a career on making other people feel less alone.   But behind that voice is a life shaped by repeated, unimaginable loss.   In this conversation, Robin sits down with Kate Langbroek to share the moments that changed everything. From losing her father as a child, to the devastating death of her first husband, and later, the loss of her second husband to cancer, Robin speaks with a level of honesty that is at times breathtaking.   She reflects on the moment she had to tell her three young sons that their father had died, and the decision she made about how they would face that grief together. She also opens up about the more complicated chapters of her life, including the choices she&amp;rsquo;s wrestled with and the long road back to herself.   This is a conversation about grief, but it&amp;rsquo;s also about resilience. About motherhood, survival, and what it really takes to keep going when life keeps changing in ways you never expected.   Robin&amp;rsquo;s memoir,  Flamingos Aren&amp;rsquo;t Born Pink  is  out now .   If this episode raises anything for you, support is available at Lifeline (13 11 14) or beyondblue.org.au.    SUBSCRIBE here:   Support independent women's media &amp;nbsp;    SUBSCRIPTION GIVEAWAY:  Win a $2,000 Bed Threads voucher.  Subscribe to Mamamia here  before April 30 to be automatically entered. Current subscriber? You're already in the draw.  T&amp;amp;Cs apply     You can now watch our show in full length video on the Apple Podcast app - make sure your phone is up to date and we can't wait for you to see.  CLICK HERE. &amp;nbsp;     What To Listen To Next:      Listen:  Lisa Wilkinson Was Eveywhere. Then She Wasn't    Listen:&amp;nbsp; Natalie Bassingthwaighte: &amp;ldquo;The Night That Ended My Marriage&amp;rdquo;    Listen:  Chlo&amp;eacute; Hayden Knows the Cost of Being the Autistic Woman Everyone Looks To    Listen:  Concetta Caristo Changed Her Name to Escape a Violent Home    Listen:  Rachel Ward Looks Her Age. When Did That Become Radical?    Listen:  For 15 Years, No One Was Listening To Lainey Wilson. Now She's Everywhere    Listen:  Supermodel Rachel Hunter Was The Ultimate 90s Muse - Then She Walked Away      Discover more  Mamamia Podcasts here .   Watch No Filter on  YouTube . Follow us on Instagram  here.  Follow us on TikTok  here .&amp;nbsp;   Feedback: podcast@mamamia.com.au   Share your story, feedback, or dilemma!  Send us a voice message , and one of our Podcast Producers will get back to you ASAP.   Rate or review us on Apple by clicking on the three dots in the top right-hand corner, click  Go To Show  then scroll down to the bottom of the page, click on the stars at the bottom and write a review.    CREDITS:    Guest:  Robin Bailey    Host:  Kate Langbroek    Group Executive Producer:  Naima Brown    Executive Producer:  Bree Player    Assistant Producer: Coco Lavigne   Audio and Video Producer: Josh Green   Social Media Producer: Olivia Colman    Mamamia acknowledges the Traditional Owners of the Land on which we have recorded this podcast.    &amp;nbsp;   Become a Mamamia subscriber: https://www.mamamia.com.au/subscribe   See  omnystudio.com/listener  for privacy information.</string>
+					<key>episodeDuration</key>
+					<integer>4594</integer>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/programs/3ea926be-9be7-482a-8ac3-a44f016e43d1/e2603404-71ae-4e84-8bf7-a499005a57f4/image.jpg?t=1738473025&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/3ea926be-9be7-482a-8ac3-a44f016e43d1/e2603404-71ae-4e84-8bf7-a499005a57f4/dff103c5-0917-402f-be47-b42e00393933/audio.mp3?utm_source=Podcast&amp;in_playlist=2dca47ed-7358-40cf-9444-a4de0029d8aa</string>
+					<key>publishedEpoch</key>
+					<real>1776625200.0</real>
+					<key>title</key>
+					<string>How Robin Bailey Survived Repeated, Unimaginable Loss</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://www.omnycontent.com/d/playlist/3ea926be-9be7-482a-8ac3-a44f016e43d1/e2603404-71ae-4e84-8bf7-a499005a57f4/2dca47ed-7358-40cf-9444-a4de0029d8aa/podcast.rss</string>
+			<key>genres</key>
+			<array>
+				<string>Society &amp; Culture</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f9/a8/3e/f9a83e06-afcc-2ca4-2d98-b52225af88be/mza_15787467385200610348.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-26</string>
+			<key>selectedName</key>
+			<string>No Filter</string>
+		</dict>
+	</array>
+</dict>
+</plist>

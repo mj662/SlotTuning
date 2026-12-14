@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>PL</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>RMF FM</string>
+				<key>station_ct</key>
+				<string>Kraków</string>
+				<key>station_id</key>
+				<string>2252</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>RMF FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Poland – National</string>
+				<key>station_source_genre_id</key>
+				<string>85</string>
+				<key>station_source_row_id</key>
+				<string>2252</string>
+				<key>station_url</key>
+				<string>http://195.150.20.242:8000/rmf_fm</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Dariusz Rosiak</string>
+			<key>collectionId</key>
+			<string>1500480464</string>
+			<key>collectionName</key>
+			<string>Raport o stanie świata Dariusza Rosiaka</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Mēnin – czyli GNIEW – to pierwsze słowo "Iliady" Homera. Wielkie dzieło, na którym wyrosła literatura europejska, opowiada o rozgniewanych mężczyznach, których wściekłość prowadzi do zniszczenia całego ich świata. Homer opowiedział o wojnie trojańskiej z perspektywy wojowników, królów, bohaterów. Ale walczyli tam przecież także zwykli żołnierze. Jak brzmiałaby opowieść o tej 10-letniej, wyniszczającej wojnie z perspektywy człowieka bez tytułu, bez władzy, bez majątku i bez znajomości bogów? To pytanie zainspirowało kanadyjskiego pisarza Yanna Martela do napisania powieści „Syn nikogo”, która wchodzi w fascynujący literacki dialog z Homerem. A Homer dawno nie był tak aktualny jak dziś. Czy nie żyjemy bowiem w czasach rozgniewanych mężczyzn toczących krwawe wojny na wyniszczenie kosztem zwykłych ludzi? Prowadzenie: Agata Kasprolewicz Gość: Yann Martel Książka: „Syn nikogo” / Yann Martel / przekład: Magdalena Słysz --------------------------------------------- Raport o stanie świata to au</string>
+					<key>episodeDuration</key>
+					<integer>5328</integer>
+					<key>episodeGUID</key>
+					<string>e89346a6-8c08-4f29-bb91-28dae745457d</string>
+					<key>episodePageURL</key>
+					<string>https://podcasters.spotify.com/pod/show/dariusz-rosiak/episodes/Raport-o-ksikach--Yann-Martel-Syn-nikogo-e3tnp2p</string>
+					<key>image</key>
+					<string>https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/3196947/3196947-1668437151455-7af169d6730ac.jpg</string>
+					<key>link</key>
+					<string>https://anchor.fm/s/13a6bdec/podcast/play/130851353/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F438645260-44100-2-f8fec6f863ee98.m4a</string>
+					<key>publishedEpoch</key>
+					<real>1796659201.0</real>
+					<key>title</key>
+					<string>Raport o książkach – Yann Martel „Syn nikogo”</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Trwa brutalna rosyjska ofensywa przeciwko celom cywilnym na Ukrainie. W środę ostrzelany został budynek Opery Narodowej podczas próby muzycznej, w czwartek rano zbombardowana została galeria handlowa w Kijowie. Zginęło co najmniej pięć osób. W ukraińskich miastach dochodzi do przerw w dostawach prądu, zagrożone są mosty na Dnieprze. Ataki dotykają również infrastruktury wodociągowo-kanalizacyjnej. W krajach NATO trwa debata na temat tego, jak reagować na powtarzające się rosyjskie prowokacje na terytorium NATO. Jak Ukraina przygotowuje się na kolejną wojenną zimę? Jak Zachód zamierza na nie odpowiedzieć? W Naddniestrzu wybory prezydenckie. Czym jest ta kontrolowana przez Rosję enklawa? I po co w ogóle organizowane są te wybory, skoro ich wyniki są przesądzone? Przed kolejnym spotkaniem prezydenta Trumpa z przewodniczącym Xi Jinpingiem przyglądamy się chińskiej gospodarce. Czy faktycznie ma ona szansę wyprzedzić amerykańską? Na czym polegają jej problemy strukturalne? Po wyroku Międzyna</string>
+					<key>episodeDuration</key>
+					<integer>8613</integer>
+					<key>episodeGUID</key>
+					<string>2e877896-dc37-4a4f-9d1d-0d607a4c4228</string>
+					<key>episodePageURL</key>
+					<string>https://podcasters.spotify.com/pod/show/dariusz-rosiak/episodes/Raport-o-stanie-wiata---5-grudnia-2026-e3tj2st</string>
+					<key>image</key>
+					<string>https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/3196947/3196947-1668437151455-7af169d6730ac.jpg</string>
+					<key>link</key>
+					<string>https://anchor.fm/s/13a6bdec/podcast/play/130697565/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F94a9318b-b032-e868-b577-515757a686fe.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796457600.0</real>
+					<key>title</key>
+					<string>Raport o stanie świata - 5 grudnia 2026</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Partia Ludowa wygrała wybory w Hiszpanii. Nie ma jednak większości w Kortezach, w związku z czym jej rząd będzie musiał liczyć na wsparcie trzeciej siły politycznej w kraju, antyimigranckiej partii Vox. Drugie miejsce w wyborach zajęła Partia Socjalistyczna, tracąc władzę. Jej lider, Pedro Sánchez, zrezygnował również z funkcji lidera socjalistów. W przemówieniu po wyborach lider Partii Ludowej Alberto Núñez Feijóo zapowiedział utworzenie stabilnego rządu i nie wspomniał o swoim ewentualnym koalicjancie - partii Vox. Oba ugrupowania dzieli podejście do migracji, prawa i częściowo historii, zwłaszcza spuścizny wojny domowej w Hiszpanii, która dzieli kraj do dzisiaj. Czy ludowcom uda się stworzyć spójną koalicję z partią Vox? Jak zmieni się polityka Hiszpanii pod rządami Feijóo? I co ten wybór oznacza dla Europy? Gość: Jędrzej Bielecki --------------------------------------------- Raport o stanie świata to audycja, która istnieje dzięki naszym Patronom, dołącz się do zbiórki ➡️ ⁠https://</string>
+					<key>episodeDuration</key>
+					<integer>2208</integer>
+					<key>episodeGUID</key>
+					<string>5f829556-9f35-40ed-9489-445de1794277</string>
+					<key>episodePageURL</key>
+					<string>https://podcasters.spotify.com/pod/show/dariusz-rosiak/episodes/Raport-na-dzi---2-grudnia-2026-e3tdn3e</string>
+					<key>image</key>
+					<string>https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/3196947/3196947-1668437151455-7af169d6730ac.jpg</string>
+					<key>link</key>
+					<string>https://anchor.fm/s/13a6bdec/podcast/play/130521646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F438192630-44100-2-408b26f6cf655.m4a</string>
+					<key>publishedEpoch</key>
+					<real>1796221578.0</real>
+					<key>title</key>
+					<string>Raport na dziś - 2 grudnia 2026</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://anchor.fm/s/13a6bdec/podcast/rss</string>
+			<key>genres</key>
+			<array>
+				<string>News Commentary</string>
+				<string>Podcasts</string>
+				<string>News</string>
+			</array>
+			<key>image</key>
+			<string>https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_uploaded_nologo/3196947/3196947-1668437151455-7af169d6730ac.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-05</string>
+			<key>selectedName</key>
+			<string>Raport</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio ZET</string>
+				<key>station_ct</key>
+				<string>Warsaw</string>
+				<key>station_id</key>
+				<string>2231</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>ZET</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Poland – National</string>
+				<key>station_source_genre_id</key>
+				<string>85</string>
+				<key>station_source_row_id</key>
+				<string>2231</string>
+				<key>station_url</key>
+				<string>http://zet-net-01.cdn.eurozet.pl:8400/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>RMF Classic</string>
+				<key>station_ct</key>
+				<string>Kraków</string>
+				<key>station_id</key>
+				<string>2253</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Classic</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Poland – National</string>
+				<key>station_source_genre_id</key>
+				<string>85</string>
+				<key>station_source_row_id</key>
+				<string>2253</string>
+				<key>station_url</key>
+				<string>http://31.192.216.8/RMFCLASSIC48</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>ChilliZet</string>
+				<key>station_ct</key>
+				<string>Warsaw</string>
+				<key>station_id</key>
+				<string>2126</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Chilli</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Poland – National</string>
+				<key>station_source_genre_id</key>
+				<string>85</string>
+				<key>station_source_row_id</key>
+				<string>2126</string>
+				<key>station_url</key>
+				<string>https://ch.cdn.eurozet.pl/chi-net.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Tok FM</string>
+				<key>station_ct</key>
+				<string>Warsaw</string>
+				<key>station_id</key>
+				<string>2323</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Tok FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Poland – National</string>
+				<key>station_source_genre_id</key>
+				<string>85</string>
+				<key>station_source_row_id</key>
+				<string>2323</string>
+				<key>station_url</key>
+				<string>https://radiostream.pl/tuba10-1.mp3#TOK_FM</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Radio Naukowe - Karolina Głowacka</string>
+			<key>collectionId</key>
+			<string>1545487547</string>
+			<key>collectionName</key>
+			<string>Radio Naukowe</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Kiedy dziś zerkamy na stronę redakcyjną w książce, raczej mamy pewność, że napisał, zredagował i wydał ją ten, kto jest na niej podpisany, i przy okazji możemy docenić fachowców. Nie zawsze tak było. W XVI wieku dość częstą praktyką było podawanie fałszywego miejsca wydania, prawdziwe zaś dodawano drobnym drukiem na końcu książki. Powody mogły być sprzedażowe. – Ten, ten kto w rzeczywistości wydrukował, próbował podpiąć się pod albo znanego wydawcę, albo ośrodek wydawniczy, który był z czymś kojarzony – opowiada prof. Grażyna Jurkowlaniec z Wydziału Nauk o Kulturze i Sztuce Uniwersytetu Warszawskiego, członkini Polskiej Akademii Nauk. Na przykład wydawcy książek o tematyce reformacji lubili podawać Wittenbergę jako miejsce wydania, by zasugerować czytelnikom powiązania z Lutrem. Czasem takiego wybiegu używano też, by ukryć, że wydawca zdecydował się na treści zakazane w jego ośrodku, ale dozwolone w innym. 💛 https://patronite.pl/radionaukowe 💸 https://suppi.pl/radionaukowe 📚 https://wy</string>
+					<key>episodeDuration</key>
+					<integer>5135</integer>
+					<key>episodeGUID</key>
+					<string>https://api.spreaker.com/episode/76780200</string>
+					<key>episodePageURL</key>
+					<string>https://www.spreaker.com/episode/nie-tylko-gutenberg-historia-ksiazek-druku-i-cenzury-prof-grazyna-jurkowlaniec--76780200</string>
+					<key>image</key>
+					<string>https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/add43f588033831f8426951b502a524a.jpg</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76780200/329e01s_radionaukowe_grazyna_jurkowlaniec_historia_druku.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796275803.0</real>
+					<key>title</key>
+					<string>Nie tylko Gutenberg. Historia książek, druku i cenzury | prof. Grażyna Jurkowlaniec</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Czym zdziwiłby się chrześcijanin z II wieku, gdyby wszedł do kościoła z V wieku lub współczesnego? Kiedy chrześcijaństwo z „nowego zabobonu" stało się religią z kapłanami, ołtarzami i świątyniami? Spotkanie autorskie drugiego tomu „Chrześcijan pierwszych wieków" prof. Roberta Wiśniewskiego prowadzi prof. Łukasz Niesiołowski-Spanò. 📖 Poznaj nasze wydawnictwo: https://wydawnictwoRN.pl</string>
+					<key>episodeDuration</key>
+					<integer>5129</integer>
+					<key>episodeGUID</key>
+					<string>https://api.spreaker.com/episode/76660209</string>
+					<key>episodePageURL</key>
+					<string>https://www.spreaker.com/episode/kiedy-chrzescijanstwo-stalo-sie-porzadna-religia-robert-wisniewski-lukasz-niesiolowski-spano--76660209</string>
+					<key>image</key>
+					<string>https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/add43f588033831f8426951b502a524a.jpg</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76660209/spotkanie_chrzescijanie_robert_wisniewski_lukasz_niesiolowski_spano.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1795860022.0</real>
+					<key>title</key>
+					<string>Kiedy chrześcijaństwo stało się „porządną religią"? | Robert Wiśniewski, Łukasz Niesiołowski-Spanò</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>👉 https://viva.pl/viva-people-power/czlowiek-w-sieci/ RN nominowane w plebiscycie VIVA! Power People!⏰ Ostatnie godziny głosowania, tylko do 12:00, 26.11! Jeśli jeszcze nie oddaliście głosu, będzie nam ogromnie miło, jeśli zrobicie to teraz! Każdy głos się liczy. Dziękujemy! 💛 Europejskie zimy są o wiele łagodniejsze niż amerykańskie (trudno np. uwierzyć, że Toronto i Wenecja leżą na niemal takiej samej szerokości geograficznej). Zawdzięczamy to prądom oceanicznym i zjawisku, które nazywamy cyrkulacją termohalinową. Prądy oceaniczne w Atlantyku transportują na północ sporo ciepłej wody. – Ona jest słona. W wyniku tego, jak odbierze się ciepło, ona tonie (…) i to głęboko, nawet do trzech kilometrów. Wymienia się woda w ramach tych trzech kilometrów, więc olbrzymie ilości ciepła są w stanie przejść do atmosfery – tłumaczy prof. Jacek Piskozub, oceanolog, klimatolog, kierownik Zakładu Dynamiki Morza w Instytucie Oceanologii Polskiej Akademii Nauk, a także wiceprzewodniczący Komitetu ds. K</string>
+					<key>episodeDuration</key>
+					<integer>3283</integer>
+					<key>episodeGUID</key>
+					<string>https://api.spreaker.com/episode/76599576</string>
+					<key>episodePageURL</key>
+					<string>https://www.spreaker.com/episode/328-czy-europe-czeka-nowa-epoka-lodowcowa-sprawdzamy-prof-jacek-piskozub--76599576</string>
+					<key>image</key>
+					<string>https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/add43f588033831f8426951b502a524a.jpg</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76599576/328e01s_radionaukowe_jacek_piskozub_prady_oceaniczne.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1795671002.0</real>
+					<key>title</key>
+					<string>#328 Czy Europę czeka nowa epoka lodowcowa? Sprawdzamy | prof. Jacek Piskozub</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://www.spreaker.com/show/4638772/episodes/feed</string>
+			<key>genres</key>
+			<array>
+				<string>Education</string>
+				<string>Podcasts</string>
+				<string>Science</string>
+			</array>
+			<key>image</key>
+			<string>https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/add43f588033831f8426951b502a524a.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-03</string>
+			<key>selectedName</key>
+			<string>Naukowe</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>RMF Maxxx</string>
+				<key>station_ct</key>
+				<string>Kraków</string>
+				<key>station_id</key>
+				<string>2254</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>RMF Maxx</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Poland – National</string>
+				<key>station_source_genre_id</key>
+				<string>85</string>
+				<key>station_source_row_id</key>
+				<string>2254</string>
+				<key>station_url</key>
+				<string>https://rs9-krk2-cyfronet.rmfstream.pl/RMFMAXXX48</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Maciej Okraszewski</string>
+			<key>collectionId</key>
+			<string>1471343337</string>
+			<key>collectionName</key>
+			<string>Dział Zagraniczny</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Kto naprawdę wygrał, a kto przegrał hiszpańskie wybory, co mają z tym wspólnego byli taksówkarze i kleszcze oraz kiedy Yung Beef wyda nową płytę? Czyli sequel najpopularniejszego odcinka w tym podcaście. 📺 To jest wersja dźwiękowa odcinka wideo, który możesz obejrzeć na https://www.youtube.com/dzialzagraniczny Odcinek o poprzednich wyborach ➞ https://youtu.be/CoHEbKeYFzw Odcinek o mieszkalnictwie ➞ https://youtu.be/FL0yKohwEoE Odcinek o migrantach ➞ https://youtu.be/R4xB5caElk8 Odcinek o Podemos, Ciudadanos i Vox ➞ https://youtu.be/gUuL4luE5V4 Odcinek o NATO ➞ https://youtu.be/zpd9w6WnPAY Odcinek o korupcji ➞ https://youtu.be/Add5d8SdIUI Odcinek o prądzie i oliwie ➞ https://youtu.be/rebtD8EgBYc Jeżeli podoba Ci się ten materiał, to możesz wesprzeć naszą pracę dobrowolną wpłatą w serwisie Patronite ➞ https://patronite.pl/dzialzagraniczny</string>
+					<key>episodeDuration</key>
+					<integer>14419</integer>
+					<key>episodeGUID</key>
+					<string>9064181b-3dee-4c4d-be53-8a8d149d22b1</string>
+					<key>episodePageURL</key>
+					<string>https://dzialzagraniczny.libsyn.com/czy-hiszpani-da-si-rzdzi-odcinek-specjalny</string>
+					<key>image</key>
+					<string>https://static.libsyn.com/p/assets/a/b/2/4/ab24c9557acc13f0/dz-kawdrat-1500.jpg</string>
+					<key>link</key>
+					<string>https://traffic.libsyn.com/secure/dzialzagraniczny/DZ_1.12_MP3.mp3?dest-id=1388087</string>
+					<key>publishedEpoch</key>
+					<real>1796276400.0</real>
+					<key>title</key>
+					<string>Czy Hiszpanią da się rządzić (Odcinek specjalny)</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Członkowie nieskontaktowanego ludu w brazylijskiej Amazonii wyszli z puszczy i nawiązali kontakt z mieszkańcami lokalnej wioski. Dlaczego, wbrew stereotypom, ludzie żyjący głęboko w tym lesie wcale nie są odcięci od świata zewnętrznego, co o nich wiadomo i czemu takich wyjść może w przyszłości być więcej? 📺 To jest wersja dźwiękowa odcinka wideo, który możesz obejrzeć na https://www.youtube.com/dzialzagraniczny Jeżeli podoba Ci się ten materiał, to możesz wesprzeć naszą pracę dobrowolną wpłatą w serwisie Patronite ➞ https://patronite.pl/dzialzagraniczny</string>
+					<key>episodeDuration</key>
+					<integer>3761</integer>
+					<key>episodeGUID</key>
+					<string>14223071-3ec3-4bc2-9d6e-345ebe22e060</string>
+					<key>episodePageURL</key>
+					<string>https://dzialzagraniczny.libsyn.com/czemu-zaginione-plemiona-amazonii-szukaj-kontaktu-dzia-zagraniczny-podcast297</string>
+					<key>image</key>
+					<string>https://static.libsyn.com/p/assets/a/b/2/4/ab24c9557acc13f0/dz-kawdrat-1500.jpg</string>
+					<key>link</key>
+					<string>https://traffic.libsyn.com/secure/dzialzagraniczny/DZ_24.11_mp3.mp3?dest-id=1388087</string>
+					<key>publishedEpoch</key>
+					<real>1795672860.0</real>
+					<key>title</key>
+					<string>Czemu zaginione plemiona Amazonii szukają kontaktu (Dział Zagraniczny Podcast#297)</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Francja okupowała Algierię przez ponad sto lat, a walka o niepodległość pochłonęła życie kilkuset tysięcy osób. Dlaczego więc po jej uzyskaniu kraj zachował język kolonizatorów i czemu właśnie teraz zmienia go na angielski? 📺 To jest wersja dźwiękowa odcinka wideo, który możesz obejrzeć na https://www.youtube.com/dzialzagraniczny Jeżeli podoba Ci się ten materiał, to możesz wesprzeć naszą pracę dobrowolną wpłatą w serwisie Patronite ➞ https://patronite.pl/dzialzagraniczny</string>
+					<key>episodeDuration</key>
+					<integer>4354</integer>
+					<key>episodeGUID</key>
+					<string>383bc4a5-6725-4b9c-a3c1-b2efd27f509b</string>
+					<key>episodePageURL</key>
+					<string>https://dzialzagraniczny.libsyn.com/czemu-algieria-zastpuje-francuski-angielskim-dzia-zagraniczny-podcast296</string>
+					<key>image</key>
+					<string>https://static.libsyn.com/p/assets/a/b/2/4/ab24c9557acc13f0/dz-kawdrat-1500.jpg</string>
+					<key>link</key>
+					<string>https://traffic.libsyn.com/secure/dzialzagraniczny/DZ_15.11_Mp3.mp3?dest-id=1388087</string>
+					<key>publishedEpoch</key>
+					<real>1795066500.0</real>
+					<key>title</key>
+					<string>Czemu Algieria zastępuje francuski angielskim (Dział Zagraniczny Podcast#296)</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://rss.libsyn.com/shows/195965/destinations/1388087.xml</string>
+			<key>genres</key>
+			<array>
+				<string>News Commentary</string>
+				<string>Podcasts</string>
+				<string>News</string>
+				<string>Society &amp; Culture</string>
+			</array>
+			<key>image</key>
+			<string>https://static.libsyn.com/p/assets/a/b/2/4/ab24c9557acc13f0/dz-kawdrat-1500.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-11-26</string>
+			<key>selectedName</key>
+			<string>Dział</string>
+		</dict>
+	</array>
+</dict>
+</plist>

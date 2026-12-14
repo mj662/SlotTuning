@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>NL</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>FoutFM</string>
+				<key>station_ct</key>
+				<string>Netherlands</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>FoutFM</string>
+				<key>station_url</key>
+				<string>https://caster.hosting078.nl/foutfm</string>
+				<key>station_website</key>
+				<string>https://www.foutfm.nl/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Tom Jessen en Maarten van Rossem</string>
+			<key>collectionId</key>
+			<string>1513807137</string>
+			<key>collectionName</key>
+			<string>Maarten van Rossem en Tom Jessen</string>
+			<key>episodes</key>
+			<array/>
+			<key>feedUrl</key>
+			<string>https://anchor.fm/s/21c734c4/podcast/rss</string>
+			<key>genres</key>
+			<array>
+				<string>Nieuwscommentaar</string>
+				<string>Podcasts</string>
+				<string>Nieuws</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/f5/a6/6d/f5a66dbd-6faf-86b6-f43d-2457f288e3b3/mza_5767015447653460511.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-01</string>
+			<key>selectedName</key>
+			<string>Maarten van Rossem en Tom Jessen</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>538 Party Radio</string>
+				<key>station_ct</key>
+				<string>Nationaal-Party</string>
+				<key>station_id</key>
+				<string>1145</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>538 Party Radio</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Netherlands</string>
+				<key>station_source_genre_id</key>
+				<string>82</string>
+				<key>station_source_row_id</key>
+				<string>1145</string>
+				<key>station_url</key>
+				<string>http://playerservices.streamtheworld.com/m3u/TLPSTR16.m3u</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Beat FM 106.3</string>
+				<key>station_ct</key>
+				<string>Heiloo-News Dance </string>
+				<key>station_id</key>
+				<string>1022</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Beat FM 106.3</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Netherlands</string>
+				<key>station_source_genre_id</key>
+				<string>82</string>
+				<key>station_source_row_id</key>
+				<string>1022</string>
+				<key>station_url</key>
+				<string>https://radioheiloo.nl:7443/bfm1</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Airplay Radio</string>
+				<key>station_ct</key>
+				<string>Wijhe-Pop Top 40</string>
+				<key>station_id</key>
+				<string>1006</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Airplay Radio</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Netherlands</string>
+				<key>station_source_genre_id</key>
+				<string>82</string>
+				<key>station_source_row_id</key>
+				<string>1006</string>
+				<key>station_url</key>
+				<string>https://stream.and-stuff.nl:8443/live-airplay_320</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Classicnl</string>
+				<key>station_ct</key>
+				<string>Amsterdam-Classical</string>
+				<key>station_id</key>
+				<string>1026</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Classicnl</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Netherlands</string>
+				<key>station_source_genre_id</key>
+				<string>82</string>
+				<key>station_source_row_id</key>
+				<string>1026</string>
+				<key>station_url</key>
+				<string>https://classic.nl/streams/?s=main</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>AT5</string>
+			<key>collectionId</key>
+			<string>1890178832</string>
+			<key>collectionName</key>
+			<string>De Vondeling</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Als Lieve 18 jaar is, vindt ze voor het eerst biologische familie. Via een DNA test bij My Heritage vindt ze een achter-achternicht. Ze gaat langs, maar het levert helaas geen concrete antwoorden op. Uit het bezoek wordt niet duidelijk wie Lieve haar ouders zouden kunnen zijn. Het bespreken in de familie ligt gevoelig en Lieve besluit de druk niet op te voeren maar de relatie te behouden. Ze is namelijk heel dankbaar voor het contact met familie. Daarmee loopt de zoektocht voor nu vast en gaan we opzoek naar wat er wel is geweest aan familie. ‎</string>
+					<key>episodeDuration</key>
+					<integer>2530</integer>
+					<key>image</key>
+					<string>https://media.at5.nl/cache/i/551000/images/551587.w1400.r1-1.f88230d.q90.jpg</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/takeoff.jetstre.am/?account=atvijf&amp;file=podcast/11/1/280/1517597691.mp3&amp;type=download&amp;service=apache&amp;protocol=https&amp;output=download</string>
+					<key>publishedEpoch</key>
+					<real>1777345200.0</real>
+					<key>title</key>
+					<string>Aflevering 5: De andere ouders</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Als Lieve 15 jaar is, komt er een opvallende tip binnen. Het is de zus van Bianca, die de handdoek heeft herkend waar Lieve in is gevonden. Rechercheur Gerard van den Haak zoekt het uit en hij vertelt waarom hij zo betrokken is bij de zaak. Ook hij kende zijn biologische vader niet. Psycholoog Anouk Spruit vertelt wat het met je doet als je je ouders niet kent.</string>
+					<key>episodeDuration</key>
+					<integer>2632</integer>
+					<key>image</key>
+					<string>https://media.at5.nl/cache/i/551000/images/551587.w1400.r1-1.f88230d.q90.jpg</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/takeoff.jetstre.am/?account=atvijf&amp;file=podcast/11/1/278/859582381.mp3&amp;type=download&amp;service=apache&amp;protocol=https&amp;output=download</string>
+					<key>publishedEpoch</key>
+					<real>1776740400.0</real>
+					<key>title</key>
+					<string>Aflevering 4: De DNA doorbraak</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Slechts negen dagen na de vondst van Lieve, wordt er nog een baby gevonden: Youri. Al snel weet de politie te achterhalen dat deze twee baby's niet aan elkaar verwant zijn. Maar ook Youri heeft veel levensvragen. Lieve en Youri zijn de enige kinderen die in de afgelopen 25 jaar in Amsterdam te vondeling zijn gelegd, van wie de ouders nooit zijn gevonden. Lieve gaat terug om het politiedossier in te zien en daar komt een opvallende tip ter sprake.</string>
+					<key>episodeDuration</key>
+					<integer>2552</integer>
+					<key>image</key>
+					<string>https://media.at5.nl/cache/i/551000/images/551587.w1400.r1-1.f88230d.q90.jpg</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/takeoff.jetstre.am/?account=atvijf&amp;file=podcast/11/1/277/109673477.mp3&amp;type=download&amp;service=apache&amp;protocol=https&amp;output=download</string>
+					<key>publishedEpoch</key>
+					<real>1776135600.0</real>
+					<key>title</key>
+					<string>Aflevering 3: Zorg of straf?</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://at5.api.abc.nh-at5.nl/rss/de-vondeling</string>
+			<key>genres</key>
+			<array>
+				<string>Documentaire</string>
+				<string>Podcasts</string>
+				<string>Maatschappij en cultuur</string>
+				<string>Waargebeurde misdaad</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c6/a1/6b/c6a16b49-8764-7af4-6484-fec879fe6332/mza_15595750290421023659.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-20</string>
+			<key>selectedName</key>
+			<string>De Vondeling</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>FunX 98.4</string>
+				<key>station_ct</key>
+				<string>Den Haag-Urban World</string>
+				<key>station_id</key>
+				<string>6086</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>FunX 98.4</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Netherlands</string>
+				<key>station_source_genre_id</key>
+				<string>82</string>
+				<key>station_source_row_id</key>
+				<string>6086</string>
+				<key>station_url</key>
+				<string>https://icecast.omroep.nl/funx-denhaag-bb-mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Janneke van der Horst &amp; Stéphanie Hoogenberk</string>
+			<key>collectionId</key>
+			<string>1576199663</string>
+			<key>collectionName</key>
+			<string>De Shitshow</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Van show 169 valt weer veel te leren. Zo wil Jan met rust gelaten worden als ze danst, behalve als iemand een compliment wil geven. Stef heeft zelf geleerd om te gaan met de vraag: waar gaat je boek over? Humberto Tan haalde de cover van de Story met zijn nieuwe vlam, maar wat vooral opviel was dat hij een Harvard-trui droeg. Een nog altijd bijzonder verschijnsel in de mode. Stef heeft nog &amp;eacute;&amp;eacute;n keer de allergrootste tip voor iedereen: stop met het lezen van een boek als je het niet leuk vindt! Stop ermee!   Warme Boodschap  🍿 Strike a pose, documentaire, te huur via Apple TV  🧽 Haal 1 miljard poetshulpjes in huis! Bestel op  www.yokuu.eu  en gebruik Shitshow voor 20% korting op je eerste bestelling.  🎧Geproduceerd door Tonny Media 💜Volg ons op  Instagram  💸Adverteren?  adverteren@tonnymedia.nl   See  omnystudio.com/listener  for privacy information.</string>
+					<key>episodeDuration</key>
+					<integer>1652</integer>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/playlist/9a879009-9913-4c6a-9792-b2b70034bb74/e7fe4e91-a3cd-43ae-becf-b2f300fe34a4/b1dd2ae4-76c0-470e-a345-b2f300fe34af/image.jpg?t=1764085595&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/9a879009-9913-4c6a-9792-b2b70034bb74/e7fe4e91-a3cd-43ae-becf-b2f300fe34a4/38a66b30-a6a1-44c4-86ee-b43b00e946bf/audio.mp3?utm_source=Podcast&amp;in_playlist=b1dd2ae4-76c0-470e-a345-b2f300fe34af</string>
+					<key>publishedEpoch</key>
+					<real>1777510800.0</real>
+					<key>title</key>
+					<string>169 - De Harvard-trui van Humberto</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Deze week in de Shitshow: Stef over-Franst soms en rectificeert dit voor de kijkers. Janneke komt terug op een eerder inzicht.Stef keek tv en vond het consult van Gerard Joling bij een arts zeer bijzonder. En in haar eigen mediacircus rondom haar boek kreeg Stef te maken met een fotografe die er geen enkel heil in bleek te zien mensen op hun gemak te stellen. Janneke werd lekker gemaakt om een een zeer pijnlijke gezichtsbehandeling te ondergaan en ze hebben uiteraard nog wat lekkere warme boodschappen in deze aflevering honderdachtenzestig!   Warme boodschap:   📺 Trust me, the false prophet - Netflix 📖 Liefde, als dat het is - Marijke Schermer   🎧 Geproduceerd door Tonny Media 💜 Volg ons op  Instagram  💸 Adverteren? adverteren@tonnymedia.nl   &amp;nbsp;  See  omnystudio.com/listener  for privacy information.</string>
+					<key>episodeDuration</key>
+					<integer>2212</integer>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/playlist/9a879009-9913-4c6a-9792-b2b70034bb74/e7fe4e91-a3cd-43ae-becf-b2f300fe34a4/b1dd2ae4-76c0-470e-a345-b2f300fe34af/image.jpg?t=1764085595&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/9a879009-9913-4c6a-9792-b2b70034bb74/e7fe4e91-a3cd-43ae-becf-b2f300fe34a4/263997c7-faf4-4d0c-9d41-b43400f99958/audio.mp3?utm_source=Podcast&amp;in_playlist=b1dd2ae4-76c0-470e-a345-b2f300fe34af</string>
+					<key>publishedEpoch</key>
+					<real>1776906000.0</real>
+					<key>title</key>
+					<string>168 - Diep in de keel</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>St&amp;eacute;phanies boek is af! Titel: Wij vinden dat fijn. Het speelpark waar Janneke al jaren komt, kent geen service meer. Stef is er helemaal klaar mee: mensen koken hun ondergoed niet in een waterkoker. Jan heeft shit met Vinted en Stef komt een bekende tegen en kan op weinig support rekenen. En waarom woont Jannekes beste vriendin niet naast haar?  Warme boodschap: 📖 Strangers - Belle Burden 🛏️ Het genot van een fijn bed  🧼 De ultieme fix voor drukke dagen: de Dove Whole Body Deodorant. Of het nu gaat om je liezen, onder je borsten of je voeten; deze whole body deo houd je de hele dag fris. Veilig voor je hele lichaam en verkrijgbaar als spray, cr&amp;egrave;me of handige stick. Kijk nu op  https://www.dove.com/nl/home.html &amp;nbsp;   🎧 Geproduceerd door Tonny Media 💜 Volg ons op  Instagram  💸 Adverteren?  adverteren@tonnymedia.nl   See  omnystudio.com/listener  for privacy information.</string>
+					<key>episodeDuration</key>
+					<integer>1728</integer>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/playlist/9a879009-9913-4c6a-9792-b2b70034bb74/e7fe4e91-a3cd-43ae-becf-b2f300fe34a4/b1dd2ae4-76c0-470e-a345-b2f300fe34af/image.jpg?t=1764085595&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/9a879009-9913-4c6a-9792-b2b70034bb74/e7fe4e91-a3cd-43ae-becf-b2f300fe34a4/ea91d4c0-4ffd-4501-95a5-b42d00e9182f/audio.mp3?utm_source=Podcast&amp;in_playlist=b1dd2ae4-76c0-470e-a345-b2f300fe34af</string>
+					<key>publishedEpoch</key>
+					<real>1776301200.0</real>
+					<key>title</key>
+					<string>167 - Mediacircus</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://www.omnycontent.com/d/playlist/9a879009-9913-4c6a-9792-b2b70034bb74/e7fe4e91-a3cd-43ae-becf-b2f300fe34a4/b1dd2ae4-76c0-470e-a345-b2f300fe34af/podcast.rss</string>
+			<key>genres</key>
+			<array>
+				<string>Persoonlijke dagboeken</string>
+				<string>Podcasts</string>
+				<string>Maatschappij en cultuur</string>
+				<string>Komedie</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/09/fb/6c/09fb6ca6-cff3-76eb-69a5-4c122b14687b/mza_9728315778650401478.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-22</string>
+			<key>selectedName</key>
+			<string>De Shitshow</string>
+		</dict>
+	</array>
+</dict>
+</plist>

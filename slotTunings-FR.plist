@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>FR</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>BLAST FM</string>
+				<key>station_ct</key>
+				<string>France</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>BLAST FM</string>
+				<key>station_url</key>
+				<string>https://radio.blastfm.fr/listen/blast_fm/radio.mp3</string>
+				<key>station_website</key>
+				<string>https://www.blastfm.fr/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>InDi RaDio</string>
+				<key>station_ct</key>
+				<string>Perpignan, France</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>InDi      RaDio</string>
+				<key>station_url</key>
+				<string>https://ecmanager6.pro-fhi.net/flux443</string>
+				<key>station_website</key>
+				<string>https://www.indi-art-culture.com/radio</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>France Bleu Cotentin</string>
+				<key>station_ct</key>
+				<string>Cherbourg</string>
+				<key>station_id</key>
+				<string>2435</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>France Bleu Cotentin</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>France North</string>
+				<key>station_source_genre_id</key>
+				<string>157</string>
+				<key>station_source_row_id</key>
+				<string>2435</string>
+				<key>station_url</key>
+				<string>https://stream.radiofrance.fr/fbcotentin/fbcotentin.m3u8?</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>FIP Jazz</string>
+				<key>station_ct</key>
+				<string>Paris</string>
+				<key>station_id</key>
+				<string>5577</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>FIP Jazz</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>France Natl</string>
+				<key>station_source_genre_id</key>
+				<string>31</string>
+				<key>station_source_row_id</key>
+				<string>5577</string>
+				<key>station_url</key>
+				<string>https://stream.radiofrance.fr/fipjazz/fipjazz.m3u8?id=radiofrance</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>BPM 102.1 FM</string>
+				<key>station_ct</key>
+				<string>Mantes-la-Jolie</string>
+				<key>station_id</key>
+				<string>2478</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>BPM 102.1 FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>France Natl</string>
+				<key>station_source_genre_id</key>
+				<string>31</string>
+				<key>station_source_row_id</key>
+				<string>2478</string>
+				<key>station_url</key>
+				<string>http://str0.creacast.com/bpm</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Chérie FM</string>
+				<key>station_ct</key>
+				<string>Paris-AC</string>
+				<key>station_id</key>
+				<string>528</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Chérie FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>France Natl</string>
+				<key>station_source_genre_id</key>
+				<string>31</string>
+				<key>station_source_row_id</key>
+				<string>528</string>
+				<key>station_url</key>
+				<string>https://streaming.nrjaudio.fm/ou2n2epw5hs7?</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Radio Nova</string>
+			<key>collectionId</key>
+			<string>1766744611</string>
+			<key>collectionName</key>
+			<string>La dernière</string>
+			<key>episodes</key>
+			<array/>
+			<key>feedUrl</key>
+			<string>https://feeds.audiomeans.fr/feed/9f8626d5-a57f-475d-8c0b-43c20fa2e696.xml</string>
+			<key>genres</key>
+			<array>
+				<string>Humour</string>
+				<string>Podcasts</string>
+				<string>Actualités</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d8/17/1e/d8171e07-f286-73dc-5604-80d62208efa7/mza_298763196767147289.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-03</string>
+			<key>selectedName</key>
+			<string>La dernière</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>RDL 99.2 FM</string>
+				<key>station_ct</key>
+				<string>Béthune Radio qui Chante</string>
+				<key>station_id</key>
+				<string>3330</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>RDL 99.2 FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>France North</string>
+				<key>station_source_genre_id</key>
+				<string>157</string>
+				<key>station_source_row_id</key>
+				<string>3330</string>
+				<key>station_url</key>
+				<string>https://radiobruaysis.ice.infomaniak.ch/radiobruaysis-128.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Konbini</string>
+			<key>collectionId</key>
+			<string>1644493181</string>
+			<key>collectionName</key>
+			<string>Small Talk - Konbini</string>
+			<key>episodes</key>
+			<array/>
+			<key>feedUrl</key>
+			<string>https://feeds.audiomeans.fr/feed/f57a29ac-5ce1-423d-8ca2-82369d9ca230.xml</string>
+			<key>genres</key>
+			<array>
+				<string>Comédie : les interviews</string>
+				<string>Podcasts</string>
+				<string>Humour</string>
+				<string>Culture et société</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7c/3a/22/7c3a22da-7419-2deb-6b5a-e22eda94700f/mza_11554841400277924103.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-29</string>
+			<key>selectedName</key>
+			<string>Small Talk - Konbini</string>
+		</dict>
+	</array>
+</dict>
+</plist>

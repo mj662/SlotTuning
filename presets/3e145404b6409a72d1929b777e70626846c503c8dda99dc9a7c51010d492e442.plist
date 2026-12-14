@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>RU</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Kommersant FM</string>
+				<key>station_ct</key>
+				<string>Moscow talk radio</string>
+				<key>station_id</key>
+				<string>4320</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Kommersant FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Russia Moscow</string>
+				<key>station_source_genre_id</key>
+				<string>172</string>
+				<key>station_source_row_id</key>
+				<string>4320</string>
+				<key>station_url</key>
+				<string>https://kommersant77.hostingradio.ru:8085/kommersant128.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Живой Гвоздь</string>
+			<key>collectionId</key>
+			<string>1616175210</string>
+			<key>collectionName</key>
+			<string>Живой Гвоздь</string>
+			<key>episodes</key>
+			<array/>
+			<key>feedUrl</key>
+			<string>https://cloud.mave.digital/41353</string>
+			<key>genres</key>
+			<array>
+				<string>Новости</string>
+				<string>Подкасты</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/90/52/75/905275ed-f2be-27c4-79d7-f29aab6e8d81/mza_7605185391224941442.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-04</string>
+			<key>selectedName</key>
+			<string>Живой Гвоздь</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Moscow 105.2 FM</string>
+				<key>station_ct</key>
+				<string>Moscow</string>
+				<key>station_id</key>
+				<string>4314</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Moscow 105.2 FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Russia Moscow</string>
+				<key>station_source_genre_id</key>
+				<string>172</string>
+				<key>station_source_row_id</key>
+				<string>4314</string>
+				<key>station_url</key>
+				<string>https://icecast-vgtrk.cdnvideo.ru/moscowfmen128</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio Zvezda</string>
+				<key>station_ct</key>
+				<string>Moscow</string>
+				<key>station_id</key>
+				<string>4350</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Radio Zvezda</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Russia Moscow</string>
+				<key>station_source_genre_id</key>
+				<string>172</string>
+				<key>station_source_row_id</key>
+				<string>4350</string>
+				<key>station_url</key>
+				<string>https://zvezda-radio-rzv.mediacdn.ru/radio/zvezda/zvezda_128</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>NDR 1 95.8</string>
+				<key>station_ct</key>
+				<string>Niedersachsen Osnabrück</string>
+				<key>station_id</key>
+				<string>5699</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>NDR 1 95.8</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Germany Central</string>
+				<key>station_source_genre_id</key>
+				<string>153</string>
+				<key>station_source_row_id</key>
+				<string>5699</string>
+				<key>station_url</key>
+				<string>https://www.ndr.de/resources/metadaten/audio/m3u/ndr1niedersachsen_os.m3u</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Rock FM</string>
+				<key>station_ct</key>
+				<string>Moscow</string>
+				<key>station_id</key>
+				<string>4353</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Rock FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Russia Moscow</string>
+				<key>station_source_genre_id</key>
+				<string>172</string>
+				<key>station_source_row_id</key>
+				<string>4353</string>
+				<key>station_url</key>
+				<string>http://nashe1.hostingradio.ru/rock-128.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Пожалуй, самая красивая музыка на свете!</string>
+			<key>collectionId</key>
+			<string>432614039</string>
+			<key>collectionName</key>
+			<string>C H I L L</string>
+			<key>episodes</key>
+			<array/>
+			<key>feedUrl</key>
+			<string>https://cloud.mave.digital/33812</string>
+			<key>genres</key>
+			<array>
+				<string>Музыка</string>
+				<string>Подкасты</string>
+				<string>Общество и культура</string>
+				<string>Философия</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/5f/f3/20/5ff320c0-415b-60ba-286b-8dde27d526d8/mza_10718393237684486747.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-02</string>
+			<key>selectedName</key>
+			<string>C H I L L</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>RU.FM</string>
+				<key>station_ct</key>
+				<string>Moscow</string>
+				<key>station_id</key>
+				<string>4354</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>RU.FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Russia Natl</string>
+				<key>station_source_genre_id</key>
+				<string>10</string>
+				<key>station_source_row_id</key>
+				<string>4354</string>
+				<key>station_url</key>
+				<string>https://rusradio.hostingradio.ru/rusradio96.aacp?</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>EFFECT LLC</string>
+			<key>collectionId</key>
+			<string>1389748549</string>
+			<key>collectionName</key>
+			<string>Маруся FM</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Самые отборные танцевальные хиты! Только лучшее! Только горячее!  Каждую пятницу и субботу с 20-00 до 21-00 на Марусе ФМ!  Добавляйте к себе в коллекцию и следите за новостями в нашей группе -  https://vk.com/radiomarusyafm</string>
+					<key>episodeDuration</key>
+					<integer>3705</integer>
+					<key>link</key>
+					<string>https://marusya.rus.fm/wp-content/uploads/2026/05/DJ-Ramirez-Disco-Marusya-791.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777802400.0</real>
+					<key>title</key>
+					<string>Disco Marusya 791 – DJ Ramirez</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Самые отборные танцевальные хиты! Только лучшее! Только горячее!  Каждую пятницу и субботу с 20-00 до 21-00 на Марусе ФМ!  Добавляйте к себе в коллекцию и следите за новостями в нашей группе -  https://vk.com/radiomarusyafm</string>
+					<key>episodeDuration</key>
+					<integer>3645</integer>
+					<key>link</key>
+					<string>https://marusya.rus.fm/wp-content/uploads/2026/05/DJ-Ramirez-Disco-Marusya-790-Special-Green-Edit.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777716000.0</real>
+					<key>title</key>
+					<string>Disco Marusya 790 (Special Green Edit) – DJ Ramirez</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Главные хиты на Марусе! 20 хитов за 20 минут!Ведущий - Андрей ТарасовКаждую пятницу в 18:00</string>
+					<key>episodeDuration</key>
+					<integer>1636</integer>
+					<key>link</key>
+					<string>https://marusya.rus.fm/wp-content/uploads/2026/05/TOP-20-01.05.2026.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777651200.0</real>
+					<key>title</key>
+					<string>TOP-20 (01.05.2026) – Marusya FM</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://marusya.rus.fm/feed/podcast/</string>
+			<key>genres</key>
+			<array>
+				<string>Музыка</string>
+				<string>Подкасты</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/a0/f1/18/a0f11807-2254-1dd8-8f19-339c7410dbc2/mza_2356494367469213040.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-03</string>
+			<key>selectedName</key>
+			<string>Маруся FM</string>
+		</dict>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,130 @@
+{
+  "format": 1,
+  "regions": {
+    "AE": {
+      "bytes": 35321,
+      "filename": "slotTunings-AE.plist",
+      "sha256": "d2a581d8063a20bae702724f2667f06936e102b13a70b782faee370610623ec8"
+    },
+    "AR": {
+      "bytes": 18777,
+      "filename": "slotTunings-AR.plist",
+      "sha256": "b873fac3298370bc90670ba3acf903457be47052cee42209f42e29102adc07ff"
+    },
+    "AU": {
+      "bytes": 24411,
+      "filename": "slotTunings-AU.plist",
+      "sha256": "138210c1f9046857be67107cbf6c01c2663443f8bfede386bbbb21c5e40a6e09"
+    },
+    "BE": {
+      "bytes": 25766,
+      "filename": "slotTunings-BE.plist",
+      "sha256": "861e0f184ff773a935fefef6ac97d0c04e9db80d0d7f07d3b0d668a7eb3cbcbf"
+    },
+    "BR": {
+      "bytes": 11795,
+      "filename": "slotTunings-BR.plist",
+      "sha256": "09299e160f5877033fc7dc7b3969d87c40ba4e5cc87f09fd8a02440a6c7be374"
+    },
+    "CA": {
+      "bytes": 25079,
+      "filename": "slotTunings-CA.plist",
+      "sha256": "74fc2d6c144c923d1d83a22e77d0f596abc3ee695551dd285986c7d9e3255c75"
+    },
+    "CH": {
+      "bytes": 22134,
+      "filename": "slotTunings-CH.plist",
+      "sha256": "76908c2b1c50e2019924ac9760df422b7007692cd690c29601b2926945b02625"
+    },
+    "CN": {
+      "bytes": 29252,
+      "filename": "slotTunings-CN.plist",
+      "sha256": "e5037e8bc91b46e9bce119e265168df2f0380770782bf16ab23bd9c7af245439"
+    },
+    "CZ": {
+      "bytes": 24269,
+      "filename": "slotTunings-CZ.plist",
+      "sha256": "8fc8f8e8385b4da24caf639208e0b63cd57038f7b94beb99686f07648c4aaa70"
+    },
+    "DE": {
+      "bytes": 22433,
+      "filename": "slotTunings-DE.plist",
+      "sha256": "39c1a748d112bd3c65e1b15e05e006ddb87c5dc8544a975c43605846c875e6a1"
+    },
+    "DK": {
+      "bytes": 19379,
+      "filename": "slotTunings-DK.plist",
+      "sha256": "db0dec51caafb73155b6ac1ad07a20de6f4b65511daf9be6512deedd3ffa7376"
+    },
+    "ES": {
+      "bytes": 16523,
+      "filename": "slotTunings-ES.plist",
+      "sha256": "8e51931c9f418c631f5de85180a17f3c2a2e49e230f8148bf39ac91a70c467d2"
+    },
+    "FR": {
+      "bytes": 7387,
+      "filename": "slotTunings-FR.plist",
+      "sha256": "09b5ada30f9a5f9071272fae2bddf2450ace6755309c20f6b446d21948159107"
+    },
+    "GB": {
+      "bytes": 26222,
+      "filename": "slotTunings-GB.plist",
+      "sha256": "57e2434930dcb6518f4ee0746c9b932686a22bed96cbd24bb5cb74e833774c13"
+    },
+    "HU": {
+      "bytes": 41690,
+      "filename": "slotTunings-HU.plist",
+      "sha256": "f36e51f0f60c01e7501122b64552fb6309417a6b1cb2c36b79906bd3bebecefd"
+    },
+    "IT": {
+      "bytes": 24178,
+      "filename": "slotTunings-IT.plist",
+      "sha256": "450f93459a07d3488fdceeecc70606ef23fc7462bdf553a8349f6786d0e18397"
+    },
+    "JP": {
+      "bytes": 33795,
+      "filename": "slotTunings-JP.plist",
+      "sha256": "84d32c2f471921c3102de7c1b0fcdd013b21ab4c42d9a9efae189776cbc35c4e"
+    },
+    "MX": {
+      "bytes": 16567,
+      "filename": "slotTunings-MX.plist",
+      "sha256": "5ebd5eeb4137ee1b0d0a3534ee42001ebbe4a17a916dcc1422901c1efcc69a86"
+    },
+    "NL": {
+      "bytes": 16063,
+      "filename": "slotTunings-NL.plist",
+      "sha256": "4bc452863782e0e751218f50e94a006a38ef31e0c7790812855d5275884b4c09"
+    },
+    "NO": {
+      "bytes": 13346,
+      "filename": "slotTunings-NO.plist",
+      "sha256": "ad84a6e1c2f6c2221470fd819537da469a0d327950a4dcbe46d0993b34d1a57a"
+    },
+    "NZ": {
+      "bytes": 23672,
+      "filename": "slotTunings-NZ.plist",
+      "sha256": "fd01c9286de41f29466a3079ca3606a7e5d6b765a1a08fc42b6060538c6e0042"
+    },
+    "PL": {
+      "bytes": 23534,
+      "filename": "slotTunings-PL.plist",
+      "sha256": "0eef5dc9456deec2b1133b5b91927516f377b93557cc566f0a2ae7c7ff9afccb"
+    },
+    "PT": {
+      "bytes": 20510,
+      "filename": "slotTunings-PT.plist",
+      "sha256": "feea870d0fc8f3c52658c8b3e04d909cf98c13a259eda8fdc8f957877df45a48"
+    },
+    "RU": {
+      "bytes": 10101,
+      "filename": "slotTunings-RU.plist",
+      "sha256": "3e145404b6409a72d1929b777e70626846c503c8dda99dc9a7c51010d492e442"
+    },
+    "default": {
+      "bytes": 43503,
+      "filename": "slotTunings.plist",
+      "sha256": "15a08709e55f1821886df078e1b934c58080f5504463efdb650d718a23a03d08"
+    }
+  }
+}

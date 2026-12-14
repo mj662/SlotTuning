@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>CN</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>北京交通台 103.9 FM</string>
+				<key>station_ct</key>
+				<string>Beijing-News Talk</string>
+				<key>station_id</key>
+				<string>5951</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>北京交通台 103.9 FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>China North</string>
+				<key>station_source_genre_id</key>
+				<string>169</string>
+				<key>station_source_row_id</key>
+				<string>5951</string>
+				<key>station_url</key>
+				<string>https://lhttp.qingting.fm/live/336/64k.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>GIADA | JustPod</string>
+			<key>collectionId</key>
+			<string>1582119137</string>
+			<key>collectionName</key>
+			<string>岩中花述</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>– 本节目由GIADA出品，JustPod制作发行 –  【本期嘉宾】  李睿，记者  陈鲁豫，媒体人、主持人  【本期节目介绍】  岩中花述第八季第九期节目，鲁豫与在伊朗工作的前同事李睿隔空相见。  很幸运，通话没有被打断。没有爆炸声，也没有警报。这让人安心——李睿此刻是安全的。  战争伊始，她把丈夫和两个孩子送回中国，独自留下。她想看看，已经生活了二十年的国家会变成什么样子。  战争与日常在她的笔下交错。街道寂静得只剩炮弹的回声，被冲击波掀翻的汽车倒在路边。与此同时，邻居照常为花瓶插上鲜花，朋友开始讨论诺鲁孜节。有人对她说，哪怕只剩一个伊朗人活着，也会在那一天跳舞。  她不太认同“战地记者”这个称呼，说自己只是一名记者，留在了战争发生的地方。  很多年前，她从宁夏考到上海，学了波斯语，又走到德黑兰，在伊朗的大学教书。2006年，她进入新闻现场，成为凤凰卫视第一位驻伊朗记者。波斯语替她打开了一扇门，她往深处走去。  她从未计划过这一切，只是一步一步，如此热气腾腾二十年。  她说，听，内心的声音，跟着走就好。     【内容提要】  Part1 当记者遇见战争  00:04:45 战争打响那一刻，马路上没人按喇叭  00:09:18 尽量要靠近现场去报道，是一个记者的天职  00:13:27 在外面尽兴工作，温暖的家庭是真正的后盾  00:21:12 如果说我有ptsd，现在整个德黑兰人都有ptsd  00:27:31 只剩一个伊朗人活着，他也会在诺鲁孜节那天跳舞  Part2 当中国人遇见波斯文明  00:34:00 中国帮伊朗修地铁，于是我进入了上外第一届波斯语专业  00:40:27 到了凤凰发现，记者才是喜欢的工作  00:42:08 语言是走进一个文明的敲门砖，敞开心态浸淫其中才是真正的开始  00:54:10 伊朗女性像波斯传说中壁画上的母狮子，不屈不挠付出一切去抗争  01:00:04 忍受无法忍受的痛苦的唯一方法就是一笑置之  01:09:37 痛苦是累加的，战争之下的努力太值得诉说  01:12:29 伊朗社会很多元，没有绝对的主流  Part3 当异乡成为家乡  01:17:20 看不到路的时候，选择跟着内心走  01:23:35 长时间在不同城市生活，那里的一部分长成我的血脉  01:27:15 此刻懂得生死不由命，只能尽可能如常地生活  01:34:17 体会别人的悲欢离合，同时想办法理性地报道  01:43:06 我们是Simurgh，浴火重生后更加辉煌灿烂  – 主题曲 –  《岩中花述》陈婧霏  – 节目中提及的作品与人物 –  《我在伊朗长大》（Persepolis），玛嘉·莎塔琵著。同名动画片由文森特·帕兰德（Vincent Paronnaud）、玛嘉·莎塔琵（Marjane Satrapi）共同导演，2007年上映。  《小鞋子》（ بچههای آسمان），由马基德·马基迪（Majid Majidi）导演的1997年电影。  《一次别离》 （جدایی نادر از سیمین），由阿斯加·法哈蒂（Asghar Farhadi）导演的2011年电影。  《这不是一部电影》（این فیلم نیست），由墨塔巴·米塔玛斯博（Mojtaba Mirtahmasb）、贾法·帕纳西共同执导的纪录片，2011年上映。  玛丽·科尔文（Marie Colvin），美国战地女记者。  罗伯特·卡帕（Robert Capa），匈牙利裔美籍摄影记者，经典语录：“如果你的照片拍的不够好，那是因为你靠的不够近。”  赛义德·穆罕默德·哈塔米（Seyyed Mohammad Khatami），伊朗第5任总统。  玛嘉·莎塔琵（Marjane Satrapi），伊朗漫画小说作家，插图画家。参与编剧、执导了以她的自传体漫画 《我在伊朗长大》改编的同名动画片。  贾法·帕纳西（Jafar Panahi），伊朗电影导演、编剧。  法拉赫·巴列维（Faraḥ Dība），伊朗王后。  马克·罗斯科（Mark Rothko），美国抽象派画家。  威廉·德·库宁（Willem de Kooning），荷兰籍美国画家。  阿尔贝托·贾科梅蒂（Giacometti, Alberto），瑞士存在主义雕塑家、画家  弗朗西斯·培根（Francis Bacon），生于爱尔兰的英国画家。  拱玉书，北京大学外国语学院东语系教授  萨迪·设拉兹（Abū-Muhammad Muslih al-Dīn bin Abdallāh Shīrāzī），13世纪波斯（今伊朗）诗人  西摩格（Simurgh/Simorgh/Senmurv/Angha），古代波斯的神鸟  「岩中花述」同名图书《岩中花述》（全四册）10月28日正式上市啦！  书中收录了由鲁豫老师参与主持的第3-6季中34位嘉宾的对谈内容，并根据不同的话题维度，分为了4本书出版：《我决定，要活得很久》《她们重新发明知识》《不退场的勇气》《这是我修改世界的方式》。  希望我们都能在嘈杂、偏见的声音中，活到「后来」！  【《岩中花述》(全四册)】陈鲁豫印签版： store.weixin.qq.com      – 互动方式 –  GIADA官网： www.giada.cn   GIADA小红书： GIADA • 岩中花述   GIADA公众号： mp.weixin.qq.com   GIADA 微博： weibo.com</string>
+					<key>episodeDuration</key>
+					<integer>6475</integer>
+					<key>image</key>
+					<string>https://image.xyzcdn.net/FtkvlBtikPVHCI8-25ByFPN05H6E.png</string>
+					<key>link</key>
+					<string>https://dts-api.xiaoyuzhoufm.com/track/625635587bfca4e73e990703/69bf524c2d318777c9169361/media.xyzcdn.net/625635587bfca4e73e990703/lqi93H3dBOfO_NOVmv5hHCieWVQk.m4a</string>
+					<key>publishedEpoch</key>
+					<real>1774146644.0</real>
+					<key>title</key>
+					<string>S8E9 鲁豫对话李睿｜我只是一名记者，留在了战争发生的地方</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>– 本节目由GIADA出品，JustPod制作发行 –  【本期嘉宾】  张虹，「世界上最快的女人」  陈鲁豫，媒体人、主持人  【本期节目介绍】  岩中花述行至第八季，在这片属于女孩的精神花园里，我们已经共同播种下300万颗不同的种子，彼此共享养分、互相倾吐愿望，在同一片阳光下各自生长。  主持人鲁豫形容她的2025年是跑着度过的，几乎要飞起来，在新春将要重新降临大地之时，她短暂地停下、回过头向所有的岩中花分享她这一年收藏的宝石——  她的声音始终陪伴在听友的耳侧，而「这一切都是双向的，我的节目温暖过你，我也因此获得了更多的温暖」；  在成都的那场签售会，她坚定地看向1000个女孩，「与其说是我拥抱了1000个女孩，不如说是我被1000个女孩拥抱」；  有人告诉她，一位在无人区迷失方向的飞行员看到远处的一点光，「山谷里那一个小光点就是岩中花，她还想，在人间认识的这些姐姐就是岩中花」；  ......  她说，「希望我能够有这种荣幸，可以一直工作，一直做节目，一直陪伴大家」；她说，「它是我们一个共同的精神花园，我想把一朵又一朵不同的花带到这座花园里来」。岩中花述第八季第八期节目，鲁豫带来了一棵在冰场生长的向日葵。  7岁的张虹，开始在住所附近的公园练习滑冰，那时的她并不知道，自己将要为滑冰付出23年光阴，将要走向一条没有退路的单行道。  无数次在黑暗中独自完成滑行，风声贴耳、刀锋入冰，她一次次把身体压低，将目光对准前方那抹几乎看不见的光。速度滑冰从不馈赠幸运，只能一次次把自己逼到极限，在撕裂与重组之后，等待旧身体慢慢让位于新生命。在夺冠与伤病之间，练与养交替记录着日期，她终靠一条主力腿完成了人生最后一场比赛。  此后，冰场从日常退居为记忆，她将从竞技中继承的耐力带进了另一片陌生领域，一个更广阔的国际赛场，语言、规则、秩序，一切都需从零起步，那是一场比密集的赛程和钻心的疼痛更艰难的适应，没有计时、没有队友、没有终点，只剩反复的自我追问——除了滑冰，我真的一无是处吗？我能否活出别样的人生？  7岁的她曾在日记中写下「我跑不动了，但我要坚持」，多年以后，这句话仍在她的生命里回声不止。  这样「一棵长在冰场的向日葵」，根扎寒冷、身向光明，即使风雪正盛，也从未停止滑行。     【内容提要】   Part1 「世界上最快的女人」   14:56 飞行100万公里与滑冰23年：两张「终身白金卡」  17:53 「全世界瞬间时速最快的女人」，从未梦到夺冠  18:51 速度滑冰不存在幸运与偶然，必须精准控制滑行的每一秒、每一步  21:28 运动员是高危职业，一枚金牌背后有几百万人的「日复一日」   Part2 家庭的托举、无尽的竞争   24:07 运动队里的三档伙食，赤裸地揭示出竞争的残酷  26:25 年近70仍能做「单杠大回转」的父亲，指引着她走向体育  30:10 没有明确的榜样，自己的进步就成为梦想一步步变大的种子  32:10 输与赢，鲜明而残酷，只有拼尽全力去面对它  34:34 5000元一双的冰刀，是家庭的第一笔、也是最后一笔投资   Part3 浴火重生，转项中寻得新路   37:07 19岁的两次「失败」：国家队梦想破灭，韩教体罚式训练  40:24 一年半后身体全面崩溃，「减肥」和「打」成为永久的应激源  42:46 8年训练换回一句「我不行」，毫不犹豫地选择转项  48:51 不间断地「向左、向左」，终点就是对上一个我的超越  51:25 只担心风险就无法选择，紧盯住前方才可能突围  58:53 索契夺冠后关注从四面八方涌来，但冰刀才是最真实的生活  01:00:28 平昌与伤痛一同来临，就用一条腿滑完比赛，才算没有遗憾   Part4 金牌之外的人生课题   01:12:37 老天不会浪费任何人的天分，但前提是机会在前、你不退缩  01:15:11「你可以限制我的条件，但不可能限制我的梦想」  01:20:16 退役后投身体育教育、做国际奥委会委员，始终面向奥林匹克精神  01:25:12 体育教人真实，「正视自己的失败，自己的年龄，自己的错误」  – 主题曲 –  《岩中花述》陈婧霏  – 嘉宾推荐的作品 –  《摔跤吧，爸爸》（ Dangal ），[印]尼特什·提瓦里（Nitesh Tiwari）执导，[印]阿米尔·汗（Aamir Khan）等主演的印度电影，2016年首映  《一发制胜》（ Serve to Win ），[塞尔维亚]诺瓦克·德约科维奇（Novak Djokovic）著，北京联合出版公司，2014-9  – 节目中提及的人物 –  苏炳添，中国短跑运动员，男子100米亚洲纪录保持者，首位闯入奥运会男子100米决赛的亚洲选手，被誉为「亚洲飞人」  杨扬，中国短道速滑运动员，2002年盐湖城冬奥会女子500米金牌得主，为中国实现冬奥金牌「零的突破」  叶乔波，中国速度滑冰运动员，1992年阿尔贝维尔冬奥会女子500米、1000米银牌得主，中国首位冬奥奖牌获得者  诺瓦克·德约科维奇（Novak Djokovic），塞尔维亚网球运动员，男子网坛历史最佳选手之一，拥有24座大满贯单打冠军，长期排名世界第一  李相花（Lee Sang-hwa），韩国速度滑冰运动员，2010年温哥华冬奥会、2014年索契冬奥会女子500米金牌得主，女子500米世界纪录保持者  罗杰·费德勒（Roger Federer），瑞士网球运动员，20座大满贯单打冠军得主  拉菲尔·纳达尔（Rafael Nadal），西班牙网球运动员，22座大满贯单打冠军得主  伊莲娜·伊辛巴耶娃（Елена Исинбаева），俄罗斯撑杆跳高运动员，两届奥运会金牌得主，28次打破世界纪录  奥克萨娜·亚历山德罗芙娜·丘索维金娜（Оксана Александровна Чусовитина），乌兹别克斯坦体操运动员，八次参加奥运会，退役后为给儿子治病复出   「岩中花述」同名图书《岩中花述》（全四册）10月28日正式上市啦！   书中收录了由鲁豫老师参与主持的第3-6季中34位嘉宾的对谈内容，并根据不同的话题维度，分为了4本书出版：《我决定，要活得很久》《她们重新发明知识》《不退场的勇气》《这是我修改世界的方式》。  希望我们都能在嘈杂、偏见的声音中，活到「后来」！  【《岩中花述》(全四册)】陈鲁豫印签版： store.weixin.qq.com      – 互动方式 –  GIADA官网： www.giada.cn   GIADA小红书： GIADA • 岩中花述   GIADA公众号： mp.weixin.qq.com   GIADA 微博： weibo.com</string>
+					<key>episodeDuration</key>
+					<integer>5343</integer>
+					<key>image</key>
+					<string>https://image.xyzcdn.net/Fpx9iASHJPeCObBGvqLTOAjHbdGP.png</string>
+					<key>link</key>
+					<string>https://dts-api.xiaoyuzhoufm.com/track/625635587bfca4e73e990703/698b3e7466e2c30377dcfa2e/media.xyzcdn.net/625635587bfca4e73e990703/lg6e11IUmHpTrtUeYy7xfnYwz_SK.m4a</string>
+					<key>publishedEpoch</key>
+					<real>1770768000.0</real>
+					<key>title</key>
+					<string>S8E8 鲁豫对话张虹 | 冰场上的向日葵，日复一日、向光疯长</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>– 本节目由GIADA出品，JustPod制作发行 –  【本期嘉宾】  李银河，社会学家  陈鲁豫，媒体人、主持人  【本期节目介绍】  岩中花述第八季第七期节目，鲁豫与李银河在「新时代」的语境中，回望一个人如何被时代反复推搡，又如何一步步站稳自己。  童年时期，她被唤作「三反」，一个不分性别、没有私人意味的名字，像一枚时代印章，把个体直接嵌入集体叙事。初中学业中断，她随知青大潮进入内蒙古兵团，又辗转山西乡村，在漫长而重复的劳作中，她开始意识到：既有的价值体系正在失效，答案也不再来自任何权威。  作为国内女性主义的先驱，她性别意识的启蒙并不来自理论，而来源于家庭。母亲讲述爱情时不诉苦、也不自怜，面对伴侣的情感波动，她形容自己的状态不过是「清晨散步」。在这样的氛围中，她自然地接受了男女平等，孩子可以随母姓，女性无需入族谱，在经济与情感中坚守独立。  大学恢复招生后，她像上满发条的钟，把时间填得密不透风，整日读书、自由思考。1979年费孝通主持社会学讲习班，她第一次真正接触这门研究「人如何生活」的学问，自己设计问卷、拿着单位介绍信跑社区调查，率先尝到了田野的乐趣，那一刻，她看清了自己将要为之付诸一生的事业。  她一生追求爱与美，与王小波因《绿毛水怪》相识，在文学与思想中彼此确认，他们的关系被反复书写，却始终建立在平等与欣赏之上，28年过去，她仍会在梦中提醒他注意心脏——那是一种不需要告别的关系。  她说，人生在宇宙尺度上如蜉蝣般短暂，并无宏观意义；但在微观层面，人可以为自己设定标准：身体的舒适，精神的愉悦。若还能在其中获得爱与美，便已足够了。     【内容提要】   Part 1 在时代漂浮中，跌宕成长   05:20 童年的名字没有性别色彩，镌刻着深深的时代烙印  10:34 随母姓本是件自然之事，但仍有许多女性被婚姻吞没姓氏  16:09 妈妈是自由恋爱、在婚姻中捍卫事业与情感独立的新女性  19:18 听话又好学的少年，在主流世界观整个儿颠覆后被迫摸索新路  25:11 当外部环境显出贫瘠时，开始从阅读世界中获取精神滋养  33:42 位于现实与理想的夹缝中，参透了人生的意义需要自赋   Part 2 历史学与社会学，两个转折点   37:08 重新回到校园，像上满发条的钟，如饥似渴地吸收知识  38:30 以参与社会学研习班为契机，对社会学的热情一发不可收拾  42:29 爱与不爱天差地别，寻得热爱后，此前一切皆可抛却  46:52 好奇心、关心社会走向与改变社会的渴求，推动我奔赴社会学  51:23 社会学是活生生的人间戏剧，坚守具体、不轻易做道德评判  54:32 从早期农村调研的家庭本位，到如今更多女性获得婚姻自主权   Part 3 衔住生命之蜜，不惧衰老死亡   01:00:49 当你自愿享有爱情时，爱与自由就不是二选一的抉择了  01:04:47 人应当采撷生命中最甘甜那一滴蜜，并永恒地铭记它  01:07:29 与王小波因《绿毛水怪》相识，心灵相契的爱情缝合了过去的伤口  01:12:42 个人力量于改变社会而言太微小了，但不因此而认为生命无意义  01:15:46 70多正是创作力最丰盛的时候，衰老就是用尽气力后，享受吧  01:19:49 无所谓高矮胖瘦、年长年老，按自己认为「美」的方式去活  – 主题曲 –  《岩中花述》陈婧霏  – 嘉宾自己的作品 –  《我的心灵阅读》，李银河著，中华工商联合出版社，2014-2  《妈妈印象》，李银河著，收录于作者散文集《我的生命哲学》一书中  – 节目中提及的作品与人物 –  《狼图腾》，姜戎著，长江文艺出版社，2004-4  《血色黄昏》，老鬼著，新星出版社，2010-10  《1984》（ Nineteen Eighty-Four ），[英] 乔治·奥威尔（George Orwell）著，刘绍铭译，北京十月文艺出版社|新经典文化，2010-4  《麦田里的守望者》（ The Catcher in the Rye ），[美] J. D. 塞林格（J. D. Salinger）著，孙仲旭译，译林出版社，2007-3  《新阶级》（ The New Class: An Analysis of the Communist System ），[南斯拉夫] 密洛凡·德热拉斯（Милован Ђилас）著，陈逸译，世界知识出版社，1963  《九三年》（ Quatre-vingt-treize ），[法] 维克多·雨果（Victor Hugo）著，叶尊译，上海译文出版社，2011-1  《怎么办》（ Что делать? ），[俄]车尔尼雪夫斯基（Николай Гаврилович Чернышевский）著，蒋路译，人民文学出版社，2019-5  《国家为什么会失败》（ Why Nations Fail: The Origins of Power, Prosperity, and Poverty ），[美] 德隆·阿西莫格鲁（Daron Acemoglu）、[美] 詹姆斯·罗宾逊（James A. Robinson）著，李增刚译，湖南科学技术出版社，2015-6  《绿毛水怪》，王小波著，北京十月文艺出版社|新经典文化，2018-6  《涅朵奇卡》（ Неточка Незванова ），[俄] 费奥多尔·陀思妥耶夫斯基（Fyodor Dostoyevsky）著，于大卫译，山东文艺出版社，2023-9  费孝通，著名社会学家、人类学家、民族学家、社会活动家，中国社会学和人类学的奠基人之一，著有《行行重行行》《乡土中国》等  木心，本名孙璞，中国当代文学大师、画家，代表作《文学回忆录》《云雀叫了一整天》等  米歇尔·福柯（Michel Foucault），法国哲学家、思想史家、社会理论家、语言学家和文学批评家，法国后结构主义思想的代表人物之一，他提出的知识型、权力、知识考古学等观念对之后直至今天的人文科学影响深远。代表作《古典时代疯狂史》《词与物》《知识考古学》《规训与惩罚》等  萧伯纳（George Bernard Shaw），爱尔兰剧作家，1925年获诺贝尔文学奖  「在清水里泡三次，在血水里浴三次，在碱水里煮三次」，阿·托尔斯泰《苦难的历程》第二部《一九一八年》题记   「岩中花述」同名图书《岩中花述》（全四册）10月28日正式上市啦！   书中收录了由鲁豫老师参与主持的第3-6季中34位嘉宾的对谈内容，并根据不同的话题维度，分为了4本书出版：《我决定，要活得很久》《她们重新发明知识》《不退场的勇气》《这是我修改世界的方式》。  希望我们都能在嘈杂、偏见的声音中，活到「后来」！  【《岩中花述》(全四册)】陈鲁豫印签版： https://store.weixin.qq.com/shop/a/avda0eZOswd6jHd      – 互动方式 –  GIADA官网： www.giada.cn   GIADA小红书： GIADA • 岩中花述   GIADA公众号： mp.weixin.qq.com   GIADA 微博： weibo.com</string>
+					<key>episodeDuration</key>
+					<integer>5078</integer>
+					<key>image</key>
+					<string>https://image.xyzcdn.net/FlGFqZW8ajbpPDyF3O12_-DUxB_L.png</string>
+					<key>link</key>
+					<string>https://dts-api.xiaoyuzhoufm.com/track/625635587bfca4e73e990703/6953815414db1df9ef81f6b4/media.xyzcdn.net/625635587bfca4e73e990703/lldnBukGmdYBPKhVu3iMbIbGrmn6.m4a</string>
+					<key>publishedEpoch</key>
+					<real>1767139200.0</real>
+					<key>title</key>
+					<string>S8E7 鲁豫对话李银河 | 从「三反」到 「银河」，她走出了时代</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feed.xyzfm.space/hwen8wf69c6g</string>
+			<key>genres</key>
+			<array>
+				<string>艺术</string>
+				<string>播客</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/66/61/68/6661682f-e63e-e4ae-9a2b-24e0f469e691/mza_10195277240598994553.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-03-21</string>
+			<key>selectedName</key>
+			<string>岩中花述</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>浙江经济广播 95.0</string>
+				<key>station_ct</key>
+				<string>Zhejiang-Business</string>
+				<key>station_id</key>
+				<string>5945</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>浙江经济广播 95.0</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>China East</string>
+				<key>station_source_genre_id</key>
+				<string>170</string>
+				<key>station_source_row_id</key>
+				<string>5945</string>
+				<key>station_url</key>
+				<string>https://lhttp.qingting.fm/live/4519/64k.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>北京文艺广播 FM87.6</string>
+				<key>station_ct</key>
+				<string>Beijing -News Talk</string>
+				<key>station_id</key>
+				<string>5919</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>北京文艺广播 FM87.6</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>China North</string>
+				<key>station_source_genre_id</key>
+				<string>169</string>
+				<key>station_source_row_id</key>
+				<string>5919</string>
+				<key>station_url</key>
+				<string>https://lhttp.qingting.fm/live/333/64k.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>浙江女主播电台 FM104.5 </string>
+				<key>station_ct</key>
+				<string>Zhejiang-Pop News Talk</string>
+				<key>station_id</key>
+				<string>5918</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>浙江女主播电台 FM104.5 </string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>China East</string>
+				<key>station_source_genre_id</key>
+				<string>170</string>
+				<key>station_source_row_id</key>
+				<string>5918</string>
+				<key>station_url</key>
+				<string>https://lhttp.qingting.fm/live/4524/64k.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>经典音乐广播 94.7</string>
+				<key>station_ct</key>
+				<string>Shanghaicun-news classic</string>
+				<key>station_id</key>
+				<string>5914</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>经典音乐广播 94.7</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>China East</string>
+				<key>station_source_genre_id</key>
+				<string>170</string>
+				<key>station_source_row_id</key>
+				<string>5914</string>
+				<key>station_url</key>
+				<string>https://lhttp.qingting.fm/live/267/64k.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>声动活泼</string>
+			<key>collectionId</key>
+			<string>1573189055</string>
+			<key>collectionName</key>
+			<string>声动早咖啡</string>
+			<key>episodes</key>
+			<array/>
+			<key>feedUrl</key>
+			<string>https://www.ximalaya.com/album/51076156.xml</string>
+			<key>genres</key>
+			<array>
+				<string>创业</string>
+				<string>播客</string>
+				<string>商务</string>
+				<string>投资</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/a9/7f/7a/a97f7a8f-4451-05bc-bacc-637773b1b06a/mza_16067595309054880476.png/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-28</string>
+			<key>selectedName</key>
+			<string>声动早咖啡</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>长沙音乐电台, FM 102.2</string>
+				<key>station_ct</key>
+				<string>Changsha-Folk AC</string>
+				<key>station_id</key>
+				<string>5902</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>长沙音乐电台, FM 102.2</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>China South</string>
+				<key>station_source_genre_id</key>
+				<string>171</string>
+				<key>station_source_row_id</key>
+				<string>5902</string>
+				<key>station_url</key>
+				<string>https://lhttp.qingting.fm/live/4930/64k.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>携隐Melody</string>
+			<key>collectionId</key>
+			<string>1671490972</string>
+			<key>collectionName</key>
+			<string>纵横四海</string>
+			<key>episodes</key>
+			<array/>
+			<key>feedUrl</key>
+			<string>https://www.ximalaya.com/album/67531569.xml</string>
+			<key>genres</key>
+			<array>
+				<string>自我完善</string>
+				<string>播客</string>
+				<string>教育</string>
+				<string>社会与文化</string>
+				<string>情感与人际关系</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/df/b4/e4/dfb4e432-0769-9506-09a9-f01fa4b7852d/mza_16915193939148219302.jpeg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-25</string>
+			<key>selectedName</key>
+			<string>纵横四海</string>
+		</dict>
+	</array>
+</dict>
+</plist>

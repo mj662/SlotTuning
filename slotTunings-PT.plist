@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>PT</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Achala</string>
+				<key>station_ct</key>
+				<string>Mina Clavero, Córdoba | radio comunitaria</string>
+				<key>station_id</key>
+				<string>6917</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Achala</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Argentina Córdoba</string>
+				<key>station_source_genre_id</key>
+				<string>176</string>
+				<key>station_source_row_id</key>
+				<string>6917</string>
+				<key>station_url</key>
+				<string>https://streaming2.mundoradio.com.ar/9134/stream</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>SIC Notícias</string>
+			<key>collectionId</key>
+			<string>1569376680</string>
+			<key>collectionName</key>
+			<string>Programa Cujo Nome Estamos Legalmente Impedidos de Dizer</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Vai passar a ser necess&amp;aacute;rio, a quem queira fazer humor, ter licen&amp;ccedil;a de porte de piada. Emitida por Donald Trump, naturalmente. O presidente norte-americano n&amp;atilde;o a concede ao humorista Jimmy Kimmel. Talvez tenha sido, uma piada, ali&amp;aacute;s, suspeitam Trump e a porta-voz da Casa Branca, a desencadear o desvario do homicida incompetente que viajou da Calif&amp;oacute;rnia a Washington com a inten&amp;ccedil;&amp;atilde;o, falhada, de matar gente da administra&amp;ccedil;&amp;atilde;o americana num jantar de gala. Enquanto isso, a guerra continua em modo de pausa. Mas com o estreito de Ormuz duplamente bloqueado n&amp;atilde;o h&amp;aacute; paz para o pre&amp;ccedil;o dos combust&amp;iacute;veis. &amp;Agrave; escala dom&amp;eacute;stica, o deputado socialista que virou as costas ao presidente da Assembleia da Rep&amp;uacute;blica conseguiu p&amp;ocirc;r na ordem do dia, apesar da atitude controversa, o tema da transpar&amp;ecirc;ncia na actividade pol&amp;iacute;tica. E o coro da casa de pessoal do conselho de ministros, a cantar o hino nacional, deu solenidade ao an&amp;uacute;ncio de uma chuva de milh&amp;otilde;es, onde h&amp;aacute; de tudo menos calend&amp;aacute;rio.  See  omnystudio.com/listener  for privacy information.</string>
+					<key>episodeDuration</key>
+					<integer>3125</integer>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/c2325e96-d6ad-4206-b72b-ad8e00e5f4fe/bbc8a8c5-8da7-46ef-843f-ad8e00e5f515/image.jpg?t=1630421616&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/c2325e96-d6ad-4206-b72b-ad8e00e5f4fe/8cec9855-d25b-482e-a392-b43d00c06bb7/audio.mp3?utm_source=Podcast&amp;in_playlist=bbc8a8c5-8da7-46ef-843f-ad8e00e5f515</string>
+					<key>publishedEpoch</key>
+					<real>1777697700.0</real>
+					<key>title</key>
+					<string>Toca o hino!</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Esta semana, temos na estante uma revista que parece um livro: a Col&amp;oacute;quio da Primavera 2026 dedicada a Cam&amp;otilde;es; &amp;ldquo;Final Cut&amp;rdquo;, de Charles Burns; &amp;ldquo;Adagia e Outros Aforismos&amp;rdquo;, de Wallace Stevens; e uma viagem no tempo &amp;agrave; Lisboa do s&amp;eacute;culo XX, guiada pelo classicista Andr&amp;eacute; Sim&amp;otilde;es, em Lusit&amp;acirc;nia.   &amp;nbsp;  See  omnystudio.com/listener  for privacy information.</string>
+					<key>episodeDuration</key>
+					<integer>431</integer>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/c2325e96-d6ad-4206-b72b-ad8e00e5f4fe/bbc8a8c5-8da7-46ef-843f-ad8e00e5f515/image.jpg?t=1630421616&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/c2325e96-d6ad-4206-b72b-ad8e00e5f4fe/cdbacf65-6838-499b-98c3-b43d012fad39/audio.mp3?utm_source=Podcast&amp;in_playlist=bbc8a8c5-8da7-46ef-843f-ad8e00e5f515</string>
+					<key>publishedEpoch</key>
+					<real>1777697400.0</real>
+					<key>title</key>
+					<string>Livros do dia: Colóquio, BD, aforismos e Olissipo</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Donald Trump esteve quase a conseguir um acordo de paz com o Ir&amp;atilde;o, quase a bombardear as infra-estruturas civis iranianas e quase a enviar o vice-presidente para conversa&amp;ccedil;&amp;otilde;es no Paquist&amp;atilde;o. Mas nada disso aconteceu e o ultimato dado pelo presidente norte-americano ficou uma vez mais sem efeito, apesar da ret&amp;oacute;rica e da testosterona. Embora o estreito de Ormuz &amp;ndash; que estava aberto h&amp;aacute; um m&amp;ecirc;s &amp;ndash; continue fechado em consequ&amp;ecirc;ncia da guerra. Enquanto isso, Pedro Nuno Santos regressou ao Parlamento, tamb&amp;eacute;m ele carregado de testosterona. O alvo foi agora o antigo irm&amp;atilde;o pol&amp;iacute;tico Duarte Cordeiro. S&amp;oacute; o futuro nos dir&amp;aacute; qual dos dois &amp;eacute; Abel, qual deles &amp;eacute; Caim. Uma coisa &amp;eacute; certa: os cartunistas ter&amp;atilde;o bom material se vier a concretizar-se uma disputa socialista entre Carneiro e Cordeiro.  See  omnystudio.com/listener  for privacy information.</string>
+					<key>episodeDuration</key>
+					<integer>3097</integer>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/c2325e96-d6ad-4206-b72b-ad8e00e5f4fe/bbc8a8c5-8da7-46ef-843f-ad8e00e5f515/image.jpg?t=1630421616&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/c2325e96-d6ad-4206-b72b-ad8e00e5f4fe/6de9dbad-3e26-4079-accb-b43600bc5886/audio.mp3?utm_source=Podcast&amp;in_playlist=bbc8a8c5-8da7-46ef-843f-ad8e00e5f515</string>
+					<key>publishedEpoch</key>
+					<real>1777093200.0</real>
+					<key>title</key>
+					<string>Retórica e testosterona</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/c2325e96-d6ad-4206-b72b-ad8e00e5f4fe/bbc8a8c5-8da7-46ef-843f-ad8e00e5f515/podcast.rss</string>
+			<key>genres</key>
+			<array>
+				<string>Notícias</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/a0/c7/92/a0c792f6-abe8-8e19-2044-cc17daf089b0/mza_4603490470706028712.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-01</string>
+			<key>selectedName</key>
+			<string>Programa Cujo Nome Estamos Legalmente Impedidos de Dizer</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>RUC</string>
+				<key>station_ct</key>
+				<string>Rádio Universidade de Coimbra</string>
+				<key>station_id</key>
+				<string>623</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>RUC</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Portugal</string>
+				<key>station_source_genre_id</key>
+				<string>71</string>
+				<key>station_source_row_id</key>
+				<string>623</string>
+				<key>station_url</key>
+				<string>https://stream.ruc.pt/high</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>RFM</string>
+				<key>station_ct</key>
+				<string>Lisbon</string>
+				<key>station_id</key>
+				<string>617</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>RFM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Portugal</string>
+				<key>station_source_genre_id</key>
+				<string>71</string>
+				<key>station_source_row_id</key>
+				<string>617</string>
+				<key>station_url</key>
+				<string>https://playerservices.streamtheworld.com/api/livestream-redirect/RFM.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>TSF Rádio</string>
+				<key>station_ct</key>
+				<string>Lisbon-News Talk</string>
+				<key>station_id</key>
+				<string>6694</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>TSF Rádio</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Portugal</string>
+				<key>station_source_genre_id</key>
+				<string>71</string>
+				<key>station_source_row_id</key>
+				<string>6694</string>
+				<key>station_url</key>
+				<string>https://stream-tsf-directo-at.newsgen.io/tsfdirecto.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio Ribatejo</string>
+				<key>station_ct</key>
+				<string>Morada -Azambuja</string>
+				<key>station_id</key>
+				<string>615</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Radio Ribatejo</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Portugal</string>
+				<key>station_source_genre_id</key>
+				<string>71</string>
+				<key>station_source_row_id</key>
+				<string>615</string>
+				<key>station_url</key>
+				<string>https://stream2.soundflux.eu:8430/stream</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>SIC Notícias</string>
+			<key>collectionId</key>
+			<string>1441661715</string>
+			<key>collectionName</key>
+			<string>Eixo do Mal</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>&amp;ldquo;Confesso que j&amp;aacute; n&amp;atilde;o sei como abrir o 'Eixo do Mal' nestes tempos de guerra cont&amp;iacute;nua&amp;rdquo;, admite Aur&amp;eacute;lio na abertura do programa de hoje. Clara Ferreira Alves, Daniel Oliveira, Pedro Marques Lopes e Lu&amp;iacute;s Pedro Nunes analisam esta semana a press&amp;atilde;o de Donald Trump sobre a economia iraniana (com impactos que se fazem sentir &amp;agrave; escala global), o alegado atentado de que ter&amp;aacute; sido alvo e a rece&amp;ccedil;&amp;atilde;o ao rei brit&amp;acirc;nico. &amp;ldquo;E ainda dizem que a terceira idade &amp;eacute; uma pasmaceira&amp;rdquo;.   Por c&amp;aacute;, Lu&amp;iacute;s Montenegro lan&amp;ccedil;ou um PTRR. Sabe para que serve? Os comentadores explicam tudo. Ou&amp;ccedil;a aqui o programa em podcast. Esta emiss&amp;atilde;o foi para o ar a 30 de abril, na SIC.  See  omnystudio.com/listener  for privacy information.</string>
+					<key>episodeDuration</key>
+					<integer>3034</integer>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/d5bfd5a8-717c-4857-8245-ad8e00e59d02/7d7b813e-b9e1-461a-91a1-ad8e00e59d0b/image.jpg?t=1635439494&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/d5bfd5a8-717c-4857-8245-ad8e00e59d02/e005a1b0-bcc3-406f-b34b-b43c017b990a/audio.mp3?utm_source=Podcast&amp;in_playlist=7d7b813e-b9e1-461a-91a1-ad8e00e59d0b</string>
+					<key>publishedEpoch</key>
+					<real>1777627619.0</real>
+					<key>title</key>
+					<string>Asfixia da economia mundial, possível atentado e boas-vindas ao rei: a terceira idade de Trump</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Do turbilh&amp;atilde;o de not&amp;iacute;cias referentes ao estreito de Ormuz, o que parece sair da confus&amp;atilde;o &amp;eacute; o facto de Trump ter passado a dizer que n&amp;atilde;o tem pressa e que n&amp;atilde;o s&amp;atilde;o as elei&amp;ccedil;&amp;otilde;es intercalares de novembro que v&amp;atilde;o mudar alguma coisa no bra&amp;ccedil;o de ferro com o Ir&amp;atilde;o. &amp;Agrave; Assembleia da Rep&amp;uacute;blica est&amp;aacute; de regresso Pedro Nuno Santos. O ex-l&amp;iacute;der do PS volta como deputado socialista e j&amp;aacute; deixou recados internos. A an&amp;aacute;lise de Clara Ferreira Alves, Lu&amp;iacute;s Pedro Nunes e Pedro Marques Lopes no Eixo do Mal em podcast. Emitido na SIC Not&amp;iacute;cias a 23 de abril.    Para ver a vers&amp;atilde;o v&amp;iacute;deo deste epis&amp;oacute;dio clique aqui   See  omnystudio.com/listener  for privacy information.</string>
+					<key>episodeDuration</key>
+					<integer>3027</integer>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/d5bfd5a8-717c-4857-8245-ad8e00e59d02/7d7b813e-b9e1-461a-91a1-ad8e00e59d0b/image.jpg?t=1635439494&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/d5bfd5a8-717c-4857-8245-ad8e00e59d02/3037c0f8-8f90-42ff-8388-b435017b1f7e/audio.mp3?utm_source=Podcast&amp;in_playlist=7d7b813e-b9e1-461a-91a1-ad8e00e59d0b</string>
+					<key>publishedEpoch</key>
+					<real>1777003500.0</real>
+					<key>title</key>
+					<string>O estreito cada vez mais estreito, Pedro Nuno Santos regressa ao Parlamento e Pedro Sanchéz vai de Pequim a Bruxelas</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>A intelig&amp;ecirc;ncia artificial na m&amp;atilde;o da estupidez natural e a cr&amp;oacute;nica de uma vit&amp;oacute;ria esmagadora na Hungria. Esta semana quase pareceu que est&amp;aacute;vamos &amp;agrave; beira de um novo Cisma do Ocidente, como h&amp;aacute; 600 anos, com o Poder Temporal a desafiar o Poder Espiritual. Trump atacou violentamente o Papa americano por ele pregar a paz e at&amp;eacute; a amiga Meloni o abandonou. E J&amp;aacute; n&amp;atilde;o lhe sobram muitos amigos, tirando Netanyahu. Na Hungria, Orb&amp;aacute;n perdeu as elei&amp;ccedil;&amp;otilde;es depois de 16 anos no poder. Magyar passou de antigo apoiante a sucessor e diz querer aproximar-se da Europa.&amp;nbsp;A an&amp;aacute;lise de Clara Ferreira Alves, Lu&amp;iacute;s Pedro Nunes, Daniel Oliveira e Pedro Marques Lopes no Eixo do Mal em podcast. Emitido na SIC Not&amp;iacute;cias a 16 de abril.    Para ver a vers&amp;atilde;o v&amp;iacute;deo deste epis&amp;oacute;dio clique aqui   See  omnystudio.com/listener  for privacy information.</string>
+					<key>episodeDuration</key>
+					<integer>2982</integer>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/d5bfd5a8-717c-4857-8245-ad8e00e59d02/7d7b813e-b9e1-461a-91a1-ad8e00e59d0b/image.jpg?t=1635439494&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/d5bfd5a8-717c-4857-8245-ad8e00e59d02/fc0008e6-3a2e-4664-b656-b42e01812049/audio.mp3?utm_source=Podcast&amp;in_playlist=7d7b813e-b9e1-461a-91a1-ad8e00e59d0b</string>
+					<key>publishedEpoch</key>
+					<real>1776398700.0</real>
+					<key>title</key>
+					<string>Trump contra Papa, Magyar contra Orbán</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://www.omnycontent.com/d/playlist/8c0a4104-a688-4e57-91fd-ad7b00d5dddd/d5bfd5a8-717c-4857-8245-ad8e00e59d02/7d7b813e-b9e1-461a-91a1-ad8e00e59d0b/podcast.rss</string>
+			<key>genres</key>
+			<array>
+				<string>Comentários de notícias</string>
+				<string>Podcasts</string>
+				<string>Notícias</string>
+				<string>Política</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/2f/62/0f/2f620f64-a521-22ce-4809-0738ec721326/mza_10768251384498756580.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-23</string>
+			<key>selectedName</key>
+			<string>Eixo do Mal</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Aries FM</string>
+				<key>station_ct</key>
+				<string>Salta | cumbia, entretenimiento, musica</string>
+				<key>station_id</key>
+				<string>6974</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Aries FM 91.1</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Argentina North</string>
+				<key>station_source_genre_id</key>
+				<string>178</string>
+				<key>station_source_row_id</key>
+				<string>6974</string>
+				<key>station_url</key>
+				<string>https://streaming3.locucionar.com/proxy/ariesonline?mp=/stream</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Rádio Comercial | Manuel Cardoso</string>
+			<key>collectionId</key>
+			<string>1768998321</string>
+			<key>collectionName</key>
+			<string>Bem-vindo a mais um episódio de.</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Bem-vindo a mais um episódio de... Isto É Mais Greve Do Que Parece, um podcast de luta pelos direitos laborais.</string>
+					<key>episodeDuration</key>
+					<integer>258</integer>
+					<key>link</key>
+					<string>https://bauernordic-pods.sharp-stream.com/pt/3371/bem_vindo_a_mis_30abril_2026_d79076fd_normal.mp3?aw_0_1st.episodeid=373874&amp;aw_0_1st.collectionid=3371</string>
+					<key>publishedEpoch</key>
+					<real>1777540500.0</real>
+					<key>title</key>
+					<string>Isto É Mais Greve Do Que Parece</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Bem-vindo a mais um episódio de... Mexe Esse Léxi-co, um podcast em que falamos de atividade física, em vez de praticarmos atividade física.</string>
+					<key>episodeDuration</key>
+					<integer>275</integer>
+					<key>link</key>
+					<string>https://bauernordic-pods.sharp-stream.com/pt/3371/manel_29_abril_2026_9e3f527a_normal.mp3?aw_0_1st.episodeid=373643&amp;aw_0_1st.collectionid=3371</string>
+					<key>publishedEpoch</key>
+					<real>1777454100.0</real>
+					<key>title</key>
+					<string>Mexe Esse Léxi-co</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Bem-vindo a mais um episódio de Farras, Pândegas e Moinices, um podcast sobre vida boémia.</string>
+					<key>episodeDuration</key>
+					<integer>311</integer>
+					<key>link</key>
+					<string>https://bauernordic-pods.sharp-stream.com/pt/3371/comercial8_2daf244e_normal.mp3?aw_0_1st.episodeid=373187&amp;aw_0_1st.collectionid=3371</string>
+					<key>publishedEpoch</key>
+					<real>1777281300.0</real>
+					<key>title</key>
+					<string>Farras, Pândegas e Moinices</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://rss.podplaystudio.com/3371.xml</string>
+			<key>genres</key>
+			<array>
+				<string>Comédia stand‑up</string>
+				<string>Podcasts</string>
+				<string>Comédia</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/07/26/9b072615-e25f-77e3-459f-8ddd36aa4e8e/mza_3442668935183192197.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-30</string>
+			<key>selectedName</key>
+			<string>Bem-vindo a mais um episódio de.</string>
+		</dict>
+	</array>
+</dict>
+</plist>

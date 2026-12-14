@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>IT</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio MusicaVera</string>
+				<key>station_ct</key>
+				<string>Italy</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Musica    Vera</string>
+				<key>station_url</key>
+				<string>https://nr12.newradio.it/stream/8818</string>
+				<key>station_website</key>
+				<string>https://www.radiomusicavera.com/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Il Post</string>
+			<key>collectionId</key>
+			<string>1616476688</string>
+			<key>collectionName</key>
+			<string>Indagini</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>A Natale, regala l’abbonamento al Post: un anno con tutti i podcast, con tutte le newsletter e molti altri vantaggi. E arriva il giorno e all’ora che scegli tu. Regala il Post Il nome di Anthony Dale Pike è poco conosciuto in Italia. Era un cittadino australiano di 42 anni, fu trovato morto la sera del 16 febbraio 1998 vicino a una spiaggia a Virginia Key, l’isola collegata alla città di Miami dalla Rickenbacker Causeway, una strada sopraelevata che attraversa la baia di Biscayne.Il corpo era nudo, a faccia in giù. Sul cranio aveva due fori di proiettile, gli avevano sparato da vicino. Molto più noto in Italia è il nome della persona che è stata processata e condannata all’ergastolo da un tribunale della Florida, negli Stati Uniti, per l’omicidio di quell’uomo. Si chiama Enrico Forti, conosciuto comunemente come Chico. Oggi ha 67 anni, da oltre due anni è in Italia, il suo paese, dove finirà di scontare la condanna. A settembre del 2026 gli è stata concessa la semilibertà: trascorre la</string>
+					<key>episodeDuration</key>
+					<integer>2735</integer>
+					<key>episodeGUID</key>
+					<string>5a54040e-ecf0-11f1-9286-438f72b85fdb</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://megaphone-images.spotifycdn.com/podcasts/43e670be-69d9-11ee-a6bd-3f4906bf555f/image/1326414089306e67dcc551b6be11139e.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/IPS8783240645.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796139000.0</real>
+					<key>title</key>
+					<string>Miami - 16 febbraio 1998 - Prima parte</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>A Natale, regala l’abbonamento al Post: un anno con tutti i podcast, con tutte le newsletter e molti altri vantaggi. E arriva il giorno e all’ora che scegli tu. Regala il Post Il nome di Anthony Dale Pike è poco conosciuto in Italia. Era un cittadino australiano di 42 anni, fu trovato morto la sera del 16 febbraio 1998 vicino a una spiaggia a Virginia Key, l’isola collegata alla città di Miami dalla Rickenbacker Causeway, una strada sopraelevata che attraversa la baia di Biscayne.Il corpo era nudo, a faccia in giù. Sul cranio aveva due fori di proiettile, gli avevano sparato da vicino. Molto più noto in Italia è il nome della persona che è stata processata e condannata all’ergastolo da un tribunale della Florida, negli Stati Uniti, per l’omicidio di quell’uomo. Si chiama Enrico Forti, conosciuto comunemente come Chico. Oggi ha 67 anni, da oltre due anni è in Italia, il suo paese, dove finirà di scontare la condanna. A settembre del 2026 gli è stata concessa la semilibertà: trascorre la</string>
+					<key>episodeDuration</key>
+					<integer>3746</integer>
+					<key>episodeGUID</key>
+					<string>1263faa0-ed0e-11f1-9501-bf944f9fc471</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://megaphone-images.spotifycdn.com/podcasts/43e670be-69d9-11ee-a6bd-3f4906bf555f/image/1326414089306e67dcc551b6be11139e.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/IPS4065329851.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796138940.0</real>
+					<key>title</key>
+					<string>Miami - 16 febbraio 1998 - Seconda parte</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Altre Indagini è un podcast per le persone abbonate al Post, che racconta le grandi vicende che hanno cambiato l’Italia: per ascoltarlo ⁠⁠puoi abbonarti al Post, già da ora⁠⁠. Poco dopo le cinque del pomeriggio del 14 maggio 1977 a Milano, in via De Amicis, venne ucciso un ragazzo di 25 anni, vicebrigadiere di polizia. Si chiamava Antonio Custra. Venne ucciso durante gli scontri iniziati da un gruppo di persone che si staccò dal corteo indetto contro la repressione, organizzato in risposta alla morte di Giorgiana Masi, uccisa due giorni prima a Roma da un proiettile sparato dalla polizia mentre partecipava a una manifestazione. Quello stesso corteo milanese protestava contro l’arresto di due avvocati vicini ai movimenti di sinistra milanesi, accusati di essere contigui a organizzazioni terroristiche. La nuova puntata di Altre Indagini parte da una foto che ritrae un giovane con un passamontagna scuro che si piega sulle gambe, tende le braccia e spara con una pistola che impugna a due m</string>
+					<key>episodeDuration</key>
+					<integer>85</integer>
+					<key>episodeGUID</key>
+					<string>c3408f10-dc64-11f1-ba64-e71861ea0072</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://megaphone-images.spotifycdn.com/podcasts/43e670be-69d9-11ee-a6bd-3f4906bf555f/image/1326414089306e67dcc551b6be11139e.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/IPS1575754313.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1794324600.0</real>
+					<key>title</key>
+					<string>Milano, 14 maggio 1977</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.megaphone.fm/IPS8860333488</string>
+			<key>genres</key>
+			<array>
+				<string>True crime</string>
+				<string>Podcast</string>
+			</array>
+			<key>image</key>
+			<string>https://megaphone-images.spotifycdn.com/podcasts/43e670be-69d9-11ee-a6bd-3f4906bf555f/image/1326414089306e67dcc551b6be11139e.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-11-10</string>
+			<key>selectedName</key>
+			<string>Indagini</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>RAI Radio 2</string>
+				<key>station_ct</key>
+				<string>Rome</string>
+				<key>station_id</key>
+				<string>2947</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>RAI 2</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Italy Natl</string>
+				<key>station_source_genre_id</key>
+				<string>74</string>
+				<key>station_source_row_id</key>
+				<string>2947</string>
+				<key>station_url</key>
+				<string>http://icestreaming.rai.it/2.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>RAI Radio 3</string>
+				<key>station_ct</key>
+				<string>Rome</string>
+				<key>station_id</key>
+				<string>2948</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>RAI 3</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Italy Natl</string>
+				<key>station_source_genre_id</key>
+				<string>74</string>
+				<key>station_source_row_id</key>
+				<string>2948</string>
+				<key>station_url</key>
+				<string>http://icestreaming.rai.it/3.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio 24</string>
+				<key>station_ct</key>
+				<string>Milan</string>
+				<key>station_id</key>
+				<string>2946</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Radio 24</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Italy Natl</string>
+				<key>station_source_genre_id</key>
+				<string>74</string>
+				<key>station_source_row_id</key>
+				<string>2946</string>
+				<key>station_url</key>
+				<string>http://shoutcast2.radio24.it:8000/;</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>RAI Classical</string>
+				<key>station_ct</key>
+				<string>Auditorium Rome</string>
+				<key>station_id</key>
+				<string>2950</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Classica</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Italy Natl</string>
+				<key>station_source_genre_id</key>
+				<string>74</string>
+				<key>station_source_row_id</key>
+				<string>2950</string>
+				<key>station_url</key>
+				<string>http://icestreaming.rai.it/5.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Curato da: Primo Vassallo</string>
+			<key>collectionId</key>
+			<string>1568493219</string>
+			<key>collectionName</key>
+			<string>Alessandro Barbero Podcast - La Storia</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Alessandro Barbero dialoga con Alessandro Di Battista sulle tematiche Russia-Ucraina, Storia e immigrazione alla fiera Più Libri Più Liberi nella giornata dell'8 dicembre 2022. (Audio registrato in loco, si ringrazia il dottor Guido Frassini per la gentile concessione) Video integrale dell'intervento disponibile sul canale di Alessandro Di Battista: https://www.youtube.com/watch?v=DkEkSmc-HAA⁠⁠⁠⁠ Libro "Ostinati e Contrari": https://amzn.to/3VL32ZC⁠⁠⁠ --- // Disclaimer // Tutti gli audio disponibili sono utilizzati negli episodi dopo previo consenso e accordo con i distributori originali di altre piattaforme e/o comunque distribuiti liberamente e originariamente con licenze CC BY 4.0 e affini - o registrati in loco, viene sempre riportata la fonte. I titoli potrebbero differire in caso di titoli originali troppo lunghi. Per qualsiasi dubbio o problema contattateci PER FAVORE prima alla nostra mail: vassallidibarbero[@]gmail[dot]com ⁠- Learn more about your ad choices. Visit megaphone.f</string>
+					<key>episodeDuration</key>
+					<integer>2544</integer>
+					<key>episodeGUID</key>
+					<string>dcfd3e52-f286-11f1-afaa-d70c50460a2b</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://megaphone-images.spotifycdn.com/podcasts/776eef66-0510-11ee-aeb6-4b5141f7f12e/image/b3619c62979255c25ef81d05f6f995dc.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/FRANCD6498025152.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796763300.0</real>
+					<key>title</key>
+					<string>Alessandro BARBERO e Alessandro DI BATTISTA: Meloni, Russia e altri temi (Roma, 8 Dicembre)</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Il 23 settembre 2026 il Campus da Vinci (Perugia) ha ospitato il professor Alessandro Barbero per un incontro speciale rivolto a studenti e docenti. L’incontro nasce dalla passione per la storia e dal desiderio di trasformarla in un’occasione di conoscenza, confronto e curiosità, offrendo alla comunità scolastica un momento di particolare valore culturale. Crediti: https://campusdavinci.edu.it/ Fonte: https://www.youtube.com/watch?v=k__dd54Povo --- // Disclaimer // Tutti gli audio disponibili sono utilizzati negli episodi dopo previo consenso e accordo con i distributori originali di altre piattaforme e/o comunque distribuiti liberamente e originariamente con licenze CC BY 4.0 e affini, viene sempre riportata la fonte. I titoli potrebbero differire in caso di titoli troppo lunghi. Per qualsiasi dubbio o problema contattateci PER FAVORE prima alla nostra mail: vassallidibarbero[@]gmail[dot]com - Learn more about your ad choices. Visit megaphone.fm/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>6501</integer>
+					<key>episodeGUID</key>
+					<string>8dcbb5ba-efd5-11f1-ba35-f3dc87e3ef72</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://megaphone-images.spotifycdn.com/podcasts/776eef66-0510-11ee-aeb6-4b5141f7f12e/image/b3619c62979255c25ef81d05f6f995dc.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/FRANCD6256363467.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796414400.0</real>
+					<key>title</key>
+					<string>Riscaldamento, igiene e giustizia nel Medioevo: la lezione di Alessandro Barbero</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>L’Università di Siena ha inaugurato il suo 786° Anno Accademico con una cerimonia che, per l’occasione, ha riunito la comunità accademica al Teatro dei Rozzi, scelto eccezionalmente per accogliere tutte le sue componenti e favorire la più ampia partecipazione. Ospite d’onore lo storico e divulgatore Alessandro Barbero, che ha tenuto un intervento dal titolo “Ignorans sum et idiota. San Francesco, i libri e lo studio”, offrendo una riflessione storica e culturale sulla figura di San Francesco e sul rapporto tra sapere, libri e conoscenza. Crediti: https://www.unisi.it/ Fonte: https://www.youtube.com/watch?v=3VRQYHMLKOo --- // Disclaimer // Tutti gli audio disponibili sono utilizzati negli episodi dopo previo consenso e accordo con i distributori originali di altre piattaforme e/o comunque distribuiti liberamente e originariamente con licenze CC BY 4.0 e affini, viene sempre riportata la fonte. I titoli potrebbero differire in caso di titoli troppo lunghi. Per qualsiasi dubbio o problema</string>
+					<key>episodeDuration</key>
+					<integer>2199</integer>
+					<key>episodeGUID</key>
+					<string>7034a3c6-ea86-11f1-acf4-c7ccb3eff5a9</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://megaphone-images.spotifycdn.com/podcasts/776eef66-0510-11ee-aeb6-4b5141f7f12e/image/b3619c62979255c25ef81d05f6f995dc.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/FRANCD9702886658.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1795828620.0</real>
+					<key>title</key>
+					<string>Ignorans sum et idiota - Lectio Magistralis di Alessandro Barbero a Siena | 2026</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.megaphone.fm/FRANCD9181985431</string>
+			<key>genres</key>
+			<array>
+				<string>Storia</string>
+				<string>Podcast</string>
+				<string>Cultura e società</string>
+			</array>
+			<key>image</key>
+			<string>https://megaphone-images.spotifycdn.com/podcasts/776eef66-0510-11ee-aeb6-4b5141f7f12e/image/b3619c62979255c25ef81d05f6f995dc.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-04</string>
+			<key>selectedName</key>
+			<string>Barbero</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Venice Classic Radio</string>
+				<key>station_ct</key>
+				<string>Internet only</string>
+				<key>station_id</key>
+				<string>3049</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Venice</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Italy Natl</string>
+				<key>station_source_genre_id</key>
+				<string>74</string>
+				<key>station_source_row_id</key>
+				<string>3049</string>
+				<key>station_url</key>
+				<string>https://uk2.streamingpulse.com/ssl/vcr1</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Chora Media</string>
+			<key>collectionId</key>
+			<string>1797866685</string>
+			<key>collectionName</key>
+			<string>SEIETRENTA - La rassegna stampa di Chora Media</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Che cosa spinge una persona a scegliere di trascorrere parte della propria vita in mezzo all'oceano, da sola? Luna Esposito è andata a Lorient, sulla costa atlantica della Francia, per incontrare Ambrogio Beccaria, uno dei più importanti navigatori oceanici italiani, il suo amico e co-skipper Alberto Riva e Simona Giorgetta di Mapei. Attraverso le loro voci, questa puntata racconta il rapporto con la paura, la convivenza con l'imprevisto, le rinunce e le amicizie che rendono possibile un'impresa apparentemente solitaria. La puntata è stata realizzata grazie al sostegno di Mapei. SEIETRENTA è un podcast realizzato con la collaborazione di ⁠⁠⁠⁠⁠⁠⁠Good Morning Italia⁠⁠⁠⁠⁠⁠⁠ e il suo Briefing, la guida essenziale per capire il mondo che cambia con i fatti, senza fake news. Per sostenere Will e ricevere tutte le mattine il Briefing di Good Morning Italia vai su ⁠⁠⁠⁠⁠⁠⁠willmedia.it/abbonati⁠⁠ Aiutaci a conoscere meglio chi ascolta i nostri podcast! Compila il sondaggio, bastano 5 minuti : ⁠⁠</string>
+					<key>episodeDuration</key>
+					<integer>1770</integer>
+					<key>episodeGUID</key>
+					<string>9a861bda-effb-11f1-a24b-4b4619f9075b</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://megaphone-images.spotifycdn.com/podcasts/4e740cca-f05c-11ef-a903-df4606d015c3/image/e488ba17b1a993fc7a11c67ebea85219.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/BCS3432923422.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796756400.0</real>
+					<key>title</key>
+					<string>Da soli, insieme - La vita in mare di Ambrogio Beccaria | SEIETRENTA XL </string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>I fatti del giorno raccontati da Silvia Bombino, giornalista professionista. Ha lavorato per i periodici Mondadori, per Diario della Settimana, fino ad arrivare a Vanity Fair, come caposervizio cultura e spettacoli e poi caporedattrice attualità per carta e sito. È docente di giornalismo digitale. Arrivata a Chora &amp; Will Media come Head of News, ora è host del vodcast The Talk e dirige l'area Entertainment &amp; Lifestyle dell'azienda. #advertising Questo episodio è offerto da ⁠⁠⁠Gruppo EcoEridania, leader in Italia nei servizi di raccolta, trasporto, stoccaggio e smaltimento di rifiuti di origine sanitaria e industriale: ⁠⁠⁠https://gruppoecoeridania.com/ SEIETRENTA è un podcast realizzato con la collaborazione di ⁠⁠⁠⁠⁠⁠⁠⁠Good Morning Italia⁠⁠⁠⁠⁠⁠⁠⁠ e il suo Briefing, la guida essenziale per capire il mondo che cambia con i fatti, senza fake news. Per sostenere Will e ricevere tutte le mattine il Briefing di Good Morning Italia vai su ⁠⁠⁠⁠⁠⁠⁠⁠willmedia.it/abbonati⁠⁠⁠ Iscriviti a The Talk, </string>
+					<key>episodeDuration</key>
+					<integer>1226</integer>
+					<key>episodeGUID</key>
+					<string>114184f8-f21d-11f1-91af-f72a74fb7a01</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://megaphone-images.spotifycdn.com/podcasts/4e740cca-f05c-11ef-a903-df4606d015c3/image/e488ba17b1a993fc7a11c67ebea85219.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/BCS1600070074.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796736060.0</real>
+					<key>title</key>
+					<string>08/12: Sassonia-Anhalt, l'estrema destra a un passo dal governo</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>I fatti del giorno raccontati da Silvia Bombino, giornalista professionista. Ha lavorato per i periodici Mondadori, per Diario della Settimana, fino ad arrivare a Vanity Fair, come caposervizio cultura e spettacoli e poi caporedattrice attualità per carta e sito. È docente di giornalismo digitale. Arrivata a Chora &amp; Will Media come Head of News, ora è host del vodcast The Talk e dirige l'area Entertainment &amp; Lifestyle dell'azienda. SEIETRENTA è un podcast realizzato con la collaborazione di ⁠⁠⁠⁠⁠⁠⁠Good Morning Italia⁠⁠⁠⁠⁠⁠⁠ e il suo Briefing, la guida essenziale per capire il mondo che cambia con i fatti, senza fake news. Per sostenere Will e ricevere tutte le mattine il Briefing di Good Morning Italia vai su ⁠⁠⁠⁠⁠⁠⁠willmedia.it/abbonati⁠⁠ Iscriviti a The Talk, la nuova newsletter femminile di Chora &amp; Will qui: https://thetalkwillmedia.substack.com/. Guarda il videopodcast The Talk: - su YouTube: https://www.youtube.com/@TheTalk-ChoraWill - su Spotify: https://open.spotify.com/show/40i</string>
+					<key>episodeDuration</key>
+					<integer>1771</integer>
+					<key>episodeGUID</key>
+					<string>ba5ce942-f001-11f1-a895-abcebfb99e19</string>
+					<key>episodePageURL</key>
+					<string></string>
+					<key>image</key>
+					<string>https://megaphone-images.spotifycdn.com/podcasts/4e740cca-f05c-11ef-a903-df4606d015c3/image/e488ba17b1a993fc7a11c67ebea85219.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/BCS2408064985.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796650320.0</real>
+					<key>title</key>
+					<string>07/12: Israele, Eisenkot annuncia il nuovo governo, finita l’era Netanyahu?</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.megaphone.fm/BCS7205693947</string>
+			<key>genres</key>
+			<array>
+				<string>Notizie: approfondimenti</string>
+				<string>Podcast</string>
+				<string>News</string>
+				<string>Notizie del giorno</string>
+			</array>
+			<key>image</key>
+			<string>https://megaphone-images.spotifycdn.com/podcasts/4e740cca-f05c-11ef-a903-df4606d015c3/image/e488ba17b1a993fc7a11c67ebea85219.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-08</string>
+			<key>selectedName</key>
+			<string>Rassegna</string>
+		</dict>
+	</array>
+</dict>
+</plist>

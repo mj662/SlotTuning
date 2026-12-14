@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>AR</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Achala</string>
+				<key>station_ct</key>
+				<string>Mina Clavero, Córdoba | radio comunitaria</string>
+				<key>station_id</key>
+				<string>6917</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Achala</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Argentina Córdoba</string>
+				<key>station_source_genre_id</key>
+				<string>176</string>
+				<key>station_source_row_id</key>
+				<string>6917</string>
+				<key>station_url</key>
+				<string>https://streaming2.mundoradio.com.ar/9134/stream</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Alejandro Dolina</string>
+			<key>collectionId</key>
+			<string>1693139666</string>
+			<key>collectionName</key>
+			<string>La Venganza Será Terrible (oficial)</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>La Venganza Será Terrible - 2 de mayo de 2026 - LVST 02/05/2026       Más episodios:   lavenganzaseraterrible.com        ¿Cómo enfrentar a sus suegros?    La historia de un impostor: Wilhelm Voigt     Cifras reales del cuerpo humano que no se pueden creer           Advertising Inquiries:  https://redcircle.com/brands   Privacy &amp; Opt-Out:  https://redcircle.com/privacy</string>
+					<key>episodeDuration</key>
+					<integer>5259</integer>
+					<key>image</key>
+					<string>https://media.redcircle.com/images/2026/5/2/9/06237198-b82e-48ca-b7b0-2d9831ff1195_output_hue_23.jpg</string>
+					<key>link</key>
+					<string>https://audio3.redcircle.com/episodes/b10e33c9-f05c-4458-a041-7bce1ee624ec/stream.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777712969.0</real>
+					<key>title</key>
+					<string>LVST 2 de mayo de 2026</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>La Venganza Será Terrible - 1 de mayo de 2026 - LVST 01/05/2026       Más episodios:   lavenganzaseraterrible.com        ¿Cómo evitar que el living se convierta en una zona de catástrofe?    Jaime I, el conquistador     Zapatero a tus zapatos           Advertising Inquiries:  https://redcircle.com/brands   Privacy &amp; Opt-Out:  https://redcircle.com/privacy</string>
+					<key>episodeDuration</key>
+					<integer>5137</integer>
+					<key>image</key>
+					<string>https://media.redcircle.com/images/2026/5/1/5/743eac43-712b-49e7-a71b-7ba0d92027e8_output_hue_40.jpg</string>
+					<key>link</key>
+					<string>https://audio3.redcircle.com/episodes/df6610ae-25d4-487e-975e-55aa15bc0e07/stream.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777615418.0</real>
+					<key>title</key>
+					<string>LVST 1 de mayo de 2026</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>La Venganza Será Terrible - 30 de abril de 2026 - LVST 30/04/2026     Más episodios:  lavenganzaseraterrible.com       No espere más para renovar su baño  Asvaghosa y el Buda  Cuidado: robos en bares y restaurantes    Advertising Inquiries:  https://redcircle.com/brands   Privacy &amp; Opt-Out:  https://redcircle.com/privacy</string>
+					<key>episodeDuration</key>
+					<integer>4649</integer>
+					<key>image</key>
+					<string>https://media.redcircle.com/images/2026/4/30/5/19d17f78-de51-42d3-80af-cde748203f4c_output_hue_36.jpg</string>
+					<key>link</key>
+					<string>https://audio3.redcircle.com/episodes/d1012d09-3e3f-4d14-9eb3-7bb723f2f5ee/stream.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777528117.0</real>
+					<key>title</key>
+					<string>LVST 30 de abril de 2024</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.redcircle.com/8f7a8e07-5df8-499c-b6d5-07eac5426359</string>
+			<key>genres</key>
+			<array>
+				<string>Comedia</string>
+				<string>Podcasts</string>
+				<string>Historia</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/92/8a/a3/928aa30c-9046-7dc5-36a8-9a7905494dae/mza_11988031252968211925.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-02</string>
+			<key>selectedName</key>
+			<string>La Venganza Será Terrible (oficial)</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Dale FM</string>
+				<key>station_ct</key>
+				<string>Córdoba(Argentina) | entretenimiento, hits, latino</string>
+				<key>station_id</key>
+				<string>6913</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Dale FM 93.1</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Argentina Córdoba</string>
+				<key>station_source_genre_id</key>
+				<string>176</string>
+				<key>station_source_row_id</key>
+				<string>6913</string>
+				<key>station_url</key>
+				<string>https://streaming01.shockmedia.com.ar:10891/;</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>AM 530 Somos radio</string>
+				<key>station_id</key>
+				<string>6825</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>AM 530 Somos radio</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Argentina BA</string>
+				<key>station_source_genre_id</key>
+				<string>175</string>
+				<key>station_source_row_id</key>
+				<string>6825</string>
+				<key>station_url</key>
+				<string>https://ipanel.instream.audio:7000/stream</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>D Sports Radio</string>
+				<key>station_ct</key>
+				<string>Deportes</string>
+				<key>station_id</key>
+				<string>6857</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>D Sports Radio</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Argentina BA</string>
+				<key>station_source_genre_id</key>
+				<string>175</string>
+				<key>station_source_row_id</key>
+				<string>6857</string>
+				<key>station_url</key>
+				<string>https://14003.live.streamtheworld.com/DSPORTSRADIOAAC.aac?</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio 21</string>
+				<key>station_ct</key>
+				<string>Santa Cruz | caleta olivia</string>
+				<key>station_id</key>
+				<string>7005</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Radio 21 FM 90.1 - Caleta Olivia</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Argentina Patagonia</string>
+				<key>station_source_genre_id</key>
+				<string>180</string>
+				<key>station_source_row_id</key>
+				<string>7005</string>
+				<key>station_url</key>
+				<string>https://cdn.instream.audio/:9135/stream</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Infobae</string>
+			<key>collectionId</key>
+			<string>1503058155</string>
+			<key>collectionName</key>
+			<string>Palabra Plena, con Gabriel Rolón</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDuration</key>
+					<integer>601</integer>
+					<key>image</key>
+					<string>https://audioboom.com/i/36237466.jpg</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/7556490.mp3?modified=1586888202&amp;sid=5021027&amp;source=rss</string>
+					<key>publishedEpoch</key>
+					<real>1586888171.0</real>
+					<key>title</key>
+					<string>5: La Felicidad</string>
+				</dict>
+				<dict>
+					<key>episodeDuration</key>
+					<integer>631</integer>
+					<key>image</key>
+					<string>https://audioboom.com/i/36237466.jpg</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/7550463.mp3?modified=1586288806&amp;sid=5021027&amp;source=rss</string>
+					<key>publishedEpoch</key>
+					<real>1586288777.0</real>
+					<key>title</key>
+					<string>4: El Duelo</string>
+				</dict>
+				<dict>
+					<key>episodeDuration</key>
+					<integer>595</integer>
+					<key>image</key>
+					<string>https://audioboom.com/i/36237466.jpg</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/7544854.mp3?modified=1585673781&amp;sid=5021027&amp;source=rss</string>
+					<key>publishedEpoch</key>
+					<real>1585673750.0</real>
+					<key>title</key>
+					<string>3: Sufrir con dignidad</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://audioboom.com/channels/5021027.rss</string>
+			<key>genres</key>
+			<array>
+				<string>Física</string>
+				<string>Podcasts</string>
+				<string>Ciencias</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ea/7c/06/ea7c069e-b99f-f05e-4860-0a160af960c4/mza_9527189730086957450.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2020-04-14</string>
+			<key>selectedName</key>
+			<string>Palabra Plena, con Gabriel Rolón</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Aries FM</string>
+				<key>station_ct</key>
+				<string>Salta | cumbia, entretenimiento, musica</string>
+				<key>station_id</key>
+				<string>6974</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Aries FM 91.1</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Argentina North</string>
+				<key>station_source_genre_id</key>
+				<string>178</string>
+				<key>station_source_row_id</key>
+				<string>6974</string>
+				<key>station_url</key>
+				<string>https://streaming3.locucionar.com/proxy/ariesonline?mp=/stream</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Sonoro</string>
+			<key>collectionId</key>
+			<string>1526507264</string>
+			<key>collectionName</key>
+			<string>Relatos de la Noche</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Historias reales de terror que podr&amp;iacute;an ocurrirte en cualquier momento&amp;hellip; desde un cuarto de azotea donde alguien o algo nunca se fue, hasta una voz id&amp;eacute;ntica a la tuya hablando dentro de tu propia casa.   En este episodio de Relatos de la Noche, exploramos encuentros con presencias que imitan, observan y esperan. Lugares cotidianos que se transforman en escenarios de algo inexplicable&amp;hellip; y testimonios que dejan m&amp;aacute;s preguntas que respuestas.   Tambi&amp;eacute;n viajamos hasta Argentina con una historia marcada por una presencia que acecha desde el campo abierto&amp;hellip; y regresamos a M&amp;eacute;xico, a los caminos de Milpa Alta, donde una figura en la oscuridad parece conocer demasiado bien a quienes se cruzan en su camino.   Apaga la luz, ponte c&amp;oacute;modo&amp;hellip; y entra a estas historias que no deber&amp;iacute;an sentirse tan cercanas.   📖 Ya puedes conseguir nuestro libro en librer&amp;iacute;as f&amp;iacute;sicas y digitales.   B&amp;uacute;scalo en tu tienda favorita o sigue el enlace para   M&amp;eacute;xico:  https://www.amazon.com.mx/Relatos-noche-Uriel-Reyes/dp/6073836201/    Espa&amp;ntilde;a:  https://www.amazon.es/Relatos-noche-Novela-Uriel-Reyes/dp/8410442205/    Chile:  https://www.buscalibre.cl/libro-relatos-de-la-noche/9789568883270/p/64600265    &amp;nbsp;  See  omnystudio.com/listener  for privacy information.</string>
+					<key>episodeDuration</key>
+					<integer>2094</integer>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/clips/fb589704-0e24-4d6c-ac3c-b31a007240af/5f4a7db8-432b-47e0-b660-b32301294e59/a87c95ae-65a3-4234-97e8-b43e0052e1d5/image.jpg?t=1777698256&amp;size=Large</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/traffic.omny.fm/d/clips/fb589704-0e24-4d6c-ac3c-b31a007240af/5f4a7db8-432b-47e0-b660-b32301294e59/a87c95ae-65a3-4234-97e8-b43e0052e1d5/audio.mp3?utm_source=Podcast&amp;in_playlist=2ae1d699-9ba8-455b-898a-b32301294e7d</string>
+					<key>publishedEpoch</key>
+					<real>1777698600.0</real>
+					<key>title</key>
+					<string>Una Bruja vive en la Azotea</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Hay casas que parecen vac&amp;iacute;as&amp;hellip; hasta que alguien empieza a hablar dentro.Hay voces que no deber&amp;iacute;an seguir sonando&amp;hellip; despu&amp;eacute;s de colgar. Y hay encuentros que s&amp;oacute;lo se entienden cuando ya es demasiado tarde.   En este episodio de Relatos de la Noche, la comunidad comparte experiencias que van desde lo perturbador hasta lo inexplicable: figuras que no se comportan como personas, mensajes que no deber&amp;iacute;an existir, rituales en lugares marcados por la muerte&amp;hellip; y presencias que parecen quedarse incluso cuando todo termina.   Historias que no necesitan mostrarse por completo para sentirse reales.   Apaga la luz, ponte c&amp;oacute;modo&amp;hellip; y escucha con atenci&amp;oacute;n.Porque algunas cosas&amp;hellip; no desaparecen cuando dejan de verse.   &amp;nbsp;   📖 Ya puedes conseguir nuestro libro en librer&amp;iacute;as f&amp;iacute;sicas y digitales. B&amp;uacute;scalo en tu tienda favorita o sigue el enlace para   M&amp;eacute;xico:  https://www.amazon.com.mx/Relatos-noche-Uriel-Reyes/dp/6073836201/    Espa&amp;ntilde;a:  https://www.amazon.es/Relatos-noche-Novela-Uriel-Reyes/dp/8410442205/    Chile:  https://www.buscalibre.cl/libro-relatos-de-la-noche/9789568883270/p/64600265    &amp;nbsp;   &amp;nbsp;  See  omnystudio.com/listener  for privacy information.</string>
+					<key>episodeDuration</key>
+					<integer>1964</integer>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/clips/fb589704-0e24-4d6c-ac3c-b31a007240af/5f4a7db8-432b-47e0-b660-b32301294e59/13925d90-b3f6-483e-917c-b439010e4db1/image.jpg?t=1777307411&amp;size=Large</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/traffic.omny.fm/d/clips/fb589704-0e24-4d6c-ac3c-b31a007240af/5f4a7db8-432b-47e0-b660-b32301294e59/13925d90-b3f6-483e-917c-b439010e4db1/audio.mp3?utm_source=Podcast&amp;in_playlist=2ae1d699-9ba8-455b-898a-b32301294e7d</string>
+					<key>publishedEpoch</key>
+					<real>1777307451.0</real>
+					<key>title</key>
+					<string>Soy Vecino de una Secta (historias de terror)</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Hay encuentros que no se olvidan.Caminatas que se sienten distintas.Mensajes que no deber&amp;iacute;an llegar&amp;hellip; y llamadas que nadie puede explicar.   En este episodio de Relatos de la Noche, la comunidad comparte experiencias que parecen normales&amp;hellip; hasta que algo cambia. Presencias que no se mueven como deber&amp;iacute;an, conversaciones que contin&amp;uacute;an donde no tendr&amp;iacute;an que hacerlo, y situaciones que dejan una sensaci&amp;oacute;n dif&amp;iacute;cil de sacudir. Historias que no dependen de lo que se ve, sino de lo que se siente cuando algo no encaja.   Apaga la luz, ponte c&amp;oacute;modo&amp;hellip; y escucha con atenci&amp;oacute;n.Porque estas historias podr&amp;iacute;an parecer lejanas&amp;hellip; pero no lo son tanto.   &amp;nbsp;&amp;mdash;   📖 Ya puedes conseguir nuestro libro en librer&amp;iacute;as f&amp;iacute;sicas y digitales. B&amp;uacute;scalo en tu tienda favorita o sigue el enlace para   M&amp;eacute;xico:  https://www.amazon.com.mx/Relatos-noche-Uriel-Reyes/dp/6073836201/    Espa&amp;ntilde;a:  https://www.amazon.es/Relatos-noche-Novela-Uriel-Reyes/dp/8410442205/    Chile:  https://www.buscalibre.cl/libro-relatos-de-la-noche/9789568883270/p/64600265    &amp;nbsp;  See  omnystudio.com/listener  for privacy information.</string>
+					<key>episodeDuration</key>
+					<integer>1796</integer>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/clips/fb589704-0e24-4d6c-ac3c-b31a007240af/5f4a7db8-432b-47e0-b660-b32301294e59/91696613-591e-41aa-b59c-b4360057f354/image.jpg?t=1777008360&amp;size=Large</string>
+					<key>link</key>
+					<string>https://dts.podtrac.com/redirect.mp3/traffic.omny.fm/d/clips/fb589704-0e24-4d6c-ac3c-b31a007240af/5f4a7db8-432b-47e0-b660-b32301294e59/91696613-591e-41aa-b59c-b4360057f354/audio.mp3?utm_source=Podcast&amp;in_playlist=2ae1d699-9ba8-455b-898a-b32301294e7d</string>
+					<key>publishedEpoch</key>
+					<real>1777042800.0</real>
+					<key>title</key>
+					<string>Los Vampiros de Barrio Antiguo y otras experiencias paranormales</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://www.omnycontent.com/d/playlist/fb589704-0e24-4d6c-ac3c-b31a007240af/5f4a7db8-432b-47e0-b660-b32301294e59/2ae1d699-9ba8-455b-898a-b32301294e7d/podcast.rss</string>
+			<key>genres</key>
+			<array>
+				<string>Drama</string>
+				<string>Podcasts</string>
+				<string>Ficción</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/21/35/81/21358111-1adf-7ac8-6e02-278765f45f17/mza_2058958215660522036.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-01</string>
+			<key>selectedName</key>
+			<string>Relatos de la Noche</string>
+		</dict>
+	</array>
+</dict>
+</plist>

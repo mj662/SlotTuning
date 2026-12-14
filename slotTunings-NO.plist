@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>NO</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>NRJ P10 Country</string>
+				<key>station_ct</key>
+				<string>Oslo-Country</string>
+				<key>station_id</key>
+				<string>6107</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>NRJ P10 Country</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Norway</string>
+				<key>station_source_genre_id</key>
+				<string>81</string>
+				<key>station_source_row_id</key>
+				<string>6107</string>
+				<key>station_url</key>
+				<string>https://p10.p4groupaudio.com/P10_MM?</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>P4-gruppen</string>
+			<key>collectionId</key>
+			<string>288717790</string>
+			<key>collectionName</key>
+			<string>Misjonen med Antonsen og Golden</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Skjønner ikke Dagbla'-sak - Tjukk er det nye tynn - Dramatikk rundt ringestikk &amp;#10;&amp;nbsp;  Episoden kan inneholde målrettet reklame, basert på din IP-adresse, enhet og posisjon. Se  smartpod.no/personvern  for informasjon og dine valg om deling av data.</string>
+					<key>episodeDuration</key>
+					<integer>1877</integer>
+					<key>image</key>
+					<string>https://d2ajli8ztr4myw.cloudfront.net/images/647ac275-8ceb-4a1d-ae44-8d2d47261758.png</string>
+					<key>link</key>
+					<string>https://d3qu8i0d0359fo.cloudfront.net/misjonen/destillert-dagbla---bmi-grense---ringestikk.mp3?aw_0_1st.collectionid=P004&amp;aw_0_1st.episodeid=e95736</string>
+					<key>publishedEpoch</key>
+					<real>1777727868.0</real>
+					<key>title</key>
+					<string>Destillert: Dagbla' - BMI-grense - Ringestikk</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Golden Duck på Tøyenbadet - Hvorfor skal dama di måtte se at du driter!? - Lenge siden sist, Frank Løke? &amp;#10;&amp;nbsp;  Episoden kan inneholde målrettet reklame, basert på din IP-adresse, enhet og posisjon. Se  smartpod.no/personvern  for informasjon og dine valg om deling av data.</string>
+					<key>episodeDuration</key>
+					<integer>2356</integer>
+					<key>image</key>
+					<string>https://d2ajli8ztr4myw.cloudfront.net/images/4227b145-9b37-4385-ad98-c139bb29b524.png</string>
+					<key>link</key>
+					<string>https://d3qu8i0d0359fo.cloudfront.net/misjonen/best-of-vinter-2026-toyenbadet---glassvegger-i-dusjen---frank-lke.mp3?aw_0_1st.collectionid=P004&amp;aw_0_1st.episodeid=e95704</string>
+					<key>publishedEpoch</key>
+					<real>1777641643.0</real>
+					<key>title</key>
+					<string>Best of (Vinter 2026): Tøyenbadet - Glassvegger i dusjen - Frank Løke</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Stans barns sykling i skogen! - Dialektpris til Nordstoga - Blir det fort klamt under regnjakka?  &amp;#10;&amp;nbsp;  Episoden kan inneholde målrettet reklame, basert på din IP-adresse, enhet og posisjon. Se  smartpod.no/personvern  for informasjon og dine valg om deling av data.</string>
+					<key>episodeDuration</key>
+					<integer>1972</integer>
+					<key>image</key>
+					<string>https://d2ajli8ztr4myw.cloudfront.net/images/762f4a7c-81f0-42b8-8fea-e235e32213dc.png</string>
+					<key>link</key>
+					<string>https://d3qu8i0d0359fo.cloudfront.net/misjonen/destillert-sykling---dialektpris---regnjakka.mp3?aw_0_1st.collectionid=P004&amp;aw_0_1st.episodeid=e95307</string>
+					<key>publishedEpoch</key>
+					<real>1777122262.0</real>
+					<key>title</key>
+					<string>Destillert: Sykling - Dialektpris - Regnjakka</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://smartpod.no/feed/misjonen</string>
+			<key>genres</key>
+			<array>
+				<string>Comedy</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/ca/7e/7b/ca7e7b30-d979-7e19-1b52-7118ff84843f/mza_18403515183527934402.png/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-01</string>
+			<key>selectedName</key>
+			<string>Misjonen med Antonsen og Golden</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>NRJ P4</string>
+				<key>station_ct</key>
+				<string>Lyden av Norge</string>
+				<key>station_id</key>
+				<string>6113</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>NRJ P4</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Norway</string>
+				<key>station_source_genre_id</key>
+				<string>81</string>
+				<key>station_source_row_id</key>
+				<string>6113</string>
+				<key>station_url</key>
+				<string>https://p4.p4groupaudio.com/P04_MM?</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>NRK Jazz</string>
+				<key>station_ct</key>
+				<string>Oslo-Jazz</string>
+				<key>station_id</key>
+				<string>1989</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>NRK Jazz</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Norway</string>
+				<key>station_source_genre_id</key>
+				<string>81</string>
+				<key>station_source_row_id</key>
+				<string>1989</string>
+				<key>station_url</key>
+				<string>http://cdn0-47115-liveicecast0.dna.contentdelivery.net/jazz_mp3_h</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>NRK P1 Nordland</string>
+				<key>station_ct</key>
+				<string>Nordland-Musikkmiks</string>
+				<key>station_id</key>
+				<string>1971</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>NRK P1   Nordland</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Norway</string>
+				<key>station_source_genre_id</key>
+				<string>81</string>
+				<key>station_source_row_id</key>
+				<string>1971</string>
+				<key>station_url</key>
+				<string>https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p1_dk4</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>NRK P1 Troms</string>
+				<key>station_ct</key>
+				<string>Troms-Musikkmiks</string>
+				<key>station_id</key>
+				<string>1977</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>NRK P1 Troms</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Norway</string>
+				<key>station_source_genre_id</key>
+				<string>81</string>
+				<key>station_source_row_id</key>
+				<string>1977</string>
+				<key>station_url</key>
+				<string>https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk3_aac_h</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Aftenposten</string>
+			<key>collectionId</key>
+			<string>1437259636</string>
+			<key>collectionName</key>
+			<string>Forklart</string>
+			<key>episodes</key>
+			<array/>
+			<key>feedUrl</key>
+			<string>https://podcast.stream.schibsted.media/ap/100194?podcast</string>
+			<key>genres</key>
+			<array>
+				<string>Daily News</string>
+				<string>Podcasts</string>
+				<string>News</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/42/93/0b/42930be4-5b33-5aa3-92f8-080537512b8a/mza_10471015909085804527.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-29</string>
+			<key>selectedName</key>
+			<string>Forklart</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>NRK P3</string>
+				<key>station_ct</key>
+				<string>Norwegian public radio P3 (youth/pop)</string>
+				<key>station_id</key>
+				<string>6103</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>NRK P3</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Norway</string>
+				<key>station_source_genre_id</key>
+				<string>81</string>
+				<key>station_source_row_id</key>
+				<string>6103</string>
+				<key>station_url</key>
+				<string>https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p3_mp3_h</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>DNB</string>
+			<key>collectionId</key>
+			<string>1878089682</string>
+			<key>collectionName</key>
+			<string>På konto</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Ukens gjest er influenser og altmuligmann Mads Clemmetsen, som virkelig lever etter idéen om at man må bruke penger for å tjene penger. Mads er en ekte livsnyter som lever for her og nå, noe som også gjenspeiles i forbruket hans - og Stian røper hva som sjokkerte ham med Mads sin kontoutskrift.    Hosted on Acast. See  acast.com/privacy  for more information.</string>
+					<key>episodeDuration</key>
+					<integer>3529</integer>
+					<key>image</key>
+					<string>https://assets.pippa.io/shows/cover/1770887961323-31f6fcf6-efd3-4d4f-83d7-eb4128df3079.jpeg</string>
+					<key>link</key>
+					<string>https://sphinx.acast.com/p/open/s/698d9be0d36bede6701361d4/e/69ddffcbea8ef7a4e077c150/media.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777424580.0</real>
+					<key>title</key>
+					<string>Mads Clemmetsen: Pengene brenner i lomma</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Komiker Marlene Stavrum har alltid hatt et liberalt forhold til eget forbruk, men har blitt tvunget til å tenke nytt etter at hun ble gravid. Stian har tatt en titt på grepene hun har gjort, og Marlene blir sjokkert over hvor høy avkastningen ser ut til å være på ett av dem.        Hosted on Acast. See  acast.com/privacy  for more information.</string>
+					<key>episodeDuration</key>
+					<integer>3351</integer>
+					<key>image</key>
+					<string>https://assets.pippa.io/shows/cover/1770887961323-31f6fcf6-efd3-4d4f-83d7-eb4128df3079.jpeg</string>
+					<key>link</key>
+					<string>https://sphinx.acast.com/p/open/s/698d9be0d36bede6701361d4/e/69ddfa75715b7d103911bf07/media.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1776819780.0</real>
+					<key>title</key>
+					<string>Marlene Stavrum: Dyr babylykke</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Influenser Lars Henriksen får vondt av å bruke penger, så da burde det jo være god kontroll på forbruket... eller? Ukens gjest serverer en fengslende historie om tyven som lurte seg inn i leiligheten hans forkledd som låsesmed, og får sjokk når han finner ut hvor ofte han faktisk går på matbutikken.   Hosted on Acast. See  acast.com/privacy  for more information.</string>
+					<key>episodeDuration</key>
+					<integer>3279</integer>
+					<key>image</key>
+					<string>https://assets.pippa.io/shows/cover/1770887961323-31f6fcf6-efd3-4d4f-83d7-eb4128df3079.jpeg</string>
+					<key>link</key>
+					<string>https://sphinx.acast.com/p/open/s/698d9be0d36bede6701361d4/e/69d61b1434b90cef2b747e24/media.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1776214980.0</real>
+					<key>title</key>
+					<string>Lars Henriksen: Innbruddstyver og bonusjakt</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.acast.com/public/shows/698d9be0d36bede6701361d4</string>
+			<key>genres</key>
+			<array>
+				<string>Business</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/02/9c/44/029c4408-cf29-a0c2-4018-5c7212a1a65e/mza_6533138769106575955.jpeg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-21</string>
+			<key>selectedName</key>
+			<string>På konto</string>
+		</dict>
+	</array>
+</dict>
+</plist>
