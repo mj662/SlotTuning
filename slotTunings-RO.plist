@@ -1,0 +1,658 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>RO</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>WDCB 90.9 Fm</string>
+				<key>station_ct</key>
+				<string>Jazz Public Radio </string>
+				<key>station_id</key>
+				<string>4703</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>ROTEST</string>
+				<key>station_source</key>
+				<string>heartstations</string>
+				<key>station_source_category</key>
+				<string>IL Chicago</string>
+				<key>station_source_genre_id</key>
+				<string>25</string>
+				<key>station_source_row_id</key>
+				<string>4703</string>
+				<key>station_url</key>
+				<string>http://wdcb-ice.streamguys.org/wdcb128.m3u</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Jordan Berman</string>
+			<key>collectionId</key>
+			<string>1634135028</string>
+			<key>collectionName</key>
+			<string>UNBIASED Politics</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>In today's episode, we're breaking down the latest 2026 midterm election results, starting with the Mississippi Senate race. We'll explain the outstanding absentee and affidavit ballots, the deadlines election officials are working with, and the legal disputes surrounding the vote count. Then we'll head to Alaska, where two candidates are separated by a narrow margin, and ranked-choice voting could affect the final outcome. We'll also cover the latest results in the Kansas governor's race, California's billionaire tax ballot measure, and what happens next as Democrats prepare to take control of Congress in January.
+
+
+
+PLUS, President Donald Trump has named Stephen Miller as his new White House chief of staff, replacing Susie Wiles following Republicans' midterm losses. We're covering what we know about the leadership change, the recent resignations of senior Justice Department officials, and the congressional investigations that could be coming.
+
+
+
+Then, Republican Congressman Thomas Massie is moving forward with an effort to impeach Defense Secretary Pete Hegseth. We'll break down the eight articles of impeachment, the allegations involving the war with Iran, what it would take for the House to impeach Hegseth, and why impeachment doesn't automatically mean removal from office.
+
+
+
+And finally, NVIDIA has launched an independent investigation into whether its CEO, Jensen Huang, was targeted by a foreign intelligence operation following reports about his relationship with a woman suspected of having ties to Chinese intelligence. We're explaining who Alice Huang is, how NVIDIA's AI chips factor into U.S.-China relations, what Jensen Huang has publicly acknowledged, and what investigators are trying to determine.
+
+
+
+We'll finish with Quick Hitters covering Trump's 60 Minutes interview, Gavin Newsom's plans to commute California death sentences, developments at Cornell University, Joe Biden's health update, and the Justice Department's renewed investigation into the Supreme Court's Dobbs decision leak. All of that, plus Critical Thinking, on today's episode of UNBIASED Politics.
+
+
+
+1. Midterms Updates: Uncalled Races, Upcoming Leadership Elections, What Congress Will Focus On, and More (0:58)
+
+2. Trump Announces Stephen Miller Will Replace Susie Wiles as Chief of Staff (~20:40)
+
+3. At Least Four DOJ Officials Have Submitted Resignations After the Elections. Why? (~23:23)
+
+4. Rep. Massie to Re-Introduce Articles of Impeachment Against Defense Secretary Hegseth (~29:21)
+
+5. NVIDIA CEO Apologizes for Affair, Company Launches Investigation (~35:55)
+
+6. Quick Hitters (~43:42)
+
+7. Critical Thinking Segment (47:38)
+
+
+
+⁠Watch⁠ this episode on YouTube.
+
+Follow Jordan on&amp;nbsp;⁠Instagram⁠&amp;nbsp;and&amp;nbsp;⁠TikTok⁠.
+
+All sources for this episode can be found&amp;nbsp;⁠here.⁠&amp;nbsp;
+
+
+
+PilePad: Get 10% off and FREE Shipping at ⁠PilePad.com⁠. Use promo code UNBIASED.
+
+
+
+Incogni: Scammers are everywhere! But they can't harm you, if they can't find you! Use code JORDAN at&amp;nbsp;⁠https://incogni.com/jordan⁠&amp;nbsp;and get 60% off an annual plan!
+
+
+
+Bombas: Get 20% off your first purchase by going to Bombas.com/UNBIASED and using code UNBIASED at checkout.
+
+
+
+Quince: Quince.com/UNBIASED for FREE Shipping and 365-day returns.
+
+
+
+Monarch: Use code UNBIASED at Monarch.com com to get your first year of Monarch Core half off at just $50.
+
+
+
+Rocket Money: Join at RocketMoney.com/UNBIASED.&amp;nbsp;
+
+
+
+Cozy Earth: Please let them know you heard it here on UNBIASED POLITICS.
+
+
+
+Nutrafol: $10 off your first month’s subscription and free shipping with promo code UNBIASED at nutrafol.com.&amp;nbsp;
+
+Article: $50 OFF your first purchase of $100 of more by visiting article.com/unbiased.&amp;nbsp;
+
+
+
+Wildgrain: $40 OFF your first box at wildgrain.com/unbiased40 OR use code UNBIASED40 at checkout.&amp;nbsp;
+Learn more about your ad choices. Visit podcastchoices.com/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>2736</integer>
+					<key>episodeGUID</key>
+					<string>27fb7c76-ba6a-11f0-9fd6-a3f8dc70bf1b</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/33/8c/51/338c5105-ffaa-2bb3-02fc-a8f7d5c0b9a2/mza_544243163894007260.jpeg/100x100bb.jpg</string>
+					<key>link</key>
+					<string>https://tracking.swap.fm/track/JhoQDAATtO1l0y8tdKNa/traffic.megaphone.fm/ADL1064207635.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1794257460.0</real>
+					<key>title</key>
+					<string>NVIDIA CEO Investigation Explained, 2026 Midterm Updates, Hegseth's Possible Impeachment, and More.</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Democrats have won control of BOTH the House and Senate in the 2026 midterm elections. So, what does that  mean for President Donald Trump, Congress, and the next two years?
+
+In today's episode, we're breaking down the election results, including the seven Republican-held Senate seats Democrats flipped, victories in states like Texas, Kansas, and South Carolina, and the still-uncalled Senate races in Alaska and Mississippi. We explain Alaska's ranked-choice voting system, the results of the House elections, and the governor's races in states like Texas, Florida, Georgia, Ohio, and Tennessee.
+
+We're also covering the ballot measures voters decided on, including abortion rights amendments in Virginia, Missouri, Idaho, and Nevada; voter ID requirements; Florida's property tax amendment; and California's proposed billionaire tax. Plus, we'll go through some of the historical firsts from Tuesday's election.
+
+Then, we'll look at how President Trump, Vice President JD Vance, and Democratic congressional leaders responded to the results before answering YOUR election questions.
+
+What can Democrats actually accomplish with control of Congress and a Republican president? How do presidential vetoes and the Senate filibuster work? Could another impeachment lead to Trump's removal from office? Does the economy perform better under divided government? How can news networks call elections when barely any votes have been counted? And what could these results mean for state laws and individual rights?
+
+We're covering all of that and more in this special 2026 midterm election recap, breaking down what happened, what's still unresolved, and what comes next.
+
+
+
+Episode Breakdown:
+
+1. Senate Election Results (1:06)
+
+2. House Election Results (12:37)
+
+3. Gubernatorial Election Results (~19:32)
+
+4. Ballot Measure Results (~23:10)
+
+5. Reactions from Trump, Vance, Schumer, and Jeffries (~32:48)
+
+6. Q&amp;A: Answering YOUR Questions (~40:48)
+
+
+
+⁠Watch⁠ this episode on YouTube.
+
+Follow Jordan on&amp;nbsp;⁠Instagram⁠&amp;nbsp;and&amp;nbsp;⁠TikTok⁠.
+
+All sources for this episode can be found&amp;nbsp;⁠here.⁠&amp;nbsp;
+
+
+
+PilePad: Get 10% off and FREE Shipping at ⁠PilePad.com⁠. Use promo code UNBIASED.
+
+
+
+Incogni: Scammers are everywhere! But they can't harm you, if they can't find you! Use code JORDAN at&amp;nbsp;⁠https://incogni.com/jordan⁠&amp;nbsp;and get 60% off an annual plan!
+
+
+
+Bombas: Get 20% off your first purchase by going to Bombas.com/UNBIASED and using code UNBIASED at checkout.
+
+
+
+Quince: Quince.com/UNBIASED for FREE Shipping and 365-day returns.
+
+
+
+Monarch: Use code UNBIASED at Monarch.com com to get your first year of Monarch Core half off at just $50.
+
+
+
+Rocket Money: Join at RocketMoney.com/UNBIASED.&amp;nbsp;
+
+
+
+Cozy Earth: Please let them know you heard it here on UNBIASED POLITICS.
+
+
+
+Nutrafol: $10 off your first month’s subscription and free shipping with promo code UNBIASED at nutrafol.com.&amp;nbsp;
+
+Article: $50 OFF your first purchase of $100 of more by visiting article.com/unbiased.&amp;nbsp;
+
+
+
+Wildgrain: $40 OFF your first box at wildgrain.com/unbiased40 OR use code UNBIASED40 at checkout.&amp;nbsp;
+Learn more about your ad choices. Visit podcastchoices.com/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>3491</integer>
+					<key>episodeGUID</key>
+					<string>288993f8-ba6a-11f0-9fd6-33bcef7c0719</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/33/8c/51/338c5105-ffaa-2bb3-02fc-a8f7d5c0b9a2/mza_544243163894007260.jpeg/100x100bb.jpg</string>
+					<key>link</key>
+					<string>https://tracking.swap.fm/track/JhoQDAATtO1l0y8tdKNa/traffic.megaphone.fm/ADL9181651880.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1793899500.0</real>
+					<key>title</key>
+					<string>2026 Midterm Results: Democrats Win Congress. What This Means for Trump and What Happens Next.</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>A Learjet 60 carrying nine people crashed in Palm Beach County, Florida. We break down the ATC audio, what the crash video shows, and how aircraft icing can affect a plane. We also address two rumors spreading online: that the aircraft was shot down, and that what people saw falling from the sky wasn’t a plane at all, but a missile.
+
+
+
+Then, Democratic Rep. Haley Stevens makes a last-minute break from her own party and endorses Republican Mike Rogers over Democratic nominee Abdul El-Sayed in Michigan’s closely watched Senate race. We walk through the full timeline, the Rebellion PAC ad, the church appearance that never happened, her Sunday morning endorsement of Rogers, and her interview with CNN’s Anderson Cooper.
+
+
+
+Plus: a federal judge dismisses the DOJ’s lawsuit seeking to delay certification of Alaska’s Senate race involving Dan Sullivan and Daniel J. Sullivan; Sen. Chris Murphy is hospitalized after suffering a stroke; North Korea is accused of carrying out the $6.3 billion Binance hack; an ICE agent is indicted in Texas; Washington, D.C., and Virginia sue over President Trump’s proposed triumphal arch; and a judge opens an investigation into government representations about Trump’s D.C. golf-course renovation.
+
+
+
+Get the facts, without the spin. UNBIASED offers a clear, impartial recap of US news, including politics, elections, legal news, and more. Hosted by lawyer Jordan Berman, each episode provides a recap of current political events plus breakdowns of complex concepts—like constitutional rights, recent Supreme Court rulings, and new legislation—in an easy-to-understand way. No personal opinions, just the facts you need to stay informed on the daily news that matters. If you miss how journalism used to be, you're in the right place.
+
+
+
+1. What We Know About the Learjet Crash in Florida (0:52)
+
+2. Judge Dismisses DOJ's Lawsuit Asking Court to Step into Senate race in Alaska (12:52)
+
+3. Michigan Democrat Haley Stevens Endorses Republican Mike Rodgers, Drops El-Sayed Endorsement (~22:48)
+
+4. Quick Hitters (~35:13)
+
+5. Critical Thinking Segment (~39:16)
+
+
+
+⁠Watch⁠ this episode on YouTube.
+
+Follow Jordan on&amp;nbsp;⁠Instagram⁠&amp;nbsp;and&amp;nbsp;⁠TikTok⁠.
+
+All sources for this episode can be found&amp;nbsp;⁠here.⁠&amp;nbsp;
+
+
+
+PilePad: Get 10% off and FREE Shipping at ⁠PilePad.com⁠. Use promo code UNBIASED.
+
+
+
+Incogni: Scammers are everywhere! But they can't harm you, if they can't find you! Use code JORDAN at&amp;nbsp;⁠https://incogni.com/jordan⁠&amp;nbsp;and get 60% off an annual plan!
+
+
+
+Bombas: Get 20% off your first purchase by going to Bombas.com/UNBIASED and using code UNBIASED at checkout.
+
+
+
+Quince: Quince.com/UNBIASED for FREE Shipping and 365-day returns.
+
+
+
+Monarch: Use code UNBIASED at Monarch.com com to get your first year of Monarch Core half off at just $50.
+
+
+
+Rocket Money: Join at RocketMoney.com/UNBIASED.&amp;nbsp;
+
+
+
+Cozy Earth: Please let them know you heard it here on UNBIASED POLITICS.
+
+
+
+Nutrafol: $10 off your first month’s subscription and free shipping with promo code UNBIASED at nutrafol.com.&amp;nbsp;
+
+
+
+Article: $50 OFF your first purchase of $100 of more by visiting article.com/unbiased.&amp;nbsp;
+
+
+
+Wildgrain: $40 OFF your first box at wildgrain.com/unbiased40 OR use code UNBIASED40 at checkout.&amp;nbsp;
+
+
+
+DraftKings Sports: Download the DraftKings Sports app and use code UNBIASEDPOLITICS&amp;nbsp;
+Learn more about your ad choices. Visit podcastchoices.com/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>2263</integer>
+					<key>episodeGUID</key>
+					<string>27d5e970-ba6a-11f0-9fd6-c77467dc0ff8</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/33/8c/51/338c5105-ffaa-2bb3-02fc-a8f7d5c0b9a2/mza_544243163894007260.jpeg/100x100bb.jpg</string>
+					<key>link</key>
+					<string>https://tracking.swap.fm/track/JhoQDAATtO1l0y8tdKNa/traffic.megaphone.fm/ADL3723193499.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1793643660.0</real>
+					<key>title</key>
+					<string>What We Know About the Florida Learjet 60 Crash, Haley Stevens Endorses Mike Rogers, and More.</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.megaphone.fm/ADL8090372639</string>
+			<key>genres</key>
+			<array>
+				<string>Education</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/33/8c/51/338c5105-ffaa-2bb3-02fc-a8f7d5c0b9a2/mza_544243163894007260.jpeg/100x100bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-11-05</string>
+			<key>selectedName</key>
+			<string>UNBIASED Politics</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>WRCJ 90.9 FM</string>
+				<key>station_ct</key>
+				<string>Classical</string>
+				<key>station_id</key>
+				<string>3691</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>WRCJ 90.9 FM</string>
+				<key>station_source</key>
+				<string>heartstations</string>
+				<key>station_source_category</key>
+				<string>MI Detroit</string>
+				<key>station_source_genre_id</key>
+				<string>40</string>
+				<key>station_source_row_id</key>
+				<string>3691</string>
+				<key>station_url</key>
+				<string>https://wrcj.streamguys1.com/live.aac</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>WDST 100.1 FM</string>
+				<key>station_ct</key>
+				<string>Classic Rock AAA</string>
+				<key>station_id</key>
+				<string>926</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>WDST 100.1 FM</string>
+				<key>station_source</key>
+				<string>heartstations</string>
+				<key>station_source_category</key>
+				<string>NY Woodstock</string>
+				<key>station_source_genre_id</key>
+				<string>165</string>
+				<key>station_source_row_id</key>
+				<string>926</string>
+				<key>station_url</key>
+				<string>https://stream.revma.ihrhls.com/zc7332/hls.m3u8?</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Joe Rogan</string>
+			<key>collectionId</key>
+			<string>360084272</string>
+			<key>collectionName</key>
+			<string>The Joe Rogan Experience</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Tim Burchett represents Tennessee’s 2nd District and is a member of the Republican Party. Rep. Burchett is a member of the UAP Caucus, chairman of the DOGE Subcommittee, and serves on the House Committees on Oversight and Government Reform, Foreign Affairs, and Transportation and Infrastructure.www.uapcaucus.comwww.youtube.com/@congressmantimburchett2448https://burchett.house.govPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.Don’t miss out on all the action this week at DraftKings! Download the DraftKings app today! Sign-up using https://dkng.co/rogan or through my promo code ROGAN.GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit https://gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Please Gamble Responsibly. 888-789-7777/visit ccpg.org (CT), or visit https://www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL. 1 per new DraftKings customer. $5+ first-time bet req. Max. $100 issued as non-withdrawable Bonus Bets that expire in 7 days (168 hours). Stake removed from payout. Terms: https://sportsbook.draftkings.com/promos. Ends 5/31/26 at 11:59 PM ET. Sponsored by DK.Learn more about your ad choices. Visit podcastchoices.com/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>9389</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/8e7ce89a-49d5-11f1-87a7-fbdab5dea703/image/d76f46a926ed9bb5c5b0eb9189a90f40.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/GLT4340239159.mp3?updated=1778171703</string>
+					<key>publishedEpoch</key>
+					<real>1778173200.0</real>
+					<key>title</key>
+					<string>#2495 - Tim Burchett</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Joe sits down with Dan Hardy, a mixed martial artist, host of the “Full Reptile” podcast, and commentator for the Professional Fighters League.www.youtube.com/@DanHardyFRwww.pflmma.comPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.Try ZipRecruiter FOR FREE at https://ziprecruiter.com/roganGet Visible for just $20/mo for 1 year. Use code FRESHSTART. Switch &amp; see terms at  https://www.visible.comLearn more about your ad choices. Visit podcastchoices.com/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>10355</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/a49891a2-4902-11f1-ba85-fb40caef1595/image/f7dd029b6676e5d0bfc590c225c85340.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/GLT6608842902.mp3?updated=1778084286</string>
+					<key>publishedEpoch</key>
+					<real>1778086800.0</real>
+					<key>title</key>
+					<string>JRE MMA Show #178 with Dan Hardy</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Chamath Palihapitiya is a venture capitalist, engineer, founder of Social Capital, and a co-host of the podcast “All-In.”www.youtube.com/@allinhttps://www.youtube.com/@chamathhttps://chamath.substack.comwww.socialcapital.comPerplexity: Download the app or ask Perplexity anything at https://pplx.ai/rogan.Get 30% off + 2 free gifts at https://ARMRA.com/roganThis video is sponsored by BetterHelp. Visit https://BetterHelp.com/JRELearn more about your ad choices. Visit podcastchoices.com/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>10284</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/468336ba-482d-11f1-ba09-2b315b76916a/image/20caedbdb66ee55e325f5aa52a38c891.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/GLT8247158814.mp3?updated=1777998506</string>
+					<key>publishedEpoch</key>
+					<real>1778000400.0</real>
+					<key>title</key>
+					<string>#2494 - Chamath Palihapitiya</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.megaphone.fm/GLT1412515089</string>
+			<key>genres</key>
+			<array>
+				<string>Comedy</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/d8/67/8f/d8678f67-ec2b-f9a7-b057-5397a2fea77e/mza_11180070932421401344.jpg/100x100bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-03-25</string>
+			<key>selectedName</key>
+			<string>JoeRogan Experience</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>WNXP 91.1 FM</string>
+				<key>station_ct</key>
+				<string>91.ONE Nashville's Music Experience — Nashville Public Radio AAA</string>
+				<key>station_id</key>
+				<string>5419</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>WNXP 91.1 FM</string>
+				<key>station_source</key>
+				<string>heartstations</string>
+				<key>station_source_category</key>
+				<string>TN Nashville</string>
+				<key>station_source_genre_id</key>
+				<string>95</string>
+				<key>station_source_row_id</key>
+				<string>5419</string>
+				<key>station_url</key>
+				<string>https://wpln.streamguys1.com/wnxpfm.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Jamie Kern Lima</string>
+			<key>collectionId</key>
+			<string>1728723635</string>
+			<key>collectionName</key>
+			<string>The Jamie Kern Lima Show</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Get ready to get unstuck, ignite your motivation, break FREE of all the ways you drag yourself down, rewire old patterns in your life, and WIN the fight against negative self-talk, then today's episode with my friend, NYT bestselling author and host of the #1 educational podcast in the country, Mel Robbins, is for YOU! Get ready for Mel’s powerful tough love and inspiring, life-changing advice, I am so excited to share this amazing episode with you together!! Mel courageously reveals the behaviors and self-defeating thoughts that have negatively affected her own life and guides you through how to confront the parts of yourself you want to change, how to actually change them, and how to move forward and get unstuck. Plus, her powerful methods for rewiring your worst habits, including walking you through what "The 5 Second Rule" is and how it gets you OUT of hesitation and IN to action!  ____ Are You Ready to believe in YOU?🙌⁠ ⁠⁠jamiekernlima.com ⁠👈 Sign up for my FREE Inspirational Newsletter and get ready for your self-worth to soar!🩷  Also, please make sure to take 2 seconds and click the “Follow” button right here on this page to follow me and the podcast, I’m so grateful and thank you SO much! ____ And whether you're joining me today for yourself or because someone that you love shared this episode with you, I want to welcome you to the Jamie Kern Lima Show podcast family. And remember this episode is not just for you and me. Please share it with every single person that you know because it can change their life too. It’s such an honor to share this podcast together with you. And please note: I am not a licensed therapist, and this podcast is NOT intended as a substitute for the advice of a physician, professional coach, psychotherapist, or other qualified professional. Click ⁠⁠Here⁠⁠⁠ to Subscribe to the YouTube ChannelFollow me here: ⁠⁠⁠Instagram⁠⁠⁠⁠⁠⁠TikTok⁠⁠⁠⁠⁠⁠Facebook⁠⁠⁠⁠⁠⁠Website⁠⁠⁠— Sign up for my inspirational newsletter for YOU at:⁠⁠⁠ jamiekernlima.com⁠⁠⁠ — Looking for my books on Amazon? Here they are! ⁠⁠⁠WORTHY⁠⁠⁠⁠⁠⁠BelieveIT⁠</string>
+					<key>episodeDuration</key>
+					<integer>4060</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/3ebbed7a-5b4b-11f0-a6a6-5b7c27adc78f/image/ac4a64a56f462cec4ad867d133783bff.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/LIFEISLOVELLC2122457859.mp3?updated=1751904219</string>
+					<key>publishedEpoch</key>
+					<real>1777953600.0</real>
+					<key>title</key>
+					<string>Mel Robbins: Get Unstuck, Ignite Your Motivation &amp; Change Your Life Today! Your 1 Podcast Away! (RR)</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Are you good at hearing your own knowing, your intuition, and trusting it? Are you able to block out the noise of the world, and tune into that knowing inside of you that feels true…and tells you what is? Or have the thoughts in your head, the traumas of your past and the noisy world happening all around you…made it hard to get still or even hear your own knowing at all? Today we’re talking about the power of your knowing! And how learning to tune into it, can truly change your life, bring you peace and help you tap into certainty in an uncertain world….with my friend Touré Roberts! Touré Roberts is a bestselling author, entrepreneur, celebrated thought leader at the intersection of faith, business, innovation, and impact and brings a unique perspective to questions of purpose and calling. He’s also the co-senior pastor of The Potter's House of Dallas, with his wife and co-senior pastor Sarah Jakes Roberts. He’s Founder of One Church LA,hosts the acclaimed podcast "THE CALLED", equipping entrepreneurs and leaders with the clarity and confidence to pursue their purpose and he’s the author of the brand new book called KNOWING, The Journey to Certainty in an Uncertain World. He’s flown from Dallas to be here in person today with you and me, and I am so excited for this conversation!!!!  Are You Ready to believe in YOU?🙌 jamiekernlima.com 👈 Sign up for my FREE Inspirational Newsletter and get ready for your self-worth to soar!🩷 Also, please make sure to take 2 seconds and click the “Follow” button right here on this page to follow me and the podcast, I’m so grateful and thank you SO much!Order your copy of Toure's new book here: https://www.toureroberts.com/knowing___And whether you're joining me today for yourself or because someone that you love shared this episode with you, I want to welcome you to the Jamie Kern Lima Show podcast family. And remember this episode is not just for you and me. Please share it with every single person that you know because it can change their life too.Chapters:0:00 Welcome To The Jamie Kern Lima Show15:55 Cure Self-Doubt By Having Faith, Knowing &amp; Trust In Your Creator20:00 What If Right Now God Is Working All Things Out For Your Good? 45:45 From Hurt to Healed Trusting God’s Plans 1:26:55 “We Have To Take The Word Christian Back” 1:51:20 Stepping Into Your CallingAre You Ready to believe in YOU?🙌 jamiekernlima.com 👈 Sign up for my FREE Inspirational Newsletter and get ready for your self-worth to soar!🩷 Also, please make sure to take 2 seconds and click the “Follow” button right here on this page to follow me and the podcast, I’m so grateful and thank you SO much!___It’s such an honor to share this podcast together with you. And please note: I am not a licensed therapist, and this podcast is NOT intended as a substitute for the advice of a physician, professional coach, psychotherapist, or other qualified professional.Click ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Here⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ to Subscribe to the YouTube ChannelFollow me here: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Instagram⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠TikTok⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Facebook⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Website⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠— Sign up for my inspirational newsletter for YOU at:⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ jamiekernlima.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ — Looking for my books on Amazon? Here they are! ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠WORTHY⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠BelieveIT⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</string>
+					<key>episodeDuration</key>
+					<integer>7150</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/64e98be8-3e89-11f1-b91f-1b64306065d2/image/ac4a64a56f462cec4ad867d133783bff.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/LIFEISLOVELLC3714695757.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1777348800.0</real>
+					<key>title</key>
+					<string>How to Hear &amp; Trust Your Knowing + Feel Certainty in an Uncertain World! With Touré Roberts</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>What if you measured success in life, by units of love verses money or career progression or even time. Harvard’s top professor Arthur Brooks is here and trust me this conversation is life changing! Get ready to truly discover your purpose and feel a sense of fulfillment and greater meaning in your life! If this has been something you’ve been searching for or perhaps are struggling with, you’re not alone! Millions of people describe feeling a growing sense of emptiness or lack of significance and if you can relate, and if you want more meaning and fulfillment in your life, then today’s part 3 episode with Arthur Brooks is for you! Arthur C. Brooks is a Harvard professor, PhD social scientist, and #1 bestselling author, who specializes in using the highest levels of science and philosophy to provide people with actionable strategies to live their best lives. In his brand new book called The Meaning of Your Life he leans on cutting-edge science and great philosophers to give you a blueprint that he says will help even the most skeptical person find a life of spiritual transcendence, passionate love, and true calling. Yes please! Arthur speaks to audiences all around the world about human happiness and he’s flown across the country to be here in person with you and me today! and I am so excited for this conversation! Are You Ready to believe in YOU?🙌 jamiekernlima.com 👈 Sign up for my FREE Inspirational Newsletter and get ready for your self-worth to soar!🩷 Also, please make sure to take 2 seconds and click the “Follow” button right here on this page to follow me and the podcast, I’m so grateful and thank you SO much!Order your copy of Arthur's new book here: https://www.arthurbrooks.com/___And whether you're joining me today for yourself or because someone that you love shared this episode with you, I want to welcome you to the Jamie Kern Lima Show podcast family. And remember this episode is not just for you and me. Please share it with every single person that you know because it can change their life too.____Chapters:0:00 Welcome to The Jamie Kern Lima Show 10:10 Your Life Is Divinely Orchestrated! (IF You're Open to It!)17:40 How To Have Rock Solid FaithIt’s such an honor to share this podcast together with you. And please note: I am not a licensed therapist, and this podcast is NOT intended as a substitute for the advice of a physician, professional coach, psychotherapist, or other qualified professional.Click ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Here⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ to Subscribe to the YouTube ChannelFollow me here: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Instagram⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠TikTok⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Facebook⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Website⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠— Sign up for my inspirational newsletter for YOU at:⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ jamiekernlima.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ — Looking for my books on Amazon? Here they are! ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠WORTHY⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠BelieveIT⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</string>
+					<key>episodeDuration</key>
+					<integer>2546</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/a1c047f8-329c-11f1-88af-cbfb2bc7eca9/image/ac4a64a56f462cec4ad867d133783bff.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/LIFEISLOVELLC8371188373.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1776744000.0</real>
+					<key>title</key>
+					<string>Harvard’s #1 Professor on the Secret to Happiness &amp; Meaning in Your Life! Part 3 with Arthur Brooks</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.megaphone.fm/LIFEISLOVELLC4342849321</string>
+			<key>genres</key>
+			<array>
+				<string>Self-Improvement</string>
+				<string>Podcasts</string>
+				<string>Education</string>
+				<string>Business</string>
+				<string>Entrepreneurship</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/50/66/2e/50662e7d-1f7e-3d9f-1f87-562a90dbdb0c/mza_10576714993608979175.jpeg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-27</string>
+			<key>selectedName</key>
+			<string>Jamie Kern Lima Show</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>KLZR 91.7 FM</string>
+				<key>station_ct</key>
+				<string>Westcliffe, Colorado</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>KLZR      91.7 FM</string>
+				<key>station_url</key>
+				<string>https://klzr.broadcasttool.stream/klzr</string>
+				<key>station_website</key>
+				<string>https://klzr.org/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Scicomm Media</string>
+			<key>collectionId</key>
+			<string>1545953110</string>
+			<key>collectionName</key>
+			<string>Huberman Lab</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>In this Huberman Lab Essentials episode, my guest is Dr. Casey Halpern, MD, a professor of neurosurgery at the Perelman School of Medicine at the University of Pennsylvania. We discuss how deep brain stimulation and other neuromodulation approaches are being used to treat Parkinson's disease, obsessive-compulsive disorder (OCD), binge eating disorder and depression-related symptoms. We also explore the brain circuits that drive compulsions, cravings and impulsivity, as well as emerging non-invasive tools for predicting and treating harmful behaviors.Read the episode show notes at hubermanlab.com.Thank you to our sponsorsAG1: https://drinkag1.com/hubermanFunction: https://functionhealth.com/hubermanRorra: https://rorra.com.hubermanTimestamps(00:00:00) Casey Halpern(00:00:20) Neurosurgery, Deep Brain Stimulation(00:04:19) Obsessive-Compulsive Disorder (OCD) &amp; Treatments(00:10:11) Sponsor: Function(00:11:49) OCD Brain Areas, Addiction(00:14:12) Nucleus Accumbens, Risk &amp; Rewards; Binge Eating Disorder(00:18:28) Sponsor: AG1(00:19:46) Non-Invasive Brain Stimulation, Transcranial Magnetic Stimulation(00:27:31) Sponsor: Rorra(00:28:46) Awareness of Cravings, Severe Binge Eating Disorder(00:32:51) Artificial Intelligence/Machine Learning &amp; Predicting Impulsive Behavior(00:36:57) AcknowledgementsDisclaimer &amp; DisclosuresLearn more about your ad choices. Visit megaphone.fm/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>2286</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/46facd70-496c-11f1-be87-afc03e1435f1/image/c939ff80ce31857dd7c3855498b342f4.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/SCIM9347675622.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1778140800.0</real>
+					<key>title</key>
+					<string>Essentials: Compulsive Behaviors &amp; Deep Brain Stimulation | Dr. Casey Halpern</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Dr. Paul Conti, MD, is a board-certified psychiatrist and an expert in how to improve mental health and increase your sense of agency and wellbeing. He is also an expert in trauma treatment. We discuss practical tools you can use to gain insight into your natural strengths and to make better life choices on your own behalf. We explore how these tools can help overcome low motivation, intrusive thoughts and self-destructive bad habits. We also discuss how to balance internal reflection and external action to ensure you move your life forward in the right directions.Thank you to our sponsorsAG1: https://drinkag1.com/hubermanHelix Sleep: https://helixsleep.com/hubermanBetterHelp: https://betterhelp.com/hubermanFunction: https://functionhealth.com/hubermanRorra: https://rorra.com/hubermanTimestamps(00:00:00) Paul Conti(00:02:51) Self View; Tool: What's Going Right?; State Dependence(00:10:03) Sponsors: Helix Sleep &amp; BetterHelp(00:12:44) Tool: Compassionate Curiosity; Falseness; Social Media(00:21:00) Doing vs Thinking; Self-Reflection(00:29:55) External vs Internal Processing, Balance(00:40:42) Sponsor: AG1(00:42:26) Quiet vs Verbal; Questions to Learn About Self(00:53:17) Examined Life &amp; Reflection; Changing Unwanted Behavior(01:02:54) Making Positive Changes, Problem Solving(01:07:26) Sponsor: Function(01:09:03) Behavior Pattern Insight &amp; Reclaiming Agency(01:17:06) Agency &amp; Control; Getting in Your Own Way(01:22:49) Trauma, Living Intentionally; Internal Turmoil(01:29:08) Intrusive Thoughts, Tool: Self Talk Awareness; Dreams(01:34:10) Sponsor: Rorra(01:35:23) Trauma &amp; Emotions; Healing Childhood Trauma(01:43:32) Photographs, Positive Climate for the Mind; Spirituality, Good &amp; Evil(01:52:53) Happiness &amp; Expectations; Death, Living a Good Life(02:03:10) Book Writing; Acknowledgements(02:07:25) Zero-Cost Support, YouTube, Spotify &amp; Apple Follow, Reviews &amp; Feedback, Sponsors, Protocols Book, Social Media, Neural Network NewsletterDisclaimer &amp; DisclosuresLearn more about your ad choices. Visit megaphone.fm/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>7817</integer>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/SCIM9301011958.mp3?updated=1777872876</string>
+					<key>publishedEpoch</key>
+					<real>1777881600.0</real>
+					<key>title</key>
+					<string>Tools to Bolster Your Mental Health &amp; Confidence | Dr. Paul Conti</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>In this Huberman Lab Essentials episode, I explain how the body senses and uses sugar, and why understanding those mechanisms can help reduce sugar cravings. I discuss different types of sugar and how they are processed by pathways in the gut and the brain to shape appetite and the desire for specific foods. I also share many science-based tools to help curb sugar cravings and support healthy blood sugar regulation.Read the show notes at hubermanlab.com.Thank you to our sponsorsAG1: https://drinkag1.com/hubermanLingo: https://hellolingo.com/hubermanLMNT: https://drinklmnt.com/hubermanTimestamps(00:00:00) Sugar(00:00:37) Hunger, Hormones &amp; Blood Glucose(00:03:03) Fructose vs Glucose, Controlling Hunger(00:06:30) Sponsor: AG1(00:07:54) Brain Circuits: Sweet Taste &amp; Nutritive Pathways(00:10:51) Sweet Taste &amp; Dopamine(00:13:22) Gut &amp; Blood Glucose; Tool: Sugar Cravings &amp; Hidden Sugars(00:15:44) Sponsor: Lingo(00:16:53) Glycemic Index, Tool: Food Choices, Fiber &amp; Sugar Intake(00:20:55) Glutamine Supplementation, Leaky Gut &amp; Sugar Cravings(00:23:17) Tool: Lemon Juice to Blunt Blood Glucose(00:26:44) Sponsor: LMNT(00:28:16) Tool: Reduce Blood Sugar Cravings with Cinnamon(00:29:10) Berberine &amp; Potent Molecules to Regulate Blood Glucose(00:30:52) Tool: Quality Sleep &amp; Sugar CravingsDisclaimer &amp; DisclosuresLearn more about your ad choices. Visit megaphone.fm/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>2038</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/996cb320-444e-11f1-9918-8b74615a3b82/image/c939ff80ce31857dd7c3855498b342f4.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/SCIM2821501065.mp3?updated=1777524623</string>
+					<key>publishedEpoch</key>
+					<real>1777536000.0</real>
+					<key>title</key>
+					<string>Essentials: Control Sugar Cravings &amp; Metabolism with Science-Based Tools</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.megaphone.fm/hubermanlab</string>
+			<key>genres</key>
+			<array>
+				<string>Health &amp; Fitness</string>
+				<string>Podcasts</string>
+				<string>Science</string>
+				<string>Life Sciences</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9a/d3/19/9ad31912-0b5a-a16e-2d7c-9fd074698b9c/mza_8994222203629500925.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-04</string>
+			<key>selectedName</key>
+			<string>Huberman Lab</string>
+		</dict>
+	</array>
+</dict>
+</plist>

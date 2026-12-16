@@ -116,6 +116,11 @@
       "filename": "slotTunings-PT.plist",
       "sha256": "feea870d0fc8f3c52658c8b3e04d909cf98c13a259eda8fdc8f957877df45a48"
     },
+    "RO": {
+      "bytes": 43492,
+      "filename": "slotTunings-RO.plist",
+      "sha256": "7f3ed2fa7e0cfa8c55e5694a576b4148c79390f0394e9e082b73d355acd8293d"
+    },
     "RU": {
       "bytes": 10101,
       "filename": "slotTunings-RU.plist",
