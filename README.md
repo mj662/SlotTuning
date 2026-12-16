@@ -68,7 +68,9 @@ names and promotion positions. To add Romania, provide reviewed native defaults
 as `slotTunings-RO.plist` in the source directory before preparing the export.
 The exporter discovers new two-letter country filenames; no app country-list or
 resource-membership update is needed for remote delivery. New countries still
-need all nine default records. The obsolete `slotTunings-AN.plist` is excluded.
+need all nine default records. Include podcasts in every set. Verify station
+playback and podcast episode audio before publication. CW, SX and BQ have
+separate remote presets. The obsolete `slotTunings-AN.plist` is excluded.
 
 Publish with the GitHub connector or the authenticated GitHub CLI. The CLI helper
 requires a **fresh empty output directory** and the reviewed trusted SlotTuning

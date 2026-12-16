@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>BQ</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio Voz di Bonaire 94.7 FM</string>
+				<key>station_ct</key>
+				<string>Bonaire - Radio Voz di Bonaire 94.7 FM - News &amp; music</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Voz</string>
+				<key>station_url</key>
+				<string>https://kadushi.westream.cloud/listen/vozdibonaire/xstream</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>The Voice of Saba 93.9 FM</string>
+				<key>station_ct</key>
+				<string>Saba - The Voice of Saba 93.9 FM - Community</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Saba Q</string>
+				<key>station_url</key>
+				<string>https://stream.sabaradio.com:8443/live</string>
+				<key>station_website</key>
+				<string>https://sabaradio.com/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Hema Ramsingh</string>
+			<key>collectionId</key>
+			<string>1728305327</string>
+			<key>collectionName</key>
+			<string>The Moreish Podcast: Caribbean History, Culture, and Cuisine</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Historian Stephanie Chalana Brown returns to talk with Hema about food and identity in the United States Virgin Islands. They explore the dishes that people have grown to expect on a Christmas plate, from black cake…</string>
+					<key>episodeDuration</key>
+					<integer>889</integer>
+					<key>episodeGUID</key>
+					<string>5145d97c-92fc-4e2a-a9f4-738366e088f7</string>
+					<key>episodePageURL</key>
+					<string>https://rss.com/podcasts/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/3384920</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c2/5c/d4/c25cd408-e720-de13-1948-82042639b601/mza_10681302139240480884.png/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://content.rss.com/episodes/372108/3384920/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/2026_12_04_18_11_18_e3d5f96b-bbe0-4253-94a3-abd92d5e4762.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796727600.0</real>
+					<key>title</key>
+					<string>Black Cake, Red Grout, and a Christmas Plate in the USVI</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Treslyn Vassel’s children’s book Nahliya and the Lady was inspired by her own story growing up in Guyana with her grandparents and aunts while her mother migrated to Canada to set up their new life. In this…</string>
+					<key>episodeDuration</key>
+					<integer>2966</integer>
+					<key>episodeGUID</key>
+					<string>94130824-548a-40a2-a113-0438ca0c862d</string>
+					<key>episodePageURL</key>
+					<string>https://rss.com/podcasts/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/3325775</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c2/5c/d4/c25cd408-e720-de13-1948-82042639b601/mza_10681302139240480884.png/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://content.rss.com/episodes/372108/3325775/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/2026_11_19_15_54_46_ed8155de-9c8d-49e9-8ac4-0f18ac7d6eff.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1795518000.0</real>
+					<key>title</key>
+					<string>The Journey to a New Home with Treslyn Vassel</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>What does it look like to eat well without leaving your culture at the table? Hema talks with Dr. Marissa Toussaint about Caribbean food, family traditions, and practical ways to care for your health while still…</string>
+					<key>episodeDuration</key>
+					<integer>3389</integer>
+					<key>episodeGUID</key>
+					<string>14fb04eb-aa23-4bcd-a33a-8c41c4ffa2d0</string>
+					<key>episodePageURL</key>
+					<string>https://rss.com/podcasts/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/3294254</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c2/5c/d4/c25cd408-e720-de13-1948-82042639b601/mza_10681302139240480884.png/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://content.rss.com/episodes/372108/3294254/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/2026_11_04_16_27_37_41324c5e-e1cf-42cb-907d-2676d250a4e9.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1794308400.0</real>
+					<key>title</key>
+					<string>Caribbean Food, Culture, and Health with Dr. Marissa Toussaint</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://media.rss.com/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/feed.xml</string>
+			<key>genres</key>
+			<array>
+				<string>History</string>
+				<string>Podcasts</string>
+				<string>Arts</string>
+				<string>Food</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c2/5c/d4/c25cd408-e720-de13-1948-82042639b601/mza_10681302139240480884.png/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-08T11:00:00Z</string>
+			<key>selectedName</key>
+			<string>Moreish</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Mega Hit FM 101.1</string>
+				<key>station_ct</key>
+				<string>Bonaire - Mega Hit FM 101.1 - Pop</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Mega Hit</string>
+				<key>station_url</key>
+				<string>https://megahitfm.krioyohosting.com:1012/stream</string>
+				<key>station_website</key>
+				<string>https://www.megahitfm.com/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Laser 101.1 FM</string>
+				<key>station_ct</key>
+				<string>Philipsburg - Laser 101.1 FM - Pop &amp; news</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Laser101</string>
+				<key>station_url</key>
+				<string>http://201.220.14.41:8060/channel7.mp3</string>
+				<key>station_website</key>
+				<string>https://laser101.fm/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Kurashi.Courage x ONBRAND.cw Productions</string>
+			<key>collectionId</key>
+			<string>1896766275</string>
+			<key>collectionName</key>
+			<string>Kurashi Podcast</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>ENG | In this clip, Jesmey shares the criticism and feedback she has received from participating in various competitions. Her advice? Remember who you are, stay true to your purpose, and muster the courage to overcome…</string>
+					<key>episodeDuration</key>
+					<integer>201</integer>
+					<key>episodeGUID</key>
+					<string>eeaac4e4-0dd9-4926-9eee-526fe66369fb</string>
+					<key>episodePageURL</key>
+					<string>https://podcasters.spotify.com/pod/show/onbrand-podcast2/episodes/Dont-Let-Critique-Tear-You-Down-----Jesmey-Zink-Angelista-e3klij3</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/54/36/be/5436be54-a771-3f11-4667-84f68d508bed/mza_9353408742035884464.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://anchor.fm/s/112c4eb64/podcast/play/121341987/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-11%2F425957555-44100-2-c9303378ca304.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1789560000.0</real>
+					<key>title</key>
+					<string>"Don’t Let Critique Tear You Down! " - Jesmey Zink Angelista</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Bon biní na Kurashi Podcast, un inisiativa di Kurashi.Courage! Den e episodio aki, host Angèle-Marie (di ⁨@onbrandpodcast⁩) ta sinta ku artista i kulturista Jesmey Zink Angelista (@jesmey.za). Den e episodio akí:…</string>
+					<key>episodeDuration</key>
+					<integer>2119</integer>
+					<key>episodeGUID</key>
+					<string>532f4cec-ab5f-4549-9bd1-4360d2bac4fa</string>
+					<key>episodePageURL</key>
+					<string>https://podcasters.spotify.com/pod/show/onbrand-podcast2/episodes/Tene-Papiamentu-na-BIDA----Jesmey-Zink-Angelista--Kurashi-Podcast--Ep--5-e3kli19</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/54/36/be/5436be54-a771-3f11-4667-84f68d508bed/mza_9353408742035884464.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://anchor.fm/s/112c4eb64/podcast/play/121341417/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-11%2F425957079-44100-2-7580e4d8085da.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1789128000.0</real>
+					<key>title</key>
+					<string>"Tene Papiamentu na BIDA!" - Jesmey Zink Angelista | Kurashi Podcast | Ep. 5</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>ENG | In this clip, nathanielhansonmusic shares how his upbringing and practice in gospel and jazz music have influenced the way he makes music. He notes how playing jazz music is about working together and finding…</string>
+					<key>episodeDuration</key>
+					<integer>191</integer>
+					<key>episodeGUID</key>
+					<string>9932641a-871e-4aaa-a4cc-6b18c4f9296a</string>
+					<key>episodePageURL</key>
+					<string>https://podcasters.spotify.com/pod/show/onbrand-podcast2/episodes/Finding-Harmony-In-The-Chaos-w-Nathaniel-Hanson-e3kl9vg</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/54/36/be/5436be54-a771-3f11-4667-84f68d508bed/mza_9353408742035884464.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://anchor.fm/s/112c4eb64/podcast/play/121333168/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-11%2F425945805-44100-2-8b7d31cb1dbb9.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1788350400.0</real>
+					<key>title</key>
+					<string>Finding Harmony In The Chaos w/ Nathaniel Hanson</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://anchor.fm/s/112c4eb64/podcast/rss</string>
+			<key>genres</key>
+			<array>
+				<string>Society &amp; Culture</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/54/36/be/5436be54-a771-3f11-4667-84f68d508bed/mza_9353408742035884464.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-09-16T12:00:00Z</string>
+			<key>selectedName</key>
+			<string>Kurashi</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Bon FM 102.7</string>
+				<key>station_ct</key>
+				<string>Bonaire - Bon FM 102.7 - Papiamentu news &amp; talk</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Bon FM</string>
+				<key>station_url</key>
+				<string>http://bonfm5.primcast.com:6482/;</string>
+				<key>station_website</key>
+				<string>https://www.bonfm.com/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Dolfijn FM 97.5</string>
+				<key>station_ct</key>
+				<string>Bonaire - Dolfijn FM 97.5 - Pop</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Dolfijn</string>
+				<key>station_url</key>
+				<string>https://radiostreamfm.com/radio/8030/dolfijnbon.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Danny van Haalen en Amanda Kuhuwael</string>
+			<key>collectionId</key>
+			<string>1732350457</string>
+			<key>collectionName</key>
+			<string>Bonaire on Air</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Een college van professor van Haalen over overzees spullen bestellen, gedaalde huurprijzen en de vraag of je als witte Nederlander op Bonaire de afschaffing van de slavernij meeviert op 1 juli. Een lekker volle…</string>
+					<key>episodeDuration</key>
+					<integer>1712</integer>
+					<key>episodeGUID</key>
+					<string>917c152b-76ac-4e99-81ab-471d91786735</string>
+					<key>episodePageURL</key>
+					<string>https://podcasters.spotify.com/pod/show/bonaire-on-air/episodes/Hoge-huurprijzen-a-kria-pia-e34ou3v</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/PodcastSource112/v4/7f/5d/41/7f5d4117-0edd-3edd-cb87-9525cc190592/0ddb977b-4961-46e1-be44-d2dcc76ec4ee.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://anchor.fm/s/f125f8e0/podcast/play/104674879/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-26%2F85b247f7-683f-2a0d-9c9b-006180bf1917.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1750950001.0</real>
+					<key>title</key>
+					<string>Hoge huurprijzen a kria pia!</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Hoera! Danny heeft goeie Caribische journalistiek gevonden! Maar what about representatie van de Caribische delen in de Nederlandse media? Amanda vindt daar wel wat van en klimt in de pen. Verder praten we over een…</string>
+					<key>episodeDuration</key>
+					<integer>996</integer>
+					<key>episodeGUID</key>
+					<string>cfdca533-cdcc-4b98-8286-aa3939bd005e</string>
+					<key>episodePageURL</key>
+					<string>https://podcasters.spotify.com/pod/show/bonaire-on-air/episodes/Return-of-the-Price-of-Paradise-e34fg4t</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/PodcastSource112/v4/7f/5d/41/7f5d4117-0edd-3edd-cb87-9525cc190592/0ddb977b-4961-46e1-be44-d2dcc76ec4ee.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://anchor.fm/s/f125f8e0/podcast/play/104365661/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-19%2F56c70e35-7c7c-e08c-5f80-8c2a73d84605.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1750344832.0</real>
+					<key>title</key>
+					<string>Return of the Price of Paradise</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Hoe zit de liefde van Bonaire voor Miss Verkiezingen in elkaar? Wat te doen met de plaag die Social Media Content heet? Danny stelt zijn wiskundig kennis ter beschikking aan de Horeca Prijzen Wetenschap</string>
+					<key>episodeDuration</key>
+					<integer>1269</integer>
+					<key>episodeGUID</key>
+					<string>8eb9e60b-60f0-49a0-a331-8dabd98e73cd</string>
+					<key>episodePageURL</key>
+					<string>https://podcasters.spotify.com/pod/show/bonaire-on-air/episodes/Miss-Verkiezingen-en-Horeca-Prijzen-Wetenschap-e345c7d</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/PodcastSource112/v4/7f/5d/41/7f5d4117-0edd-3edd-cb87-9525cc190592/0ddb977b-4961-46e1-be44-d2dcc76ec4ee.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://anchor.fm/s/f125f8e0/podcast/play/104033965/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-12%2Fcd3c85fe-1c5c-3d5f-1dd1-6940c27abc4d.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1749740400.0</real>
+					<key>title</key>
+					<string>Miss Verkiezingen en Horeca Prijzen Wetenschap</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://anchor.fm/s/f125f8e0/podcast/rss</string>
+			<key>genres</key>
+			<array>
+				<string>Places &amp; Travel</string>
+				<string>Podcasts</string>
+				<string>Society &amp; Culture</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/PodcastSource112/v4/7f/5d/41/7f5d4117-0edd-3edd-cb87-9525cc190592/0ddb977b-4961-46e1-be44-d2dcc76ec4ee.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2025-06-19T14:53:00Z</string>
+			<key>selectedName</key>
+			<string>Bon Air</string>
+		</dict>
+	</array>
+</dict>
+</plist>

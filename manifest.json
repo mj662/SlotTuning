@@ -21,6 +21,11 @@
       "filename": "slotTunings-BE.plist",
       "sha256": "861e0f184ff773a935fefef6ac97d0c04e9db80d0d7f07d3b0d668a7eb3cbcbf"
     },
+    "BQ": {
+      "bytes": 16684,
+      "filename": "slotTunings-BQ.plist",
+      "sha256": "989ce809770175dc86e77024470a8e23c4b568f51becd0f9555c39f8092938ff"
+    },
     "BR": {
       "bytes": 11795,
       "filename": "slotTunings-BR.plist",
@@ -40,6 +45,11 @@
       "bytes": 29252,
       "filename": "slotTunings-CN.plist",
       "sha256": "e5037e8bc91b46e9bce119e265168df2f0380770782bf16ab23bd9c7af245439"
+    },
+    "CW": {
+      "bytes": 16331,
+      "filename": "slotTunings-CW.plist",
+      "sha256": "2a8eebf852debd118a7450be05cb2fd3920e26ac6578d0cc96376011cff5ac5d"
     },
     "CZ": {
       "bytes": 24269,
@@ -120,6 +130,11 @@
       "bytes": 10101,
       "filename": "slotTunings-RU.plist",
       "sha256": "3e145404b6409a72d1929b777e70626846c503c8dda99dc9a7c51010d492e442"
+    },
+    "SX": {
+      "bytes": 15946,
+      "filename": "slotTunings-SX.plist",
+      "sha256": "e0f3ab030d79e2995f10b8d44047587246ca8cefe94d6a32d3d6c28f4572fb34"
     },
     "default": {
       "bytes": 43503,

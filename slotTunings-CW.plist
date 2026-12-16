@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>CW</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio Krioyo 89.7 FM</string>
+				<key>station_ct</key>
+				<string>Willemstad - Radio Krioyo 89.7 FM - Papiamentu</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Krioyo</string>
+				<key>station_url</key>
+				<string>https://radios.wakenext.com/listen/radio_kriyoyo_2/radio.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio Mas 99.7 FM</string>
+				<key>station_ct</key>
+				<string>Curaçao - Radio Mas 99.7 FM - Music</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Mas 99</string>
+				<key>station_url</key>
+				<string>https://kadushi.westream.cloud/listen/mas99/live</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Kurashi.Courage x ONBRAND.cw Productions</string>
+			<key>collectionId</key>
+			<string>1896766275</string>
+			<key>collectionName</key>
+			<string>Kurashi Podcast</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>ENG | In this clip, Jesmey shares the criticism and feedback she has received from participating in various competitions. Her advice? Remember who you are, stay true to your purpose, and muster the courage to overcome…</string>
+					<key>episodeDuration</key>
+					<integer>201</integer>
+					<key>episodeGUID</key>
+					<string>eeaac4e4-0dd9-4926-9eee-526fe66369fb</string>
+					<key>episodePageURL</key>
+					<string>https://podcasters.spotify.com/pod/show/onbrand-podcast2/episodes/Dont-Let-Critique-Tear-You-Down-----Jesmey-Zink-Angelista-e3klij3</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/54/36/be/5436be54-a771-3f11-4667-84f68d508bed/mza_9353408742035884464.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://anchor.fm/s/112c4eb64/podcast/play/121341987/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-11%2F425957555-44100-2-c9303378ca304.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1789560000.0</real>
+					<key>title</key>
+					<string>"Don’t Let Critique Tear You Down! " - Jesmey Zink Angelista</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Bon biní na Kurashi Podcast, un inisiativa di Kurashi.Courage! Den e episodio aki, host Angèle-Marie (di ⁨@onbrandpodcast⁩) ta sinta ku artista i kulturista Jesmey Zink Angelista (@jesmey.za). Den e episodio akí:…</string>
+					<key>episodeDuration</key>
+					<integer>2119</integer>
+					<key>episodeGUID</key>
+					<string>532f4cec-ab5f-4549-9bd1-4360d2bac4fa</string>
+					<key>episodePageURL</key>
+					<string>https://podcasters.spotify.com/pod/show/onbrand-podcast2/episodes/Tene-Papiamentu-na-BIDA----Jesmey-Zink-Angelista--Kurashi-Podcast--Ep--5-e3kli19</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/54/36/be/5436be54-a771-3f11-4667-84f68d508bed/mza_9353408742035884464.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://anchor.fm/s/112c4eb64/podcast/play/121341417/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-11%2F425957079-44100-2-7580e4d8085da.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1789128000.0</real>
+					<key>title</key>
+					<string>"Tene Papiamentu na BIDA!" - Jesmey Zink Angelista | Kurashi Podcast | Ep. 5</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>ENG | In this clip, nathanielhansonmusic shares how his upbringing and practice in gospel and jazz music have influenced the way he makes music. He notes how playing jazz music is about working together and finding…</string>
+					<key>episodeDuration</key>
+					<integer>191</integer>
+					<key>episodeGUID</key>
+					<string>9932641a-871e-4aaa-a4cc-6b18c4f9296a</string>
+					<key>episodePageURL</key>
+					<string>https://podcasters.spotify.com/pod/show/onbrand-podcast2/episodes/Finding-Harmony-In-The-Chaos-w-Nathaniel-Hanson-e3kl9vg</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/54/36/be/5436be54-a771-3f11-4667-84f68d508bed/mza_9353408742035884464.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://anchor.fm/s/112c4eb64/podcast/play/121333168/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-11%2F425945805-44100-2-8b7d31cb1dbb9.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1788350400.0</real>
+					<key>title</key>
+					<string>Finding Harmony In The Chaos w/ Nathaniel Hanson</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://anchor.fm/s/112c4eb64/podcast/rss</string>
+			<key>genres</key>
+			<array>
+				<string>Society &amp; Culture</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/54/36/be/5436be54-a771-3f11-4667-84f68d508bed/mza_9353408742035884464.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-09-16T12:00:00Z</string>
+			<key>selectedName</key>
+			<string>Kurashi</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Dolfijn FM 97.3</string>
+				<key>station_ct</key>
+				<string>Curaçao - Dolfijn FM 97.3 - Pop</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Dolfijn</string>
+				<key>station_url</key>
+				<string>https://radiostreamfm.com/radio/8130/radio.mp3;</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Curaçao.nu</string>
+				<key>station_ct</key>
+				<string>Curaçao - Curaçao.nu - News &amp; music</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Curaçao</string>
+				<key>station_url</key>
+				<string>https://media.hostin.live/audio/curacaonu.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Hema Ramsingh</string>
+			<key>collectionId</key>
+			<string>1728305327</string>
+			<key>collectionName</key>
+			<string>The Moreish Podcast: Caribbean History, Culture, and Cuisine</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Historian Stephanie Chalana Brown returns to talk with Hema about food and identity in the United States Virgin Islands. They explore the dishes that people have grown to expect on a Christmas plate, from black cake…</string>
+					<key>episodeDuration</key>
+					<integer>889</integer>
+					<key>episodeGUID</key>
+					<string>5145d97c-92fc-4e2a-a9f4-738366e088f7</string>
+					<key>episodePageURL</key>
+					<string>https://rss.com/podcasts/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/3384920</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c2/5c/d4/c25cd408-e720-de13-1948-82042639b601/mza_10681302139240480884.png/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://content.rss.com/episodes/372108/3384920/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/2026_12_04_18_11_18_e3d5f96b-bbe0-4253-94a3-abd92d5e4762.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796727600.0</real>
+					<key>title</key>
+					<string>Black Cake, Red Grout, and a Christmas Plate in the USVI</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Treslyn Vassel’s children’s book Nahliya and the Lady was inspired by her own story growing up in Guyana with her grandparents and aunts while her mother migrated to Canada to set up their new life. In this…</string>
+					<key>episodeDuration</key>
+					<integer>2966</integer>
+					<key>episodeGUID</key>
+					<string>94130824-548a-40a2-a113-0438ca0c862d</string>
+					<key>episodePageURL</key>
+					<string>https://rss.com/podcasts/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/3325775</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c2/5c/d4/c25cd408-e720-de13-1948-82042639b601/mza_10681302139240480884.png/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://content.rss.com/episodes/372108/3325775/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/2026_11_19_15_54_46_ed8155de-9c8d-49e9-8ac4-0f18ac7d6eff.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1795518000.0</real>
+					<key>title</key>
+					<string>The Journey to a New Home with Treslyn Vassel</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>What does it look like to eat well without leaving your culture at the table? Hema talks with Dr. Marissa Toussaint about Caribbean food, family traditions, and practical ways to care for your health while still…</string>
+					<key>episodeDuration</key>
+					<integer>3389</integer>
+					<key>episodeGUID</key>
+					<string>14fb04eb-aa23-4bcd-a33a-8c41c4ffa2d0</string>
+					<key>episodePageURL</key>
+					<string>https://rss.com/podcasts/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/3294254</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c2/5c/d4/c25cd408-e720-de13-1948-82042639b601/mza_10681302139240480884.png/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://content.rss.com/episodes/372108/3294254/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/2026_11_04_16_27_37_41324c5e-e1cf-42cb-907d-2676d250a4e9.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1794308400.0</real>
+					<key>title</key>
+					<string>Caribbean Food, Culture, and Health with Dr. Marissa Toussaint</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://media.rss.com/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/feed.xml</string>
+			<key>genres</key>
+			<array>
+				<string>History</string>
+				<string>Podcasts</string>
+				<string>Arts</string>
+				<string>Food</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c2/5c/d4/c25cd408-e720-de13-1948-82042639b601/mza_10681302139240480884.png/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-08T11:00:00Z</string>
+			<key>selectedName</key>
+			<string>Moreish</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio Active 104.5 FM</string>
+				<key>station_ct</key>
+				<string>Curaçao - Radio Active 104.5 FM - Music</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Active</string>
+				<key>station_url</key>
+				<string>https://kadushi.westream.cloud/listen/radioactive/RadioActive</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Paradise FM 103.1</string>
+				<key>station_ct</key>
+				<string>Curaçao - Paradise FM 103.1 - Pop</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Paradise</string>
+				<key>station_url</key>
+				<string>https://stream.paradisefm.cw/ParadiseFM</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>UIT DE KUNST</string>
+			<key>collectionId</key>
+			<string>1881172098</string>
+			<key>collectionName</key>
+			<string>UIT DE KUNST: een programma boordevol Kunst &amp; Cultuur op Curaçao</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Voor de laatste uitzending van dit zesde seizoen van UIT DE KUNST sluiten Mishane &amp; Wiene af met een bijzonder en ontroerend gesprek met schrijver, presentator en auteur Milouska Meulens en met Raaf Hekkema van het…</string>
+					<key>episodeDuration</key>
+					<integer>1794</integer>
+					<key>episodeGUID</key>
+					<string>7261db5e-12ac-404e-a8e3-711cdc1b05d7</string>
+					<key>episodePageURL</key>
+					<string>https://rss.com/podcasts/uitdekunst-kunst-en-cultuur-op-curacao/2958597</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3a/bf/b2/3abfb2b8-897d-ad8c-7e06-df093e7f2531/mza_12370502119336231165.png/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://content.rss.com/episodes/310808/2958597/uitdekunst-kunst-en-cultuur-op-curacao/2026_07_02_01_29_00_2369558b-17c5-42e3-9491-15e70ee9c08a.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1782955747.0</real>
+					<key>title</key>
+					<string>UIT DE KUNST: Atardi in de Diaspora – thuis tussen twee werelden</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>In deze aflevering van UIT DE KUNST spreken Mishane &amp; Wiene met schrijver, psycholoog en jurist Richeline Joe over haar tweetalige bundel Levensketen / Kadena di Bida , een bijzondere verzameling van verhalen,…</string>
+					<key>episodeDuration</key>
+					<integer>1743</integer>
+					<key>episodeGUID</key>
+					<string>03e52d48-9262-4f78-9ebd-25c2fa75c48a</string>
+					<key>episodePageURL</key>
+					<string>https://rss.com/podcasts/uitdekunst-kunst-en-cultuur-op-curacao/2932782</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3a/bf/b2/3abfb2b8-897d-ad8c-7e06-df093e7f2531/mza_12370502119336231165.png/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://content.rss.com/episodes/310808/2932782/uitdekunst-kunst-en-cultuur-op-curacao/2026_06_21_20_20_49_d6884084-a4a2-4e51-82a6-966599706010.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1782073254.0</real>
+					<key>title</key>
+					<string>UIT DE KUNST: Richeline Joe en de schakels van het leven</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>In deze aflevering van UIT DE KUNST gaan Mishane &amp; Wiene in gesprek met beeldend kunstenaar Herman van Bergen , de bedenker van een van de meest iconische kunstwerken van Curaçao: de Kathedraal van Doornen . We…</string>
+					<key>episodeDuration</key>
+					<integer>1763</integer>
+					<key>episodeGUID</key>
+					<string>b613c9c0-bd55-4d56-bee4-846323235d5c</string>
+					<key>episodePageURL</key>
+					<string>https://rss.com/podcasts/uitdekunst-kunst-en-cultuur-op-curacao/2924022</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3a/bf/b2/3abfb2b8-897d-ad8c-7e06-df093e7f2531/mza_12370502119336231165.png/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://content.rss.com/episodes/310808/2924022/uitdekunst-kunst-en-cultuur-op-curacao/2026_06_18_23_04_07_81454ded-23bd-4fb2-8a51-82cbee92e51e.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1781742541.0</real>
+					<key>title</key>
+					<string>UIT DE KUNST: Herman van Bergen en de Blue Wave van de Kathedraal van Doornen 💙</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://media.rss.com/uitdekunst-kunst-en-cultuur-op-curacao/feed.xml</string>
+			<key>genres</key>
+			<array>
+				<string>Arts</string>
+				<string>Podcasts</string>
+				<string>Society &amp; Culture</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/3a/bf/b2/3abfb2b8-897d-ad8c-7e06-df093e7f2531/mza_12370502119336231165.png/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-07-02T01:29:00Z</string>
+			<key>selectedName</key>
+			<string>Kunst</string>
+		</dict>
+	</array>
+</dict>
+</plist>

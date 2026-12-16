@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>SX</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Island 92 (91.9 FM)</string>
+				<key>station_ct</key>
+				<string>Sint Maarten - Island 92 (91.9 FM) - Rock &amp; blues</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Island92</string>
+				<key>station_url</key>
+				<string>https://ais-sa1.streamon.fm/7338_48k.aac</string>
+				<key>station_website</key>
+				<string>https://island92.com/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>PJD2 102.7 FM Voice of St. Maarten</string>
+				<key>station_ct</key>
+				<string>Philipsburg - PJD2 102.7 FM Voice of St. Maarten - News &amp; talk</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>PJD2</string>
+				<key>station_url</key>
+				<string>https://pjd2radiofm.radioca.st/stream</string>
+				<key>station_website</key>
+				<string>https://pjd2radiosxm.com/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Alexandria Miller</string>
+			<key>collectionId</key>
+			<string>1549330838</string>
+			<key>collectionName</key>
+			<string>Strictly Facts: A Guide to Caribbean History and Culture</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Send us a text message and tell us your thoughts. Cricket in the Caribbean starts as a lesson in empire and ends up as a language of freedom. We dig into how a sport introduced through British colonialism mirrors the…</string>
+					<key>episodeDuration</key>
+					<integer>3406</integer>
+					<key>episodeGUID</key>
+					<string>Buzzsprout-20239878</string>
+					<key>episodePageURL</key>
+					<string>https://podcasts.apple.com/us/podcast/strictly-facts-a-guide-to-caribbean-history-and-culture/id1549330838?uo=4</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/90/9c/4a/909c4ad6-5446-54a5-b30c-6e5a845df064/mza_12708976356201414310.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://www.buzzsprout.com/1562981/episodes/20239878-how-cricket-became-caribbean-resistance-and-pride-with-machel-hewitt.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796792400.0</real>
+					<key>title</key>
+					<string>How Cricket Became Caribbean Resistance And Pride with Machel Hewitt</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Send us a text message and tell us your thoughts. Christmas in the Caribbean isn’t a single tradition; it’s a whole season of sound, street parades, early morning gatherings, and food that carries centuries of…</string>
+					<key>episodeDuration</key>
+					<integer>361</integer>
+					<key>episodeGUID</key>
+					<string>Buzzsprout-19870278</string>
+					<key>episodePageURL</key>
+					<string>https://podcasts.apple.com/us/podcast/strictly-facts-a-guide-to-caribbean-history-and-culture/id1549330838?uo=4</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/90/9c/4a/909c4ad6-5446-54a5-b30c-6e5a845df064/mza_12708976356201414310.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://www.buzzsprout.com/1562981/episodes/19870278-throwback-what-caribbean-holidays-reveal-about-identity.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1795582800.0</real>
+					<key>title</key>
+					<string>*Throwback* What Caribbean Holidays Reveal About Identity</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Send us a text message and tell us your thoughts. In today's episode, we go to British Guiana, now Guyana, to follow a hard truth after emancipation: when plantation owners and colonial officials lost legal ownership…</string>
+					<key>episodeDuration</key>
+					<integer>3476</integer>
+					<key>episodeGUID</key>
+					<string>Buzzsprout-19854296</string>
+					<key>episodePageURL</key>
+					<string>https://podcasts.apple.com/us/podcast/strictly-facts-a-guide-to-caribbean-history-and-culture/id1549330838?uo=4</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/90/9c/4a/909c4ad6-5446-54a5-b30c-6e5a845df064/mza_12708976356201414310.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://www.buzzsprout.com/1562981/episodes/19854296-how-british-guiana-turned-jails-into-a-labor-system-with-dr-estherine-adams.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1794373200.0</real>
+					<key>title</key>
+					<string>How British Guiana Turned Jails Into A Labor System with Dr. Estherine Adams</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://rss.buzzsprout.com/1562981.rss</string>
+			<key>genres</key>
+			<array>
+				<string>Education</string>
+				<string>Podcasts</string>
+				<string>History</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/90/9c/4a/909c4ad6-5446-54a5-b30c-6e5a845df064/mza_12708976356201414310.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-09T05:00:00Z</string>
+			<key>selectedName</key>
+			<string>Facts</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Laser 101.1 FM</string>
+				<key>station_ct</key>
+				<string>Philipsburg - Laser 101.1 FM - Pop &amp; news</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Laser101</string>
+				<key>station_url</key>
+				<string>http://201.220.14.41:8060/channel7.mp3</string>
+				<key>station_website</key>
+				<string>https://laser101.fm/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Tropixx 105.5 FM</string>
+				<key>station_ct</key>
+				<string>Philipsburg - Tropixx 105.5 FM - Caribbean music</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Tropixx</string>
+				<key>station_url</key>
+				<string>http://201.220.14.41:8060/channel2.mp3</string>
+				<key>station_website</key>
+				<string>https://tropixx.fm/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Hema Ramsingh</string>
+			<key>collectionId</key>
+			<string>1728305327</string>
+			<key>collectionName</key>
+			<string>The Moreish Podcast: Caribbean History, Culture, and Cuisine</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Historian Stephanie Chalana Brown returns to talk with Hema about food and identity in the United States Virgin Islands. They explore the dishes that people have grown to expect on a Christmas plate, from black cake…</string>
+					<key>episodeDuration</key>
+					<integer>889</integer>
+					<key>episodeGUID</key>
+					<string>5145d97c-92fc-4e2a-a9f4-738366e088f7</string>
+					<key>episodePageURL</key>
+					<string>https://rss.com/podcasts/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/3384920</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c2/5c/d4/c25cd408-e720-de13-1948-82042639b601/mza_10681302139240480884.png/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://content.rss.com/episodes/372108/3384920/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/2026_12_04_18_11_18_e3d5f96b-bbe0-4253-94a3-abd92d5e4762.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796727600.0</real>
+					<key>title</key>
+					<string>Black Cake, Red Grout, and a Christmas Plate in the USVI</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Treslyn Vassel’s children’s book Nahliya and the Lady was inspired by her own story growing up in Guyana with her grandparents and aunts while her mother migrated to Canada to set up their new life. In this…</string>
+					<key>episodeDuration</key>
+					<integer>2966</integer>
+					<key>episodeGUID</key>
+					<string>94130824-548a-40a2-a113-0438ca0c862d</string>
+					<key>episodePageURL</key>
+					<string>https://rss.com/podcasts/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/3325775</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c2/5c/d4/c25cd408-e720-de13-1948-82042639b601/mza_10681302139240480884.png/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://content.rss.com/episodes/372108/3325775/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/2026_11_19_15_54_46_ed8155de-9c8d-49e9-8ac4-0f18ac7d6eff.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1795518000.0</real>
+					<key>title</key>
+					<string>The Journey to a New Home with Treslyn Vassel</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>What does it look like to eat well without leaving your culture at the table? Hema talks with Dr. Marissa Toussaint about Caribbean food, family traditions, and practical ways to care for your health while still…</string>
+					<key>episodeDuration</key>
+					<integer>3389</integer>
+					<key>episodeGUID</key>
+					<string>14fb04eb-aa23-4bcd-a33a-8c41c4ffa2d0</string>
+					<key>episodePageURL</key>
+					<string>https://rss.com/podcasts/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/3294254</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c2/5c/d4/c25cd408-e720-de13-1948-82042639b601/mza_10681302139240480884.png/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://content.rss.com/episodes/372108/3294254/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/2026_11_04_16_27_37_41324c5e-e1cf-42cb-907d-2676d250a4e9.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1794308400.0</real>
+					<key>title</key>
+					<string>Caribbean Food, Culture, and Health with Dr. Marissa Toussaint</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://media.rss.com/the-moreish-podcast-caribbeanhistory-culture-and-cuisine/feed.xml</string>
+			<key>genres</key>
+			<array>
+				<string>History</string>
+				<string>Podcasts</string>
+				<string>Arts</string>
+				<string>Food</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c2/5c/d4/c25cd408-e720-de13-1948-82042639b601/mza_10681302139240480884.png/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-08T11:00:00Z</string>
+			<key>selectedName</key>
+			<string>Moreish</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Pearl FM 98.1</string>
+				<key>station_ct</key>
+				<string>Philipsburg - Pearl FM 98.1 - News &amp; music</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Pearl</string>
+				<key>station_url</key>
+				<string>http://201.220.14.41:8060/channel6.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>X104.3 FM</string>
+				<key>station_ct</key>
+				<string>Philipsburg - X104.3 FM - Top 40</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>X104.3</string>
+				<key>station_url</key>
+				<string>https://streamcontrol.net:8444/s/16520</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Sint Maarten Expert</string>
+			<key>collectionId</key>
+			<string>6794903474</string>
+			<key>collectionName</key>
+			<string>Villa Notes: St Maarten</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>The Dutch side's busy heart: the lagoon and its yachts, the drawbridge ritual, the restaurant strip, and the long beach everyone underrates before ten in the morning.</string>
+					<key>episodeDuration</key>
+					<integer>141</integer>
+					<key>episodeGUID</key>
+					<string>https://permalink.castos.com/podcast/71139/episode/2548190</string>
+					<key>episodePageURL</key>
+					<string>https://sintmaartenvillas.com/</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/37/d1/16/37d116d7-6ce3-d7b6-2698-97ec9ed2231b/mza_4881968407898725266.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://episodes.castos.com/65960c4073d5c6-59428879/2548190/c1e-k18gmfd1d23a941kj-jpk3p762tg9x-tbxbpb.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1785087147.0</real>
+					<key>title</key>
+					<string>Simpson Bay: Living in the Middle of Everything</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>The lowlands of the French side: three quiet beaches, gated calm, and sunsets that go straight into the sea. Who Terres Basses is for — and who would be happier elsewhere.</string>
+					<key>episodeDuration</key>
+					<integer>137</integer>
+					<key>episodeGUID</key>
+					<string>https://permalink.castos.com/podcast/71139/episode/2548189</string>
+					<key>episodePageURL</key>
+					<string>https://sintmaartenvillas.com/</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/37/d1/16/37d116d7-6ce3-d7b6-2698-97ec9ed2231b/mza_4881968407898725266.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://episodes.castos.com/65960c4073d5c6-59428879/2548189/c1e-7wo6qhvnvoxhd6vnx-dmd2m88rh13q-gyz27y.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1785087111.0</real>
+					<key>title</key>
+					<string>Terres Basses: The Quiet Side of Luxury</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>A first feel for the island: mornings on the terrace, the two speeds of St Maarten, and why villa days here are so easy to get used to.</string>
+					<key>episodeDuration</key>
+					<integer>127</integer>
+					<key>episodeGUID</key>
+					<string>https://permalink.castos.com/podcast/71139/episode/2548188</string>
+					<key>episodePageURL</key>
+					<string>https://sintmaartenvillas.com/</string>
+					<key>image</key>
+					<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/37/d1/16/37d116d7-6ce3-d7b6-2698-97ec9ed2231b/mza_4881968407898725266.jpg/600x600bb.jpg</string>
+					<key>link</key>
+					<string>https://episodes.castos.com/65960c4073d5c6-59428879/2548188/c1e-52w65f73725s0xm3v-25o45x34b919-cvfc9d.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1785087089.0</real>
+					<key>title</key>
+					<string>What Villa Life on St Maarten Actually Feels Like</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.castos.com/7x3w3</string>
+			<key>genres</key>
+			<array>
+				<string>Places &amp; Travel</string>
+				<string>Podcasts</string>
+				<string>Society &amp; Culture</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/37/d1/16/37d116d7-6ce3-d7b6-2698-97ec9ed2231b/mza_4881968407898725266.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-07-26T17:32:00Z</string>
+			<key>selectedName</key>
+			<string>Villa</string>
+		</dict>
+	</array>
+</dict>
+</plist>
