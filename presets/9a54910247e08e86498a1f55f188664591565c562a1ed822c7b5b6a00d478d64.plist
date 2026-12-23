@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>ES</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Chilli FM 91.5</string>
+				<key>station_ct</key>
+				<string>Marbella-Chilli FM-Pop/Dance</string>
+				<key>station_id</key>
+				<string>7411</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Chilli FM 91.5</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Spain South</string>
+				<key>station_source_genre_id</key>
+				<string>164</string>
+				<key>station_source_row_id</key>
+				<string>7411</string>
+				<key>station_url</key>
+				<string>https://stream.aiir.com/gzsyvjpqs4svv</string>
+				<key>station_website</key>
+				<string>https://chilli.fm/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>COPE</string>
+			<key>collectionId</key>
+			<string>1146392357</string>
+			<key>collectionName</key>
+			<string>El Partidazo de COPE</string>
+			<key>episodes</key>
+			<array/>
+			<key>feedUrl</key>
+			<string>https://www.cope.es/api/es/programas/el-partidazo-de-cope/audios/rss.xml</string>
+			<key>genres</key>
+			<array>
+				<string>Deportes</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2b/ff/79/2bff79dc-47a2-c0aa-3c3e-6bffb9ad05fa/mza_1324441205997066202.jpeg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-02</string>
+			<key>selectedName</key>
+			<string>El Partidazo de COPE</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Flaix FM</string>
+				<key>station_ct</key>
+				<string>Barcelona</string>
+				<key>station_id</key>
+				<string>3092</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Flaix FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Spain Catalan</string>
+				<key>station_source_genre_id</key>
+				<string>162</string>
+				<key>station_source_row_id</key>
+				<string>3092</string>
+				<key>station_url</key>
+				<string>https://stream.flaixfm.cat/icecast</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Ràdio Olot</string>
+				<key>station_ct</key>
+				<string>Olot</string>
+				<key>station_id</key>
+				<string>3139</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Ràdio Olot</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Spain Catalan</string>
+				<key>station_source_genre_id</key>
+				<string>162</string>
+				<key>station_source_row_id</key>
+				<string>3139</string>
+				<key>station_url</key>
+				<string>http://chrome.frilab.com:8000/radiolot</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>RAC 1</string>
+				<key>station_ct</key>
+				<string>Barcelona</string>
+				<key>station_id</key>
+				<string>3121</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>RAC 1</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Spain Catalan</string>
+				<key>station_source_genre_id</key>
+				<string>162</string>
+				<key>station_source_row_id</key>
+				<string>3121</string>
+				<key>station_url</key>
+				<string>https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_1.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Radio Balear</string>
+				<key>station_ct</key>
+				<string>Palma</string>
+				<key>station_id</key>
+				<string>3126</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Radio Balear</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Spain Catalan</string>
+				<key>station_source_genre_id</key>
+				<string>162</string>
+				<key>station_source_row_id</key>
+				<string>3126</string>
+				<key>station_url</key>
+				<string>http://stream2.beatproducciones.com:8076/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Clara Tiscar</string>
+			<key>collectionId</key>
+			<string>1549358657</string>
+			<key>collectionName</key>
+			<string>Criminopatía</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Yalennys y su hermana Yairet vuelven a casa después de una noche de fiesta cuando tienen un accidente con el coche. Un chico detiene su coche para prestarles su teléfono y ellas llaman a Luis, que llega hasta allí con su amigo Juanma. Yalennys y Juanma van a casa de las chicas para conseguir el teléfono de Yairet, que tiene apuntado el número del seguro. Mientras, Yairet y Luis esperan junto al coche accidentado... Pero Yalennys y Juanma no regresan.Más información en el blog: ⁠⁠⁠⁠https://criminopatia.com/155-yalennys-valero-y-juan-manuel-mata-el-doble-crimen-de-calig-parte-1¡Hazte fan de Criminopatía! Tendrás dos nuevos episodios exclusivos cada mes, todos los meses del año. Además, podrás escuchar todos los episodios públicos sin publicidad: ⁠⁠⁠⁠http://criminopatia.com/fans⁠⁠⁠⁠Y síguenos en redes en @criminopatia.Learn more about your ad choices. Visit megaphone.fm/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>3173</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/47d35962-4398-11f1-8917-dfb7131c8d53/image/935bcc005e3450666277c0bb8ca46157.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/ASCCT1342444791.mp3?updated=1777446515</string>
+					<key>publishedEpoch</key>
+					<real>1777521600.0</real>
+					<key>title</key>
+					<string>155. Yalennys Valero y Juan Manuel Mata, el doble crimen de Càlig - Parte 1</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Maria era solo una niña cuando una adivina auguró su futuro: tendría una hija muy famosa que sería reconocida a nivel mundial. Dos décadas más tarde y fruto de su segundo matrimonio, nace Natalia Nikolaevna Zakharenko, que debuta como actriz con tan solo 4 años y a la que dos productores bautizan como Natalie Wood para que sea más fácil de recordar. Natalie no tarda en alcanzar la fama, pero no es lo único que aquella adivina vaticinó: también aseguró que moriría ahogada en aguas profundas.Más información en el blog: ⁠⁠⁠https://criminopatia.com/154-natalie-wood¡Hazte fan de Criminopatía! Tendrás dos nuevos episodios exclusivos cada mes, todos los meses del año. Además, podrás escuchar todos los episodios públicos sin publicidad: ⁠⁠⁠http://criminopatia.com/fans⁠⁠⁠Y síguenos en redes en @criminopatia.Learn more about your ad choices. Visit megaphone.fm/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>3762</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/3f271a5c-38d4-11f1-a6e1-732ecf5781a3/image/2b50d86d42e2e45f65512e966db4bf30.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/ASCCT1227877740.mp3?updated=1776264410</string>
+					<key>publishedEpoch</key>
+					<real>1776312000.0</real>
+					<key>title</key>
+					<string>154. Natalie Wood, la profecía cumplida</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Después de varias visitas al hospital, un médico decide que es mejor que Isidre, de 5 años, se quede ingresado unos días. Dolors, su hermana de 17 años, pasa la noche del domingo 4 de septiembre de 1988 con él, pero cuando la enfermera pasa a revisar a Isidre a las 06:00h. de la mañana, ninguno de los dos hermanos está en la habitación.Más información en el blog: ⁠⁠https://criminopatia.com/153-isidre-y-dolors-orrit¡Hazte fan de Criminopatía! Tendrás dos nuevos episodios exclusivos cada mes, todos los meses del año. Además, podrás escuchar todos los episodios públicos sin publicidad: ⁠⁠http://criminopatia.com/fans⁠⁠Y síguenos en redes en @criminopatia.Learn more about your ad choices. Visit megaphone.fm/adchoices</string>
+					<key>episodeDuration</key>
+					<integer>3423</integer>
+					<key>image</key>
+					<string>https://megaphone.imgix.net/podcasts/6880463e-2d9f-11f1-bdad-2fd1858cc3d7/image/1ff79cf867377b2356b577cdad7c7c4d.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</string>
+					<key>link</key>
+					<string>https://traffic.megaphone.fm/ASCCT7256146039.mp3?updated=1775030847</string>
+					<key>publishedEpoch</key>
+					<real>1775102400.0</real>
+					<key>title</key>
+					<string>153. Isidre y Dolors Òrrit, desaparecidos en un hospital</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.megaphone.fm/ASCCT6415418901</string>
+			<key>genres</key>
+			<array>
+				<string>Crímenes reales</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/fa/4f/a8/fa4fa872-18f8-136b-29e2-bf1d3ed8d81c/mza_5100316931390661597.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-04-29</string>
+			<key>selectedName</key>
+			<string>Criminopatía</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Los 40</string>
+				<key>station_ct</key>
+				<string>Madrid-Pop Hits</string>
+				<key>station_id</key>
+				<string>6706</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Los 40</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Spain Natl</string>
+				<key>station_source_genre_id</key>
+				<string>68</string>
+				<key>station_source_row_id</key>
+				<string>6706</string>
+				<key>station_url</key>
+				<string>https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>OndaCero</string>
+			<key>collectionId</key>
+			<string>983656582</string>
+			<key>collectionName</key>
+			<string>Más de uno</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Es imposible no ser de Patti Smith, galardonada con el Premio Princesa de Asturias de las Artes. Patti no es sólo música, es literatura, es poesía y es arte puro. Fue una niña que aterrizó en Nueva York y que trabajó en librerías, donde dormía, porque vivía sumida en una pobreza extrema. Una muchacha fascinada por Keith Richards, al que imitaba a la hora de vestir. Se subía a los escenarios para hacer recitales de poesía y de repente, en 1975, se reveló como una artista global.</string>
+					<key>episodeDuration</key>
+					<integer>572</integer>
+					<key>image</key>
+					<string>https://image.ondacero.es/clipping/cmsimages01/2017/06/23/6C34F613-C685-4A21-A9CA-00FA95399C64/default.jpg</string>
+					<key>link</key>
+					<string>https://triton-vod.ondacero.es/?programa=ATRESMEDIA_MAS_DE_UNO_P&amp;origen=/mp_audios4/2026/05/01/D35F6986-D515-4267-8F2B-EE6CC162D88F/D35F6986-D515-4267-8F2B-EE6CC162D88F.mp3&amp;audioId=69f489199c451100074ccbcf</string>
+					<key>publishedEpoch</key>
+					<real>1777633561.0</real>
+					<key>title</key>
+					<string>Patti Smith, arte puro</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>El incendio del antiguo Alcázar. El motín de Esquilache. El levantamiento del 2 de mayo. El entierro de la sardina. O Carmen Thyssen, sin ir más lejos, encadenada a un árbol más que centenario de una avenida centenaria, arteria artística madrileña. La condición universal del Museo del Prado no invalida su arraiga local en la capital de España y las historias matritenses que lo componen y explican. Con estos argumentos se publica ‘Madrid en el Prado’, de Sonia Taravilla, una guía para visitantes a la gran pinacoteca nacional pero llena de pasajes urbanos e históricos, como una suerte de paseo por la capital del reino de ayer y de hoy. Han leído este libro, este 1 de mayo, Rubén Amón, Rosa Belmonte, Sergio del Molino y Nacho Vigalondo. Además, recomendamos libros para este puente. Y Vigalondo prescribe la serie de estreno ‘Yo siempre a veces’, producida por Los Javis.</string>
+					<key>episodeDuration</key>
+					<integer>2266</integer>
+					<key>image</key>
+					<string>https://image.ondacero.es/clipping/cmsimages01/2024/04/12/BFC639BC-969A-4D72-B05D-FE4456E2C28C/imagen-archivo-persona-observando-cuadro-familia-carlos-goya-museo-prado_default.jpg</string>
+					<key>link</key>
+					<string>https://triton-vod.ondacero.es/?programa=ATRESMEDIA_MAS_DE_UNO_P&amp;origen=/mp_audios4/2026/05/01/B509A5EF-256C-4BEF-BA8F-C5CC98C3082C/B509A5EF-256C-4BEF-BA8F-C5CC98C3082C.mp3&amp;audioId=69f487d0cdc20b0007b33f7d</string>
+					<key>publishedEpoch</key>
+					<real>1777633232.0</real>
+					<key>title</key>
+					<string>La Cultureta 12x32: Un lugar muy madrileño llamado Museo del Prado</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Nuestro chef Robin Food, nos enseña a preparar una riquísima crema de cuajada de coco y chocolate blanco. Además, charlamos con José Iglesias de 'El rincón de Baro', un bar de Zaragoza que se ha hecho viral por tener tortillas creativas y con miles de sabores: tortilla de patata con callos, con chocolate, etc, cada día elabora al menos media docena de tortillas diferentes.</string>
+					<key>episodeDuration</key>
+					<integer>2428</integer>
+					<key>image</key>
+					<string>https://image.ondacero.es/clipping/cmsimages02/2026/05/01/0BF41A34-A60D-4163-92CA-FC13D18B0C68/crema-cuajada-coco-chocolate-blanco_default.jpg</string>
+					<key>link</key>
+					<string>https://triton-vod.ondacero.es/?programa=ATRESMEDIA_MAS_DE_UNO_P&amp;origen=/mp_audios4/2026/05/01/1E50BDF4-D59C-4A88-BED4-12CFF725049E/1E50BDF4-D59C-4A88-BED4-12CFF725049E.mp3&amp;audioId=69f486a98a66b0e49de61f68</string>
+					<key>publishedEpoch</key>
+					<real>1777632937.0</real>
+					<key>title</key>
+					<string>La receta de Robin Food para preparar una crema cuajada de coco y chocolate blanco</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://www.ondacero.es/rss/podcast/mount/ATRESMEDIA_MAS_DE_UNO_P/fastly</string>
+			<key>genres</key>
+			<array>
+				<string>Noticias</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/95/b2/ee/95b2eece-c7a1-d5ea-1a69-6c8dab9c2119/mza_16625544284560294489.jpg/100x100bb.png</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-05-01</string>
+			<key>selectedName</key>
+			<string>Más de uno</string>
+		</dict>
+	</array>
+</dict>
+</plist>

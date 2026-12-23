@@ -67,9 +67,9 @@
       "sha256": "db0dec51caafb73155b6ac1ad07a20de6f4b65511daf9be6512deedd3ffa7376"
     },
     "ES": {
-      "bytes": 16526,
+      "bytes": 16520,
       "filename": "slotTunings-ES.plist",
-      "sha256": "667a67ff5d03e3e690ada93169caff74a230d102c9190b5108fac9e63b762c9b"
+      "sha256": "9a54910247e08e86498a1f55f188664591565c562a1ed822c7b5b6a00d478d64"
     },
     "FR": {
       "bytes": 7387,
