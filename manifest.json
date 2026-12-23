@@ -82,9 +82,9 @@
       "sha256": "177cb3d26f690c865547568937bf6a9e4a916c2aa6f6382407bf2dfb0af07a2c"
     },
     "HU": {
-      "bytes": 41690,
+      "bytes": 29347,
       "filename": "slotTunings-HU.plist",
-      "sha256": "f36e51f0f60c01e7501122b64552fb6309417a6b1cb2c36b79906bd3bebecefd"
+      "sha256": "e89598c1204c8e840c2ad0e075d3a850dd535eb90b6be41a6370b967c7d59fd2"
     },
     "IT": {
       "bytes": 24178,

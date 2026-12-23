@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>country</key>
+	<string>HU</string>
+	<key>format</key>
+	<integer>1</integer>
+	<key>slots</key>
+	<array>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>RockRadio32</string>
+				<key>station_ct</key>
+				<string>Hungary</string>
+				<key>station_metadata_authority</key>
+				<string>custom</string>
+				<key>station_name</key>
+				<string>Rock32    RockRadio32</string>
+				<key>station_url</key>
+				<string>https://rockradio32.com/listen/rockradio32/radio.mp3</string>
+				<key>station_website</key>
+				<string>https://rockradio32.com/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>DFM Rádió</string>
+				<key>station_ct</key>
+				<string>Hungary - DFM Rádió</string>
+				<key>station_id</key>
+				<string>7456</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>DFM Rádió</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Hungary – National</string>
+				<key>station_source_genre_id</key>
+				<string>99</string>
+				<key>station_source_row_id</key>
+				<string>7456</string>
+				<key>station_url</key>
+				<string>https://s03.diazol.hu:7042/stream</string>
+				<key>station_website</key>
+				<string>https://www.dfmradio.hu/</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Ozone FM</string>
+				<key>station_ct</key>
+				<string>Oxygen Music youth hits</string>
+				<key>station_id</key>
+				<string>4232</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Ozone FM</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Hungary – National</string>
+				<key>station_source_genre_id</key>
+				<string>99</string>
+				<key>station_source_row_id</key>
+				<string>4232</string>
+				<key>station_url</key>
+				<string>https://oxygenmusic.hu:8443/ozonefm_128</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Portfolio</string>
+			<key>collectionId</key>
+			<string>1615927740</string>
+			<key>collectionName</key>
+			<string>Portfolio Checklist</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string> Az árrésstop kivezetését ezúttal nem a vásárlók, hanem az élelmiszergyártók szemszögéből vizsgáltuk meg. Arra kerestük a választ, hogy a szabályozás megszűnése hogyan alakíthatja át a gyártók és a kereskedelmi láncok viszonyát, és javulhat-e a hazai élelmiszeripar versenyképessége. Vendégünk  Éder Tamás , a Felelős Élelmiszergyártók Szövetségének elnöke volt.   A műsor második részében Magyarország hitelminősítésével foglalkoztunk, miután mindhárom nagy hitelminősítő javította az ország adósbesorolásának kilátását.  Beke Károllyal , a Portfolio makrogazdasági elemzőjével azt jártuk körbe, mi áll a kedvező döntések hátterében, és van-e reális esély arra, hogy jövőre már felminősítést is kapjon Magyarország.    Főbb részek:      Intro – (00:00)   Élelmiszergyártók az árrésstop után – (01:48)   Magyarország felminősítésének esélyei – (17:54)      Kép forrása: Getty Images   See  omnystudio.com/listener  for privacy information. </string>
+					<key>episodeDuration</key>
+					<integer>1691</integer>
+					<key>episodeGUID</key>
+					<string>bf41d4ad-72e9-481d-a546-b51b0102b668</string>
+					<key>episodePageURL</key>
+					<string>https://omny.fm/shows/portfolio-checklist/v-ge-van-az-orb-n-korm-ny-egyik-legmegoszt-bb-int-zked-s-nek-de-mi-j-n-most</string>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/clips/9c1a4b9e-f661-4da4-8ca4-af3900d468eb/0c111983-0de7-4e97-91ff-af430096bc95/bf41d4ad-72e9-481d-a546-b51b0102b668/image.jpg?t=1796831450&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/9c1a4b9e-f661-4da4-8ca4-af3900d468eb/0c111983-0de7-4e97-91ff-af430096bc95/bf41d4ad-72e9-481d-a546-b51b0102b668/audio.mp3?utm_source=Podcast&amp;in_playlist=a474f850-60df-429f-b929-af430096bcb5</string>
+					<key>publishedEpoch</key>
+					<real>1796831472.0</real>
+					<key>title</key>
+					<string>Vége van az Orbán-kormány egyik legmegosztóbb intézkedésének - De mi jön most?</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string> A magyar költségvetéssel foglalkoztunk, amelynek tervezete  az utolsó módosításoknak köszönhetően  készen áll a zárószavazásra. Bevételi és kiadási oldalon egyaránt történt szerkezeti átrendezés, és részleteket szemügyre véve számos érdekességet találunk. A konkrétumokról  Csiki Gergellyel , a Portfolio lapigazgatójával beszélgettünk.  A műsor második felében arról kérdeztük  Szécsényi-Nagy Kristóf  közjegyzőt, a Magyar Országos Közjegyzői Kamara jogi ügyvezetőjét, hogyan adhatjuk át még életünkben a vagyonunkat úgy, hogy közben saját biztonságunkat is megőrizzük, és a későbbi öröklési vitákat is megelőzzük. Szakértő vendégünkkel ezen túl az ajándékozás és a végrendelkezés közötti választás szempontjairól, valamint az európai vagyonátadási gyakorlatokról ugyancsak szót ejtettünk.    Főbb részek:      Intro − (00:00)   Összeállt a magyar költségvetés − (01:56)   Vagyonátadás a gyakorlatban közjegyzői szemüvegen keresztül − (13:12)     A címlapkép illusztráció. Címlapkép forrása: Getty Images  See  omnystudio.com/listener  for privacy information. </string>
+					<key>episodeDuration</key>
+					<integer>1760</integer>
+					<key>episodeGUID</key>
+					<string>490f80ad-f1ba-4a7d-8ad0-b51a00fca0e5</string>
+					<key>episodePageURL</key>
+					<string>https://omny.fm/shows/portfolio-checklist/igaz-b-l-csak-egy-k-rd-s-van-a-k-lts-gvet-sn-l-mennyire-lehet-tartani-a-sz-mokat</string>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/clips/9c1a4b9e-f661-4da4-8ca4-af3900d468eb/0c111983-0de7-4e97-91ff-af430096bc95/490f80ad-f1ba-4a7d-8ad0-b51a00fca0e5/image.jpg?t=1796745397&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/9c1a4b9e-f661-4da4-8ca4-af3900d468eb/0c111983-0de7-4e97-91ff-af430096bc95/490f80ad-f1ba-4a7d-8ad0-b51a00fca0e5/audio.mp3?utm_source=Podcast&amp;in_playlist=a474f850-60df-429f-b929-af430096bcb5</string>
+					<key>publishedEpoch</key>
+					<real>1796745421.0</real>
+					<key>title</key>
+					<string>Igazából csak egy kérdés van a költségvetésnél: mennyire lehet tartani a számokat?</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string> A Tisza-kormány közelmúltban tett bejelentéséről, a többezer milliárd forintos Nemzeti Infrastruktúra Alapról volt szó, amely a közszolgáltatások fejlesztésével a gazdasági növekedést és a munkahelyteremtést szolgálná. Forrásait a lakossági megtakarítások és a hazai, illetve uniós közpénzek adnák.   A műsor második részében a Budapesti Értéktőzsde idei évéről volt szó. Sikerekben, csengetésekben gazdag időszakot tudhat maga mögött a budapesti parkett, amely kínálatában és szolgáltatásaiban is igyekszik felvenni a versenyt a nemzetközi piaccal. A közelmúlt eseményeiről, az ETF-ek térhódításáról, valamint a BÉT edukációs, szemléletformáló tevékenységéről Nagy Péter Gáborral, a BÉT Értékesítésért, marketingért és kibocsátói akvizíciókért felelős igazgatójával beszélgettünk.    Főbb részek:      Intro – (00:00)   Nemzeti Infrastruktúra Alap – (01:54)   Budapesti Értéktőzsde – (21:00)   Makronaptár – (35:36)      Kép forrása: Getty Images   See  omnystudio.com/listener  for privacy information. </string>
+					<key>episodeDuration</key>
+					<integer>2244</integer>
+					<key>episodeGUID</key>
+					<string>5379f8dd-b702-4446-8f30-b51901055d33</string>
+					<key>episodePageURL</key>
+					<string>https://omny.fm/shows/portfolio-checklist/magyar-p-ter-tlete-teljesen-j-alapra-helyezn-az-orsz-g-fejleszt-s-t</string>
+					<key>image</key>
+					<string>https://www.omnycontent.com/d/clips/9c1a4b9e-f661-4da4-8ca4-af3900d468eb/0c111983-0de7-4e97-91ff-af430096bc95/5379f8dd-b702-4446-8f30-b51901055d33/image.jpg?t=1796659050&amp;size=Large</string>
+					<key>link</key>
+					<string>https://traffic.omny.fm/d/clips/9c1a4b9e-f661-4da4-8ca4-af3900d468eb/0c111983-0de7-4e97-91ff-af430096bc95/5379f8dd-b702-4446-8f30-b51901055d33/audio.mp3?utm_source=Podcast&amp;in_playlist=a474f850-60df-429f-b929-af430096bcb5</string>
+					<key>publishedEpoch</key>
+					<real>1796659143.0</real>
+					<key>title</key>
+					<string>Magyar Péter ötlete teljesen új alapra helyezné az ország fejlesztését</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://www.omnycontent.com/d/playlist/9c1a4b9e-f661-4da4-8ca4-af3900d468eb/0c111983-0de7-4e97-91ff-af430096bc95/a474f850-60df-429f-b929-af430096bcb5/podcast.rss</string>
+			<key>genres</key>
+			<array>
+				<string>Daily News</string>
+				<string>Podcasts</string>
+				<string>News</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a7/e9/50/a7e9502a-6c38-507a-9e27-f35ce3eb4e75/mza_4029518938697889612.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-09</string>
+			<key>selectedName</key>
+			<string>Checklst</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Rise Dance</string>
+				<key>station_ct</key>
+				<string>Dance and club music</string>
+				<key>station_id</key>
+				<string>4259</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Rise      Dance</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Hungary – National</string>
+				<key>station_source_genre_id</key>
+				<string>99</string>
+				<key>station_source_row_id</key>
+				<string>4259</string>
+				<key>station_url</key>
+				<string>https://oxygenmusic.hu:8443/oxygendance_hd</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>Friderikusz Sándor</string>
+			<key>collectionId</key>
+			<string>1565769748</string>
+			<key>collectionName</key>
+			<string>Friderikusz Podcast</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string> A magyar futball az Orbán-rendszer egyik legfontosabb szimbolikus ügye volt. Stadionok, fociakadémiák és százmilliárdok követték egymást, miközben a sportág eredményessége szűnni nem akaró viták tárgya maradt.  Kele János futballszakíróval arról beszélgetünk, hogyan alakította át a NER a magyar labdarúgást, milyen szerepet játszott ebben a Puskás Akadémia, és milyen örökséget hagy maga után ez a korszak. A futballon keresztül egy egész politikai-gazdasági rendszer működését vizsgáljuk abból az alkalomból, hogy a közelmúltban megjelent a Kényszerítő – 16 év NER-uralom a magyar futballban című könyv, amelyben 15 futballszakíró elemzi Orbán Viktor fociállamát, azaz, hogy mit tett a volt miniszterelnök másfél évtized alatt a focival és Magyarországgal.   A BESZÉLGETÉS TÉMÁI:   ▪ A magyar futball 16 éves csőd?   ▪ Marco Rossi alkalmas?   ▪ Pártkatonák a szakmai vezetők helyett   ▪ Hová tűntek az állami és TAO-százmilliárdok?   ▪ Milliárdok szinte a semmire, kiemelt fociakadémiák   ▪ Három apa legyőzte a Puskás Akadémiát   ▪ Bebukott luxusberuházások a felcsúti birodalomban   ▪ Szélsőséges ultrák és a klubvezetés felelőssége   ▪ Van-e kiút a futballrendszer torzulásaiból?Hogyan támogathatja a munkánkat?   - Legújabban már a Donably felületen is támogathat bennünket, itt ÁFA-mentesen segítheti munkavégzésünket: https://www.donably.com/friderikusz-podcast   - De lehet a patronálónk a Patreon-on keresztül is, mert a támogatása mértékétől függően egyre több előnyhöz juthat: https://www.patreon.com/FriderikuszPodcast   - Egyszerű banki átutalással is elismerheti munkavégzésünk minőségét. Ehhez a legfontosabb adatok az alábbiak:     Név: TV Pictures     Számlaszám: OTP Bank 11707062-21446081     Közlemény: Podcast-támogatás     Ha külföldről utalna, nemzetközi számlaszámunk (IBAN - International Bank Account Number):     HU68 1170 7062 2144 6081 0000 0000     BIC/SWIFT-kód: OTPVHUHB     Akármilyen formában támogatja munkánkat, nagyon köszönjük!Kövessenek, kövessetek itt is:youtube: https://www.youtube.com/c/FriderikuszPodcastFacebook: https://www.facebook.com/FriderikuszPodcastInstagram: https://www.instagram.com/friderikuszpodcastSpotify: https://open.spotify.com/show/0TBImnF4bdNCvmhJwyOlRhAmazon Music: https://music.amazon.com/podcasts/a159b938-d63e-4927-9e9b-bea37bc378d3/friderikusz-podcastYoutube Music: https://music.youtube.com/playlist?list=PLu6L9HlV4-KuNOYy_rS97rP_Q-ncvF14rApple Podcasts: https://apple.co/3hm2vfiDeezer: https://www.deezer.com/hu/show/1000256535 </string>
+					<key>episodeDuration</key>
+					<integer>4993</integer>
+					<key>episodeGUID</key>
+					<string>bb33bc66-4698-437c-801e-2adf541fb507</string>
+					<key>episodePageURL</key>
+					<string>https://podcasters.spotify.com/pod/show/friderikuszpodcast/episodes/ORBN-S-A-FOCIHATALOM---beszlgets-Kele-Jnos-futballszakrval--Friderikusz-Podcast-155-e3tgics</string>
+					<key>image</key>
+					<string>https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/14613311/14613311-1796321492090-5b3f47a9adac.jpg</string>
+					<key>link</key>
+					<string>https://anchor.fm/s/57b2bb1c/podcast/play/130615132/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2Fd0a5b430-88c3-7b5f-42ec-972ff4a8bf5e.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796328001.0</real>
+					<key>title</key>
+					<string>ORBÁN ÉS A FOCIHATALOM - beszélgetés Kele János futballszakíróval /// Friderikusz Podcast 155.</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string> Magyarország több mint három évtizede megszabadult a szovjet katonai megszállástól, de vajon megszabadult-e Moszkva politikai és titkosszolgálati befolyásától is? Kik azok a magyar politikusok, üzletemberek és titkosszolgálati szereplők, akik az elmúlt évtizedekben segíthették az orosz érdekek érvényesülését, és milyen titkok, üzletek vagy személyes függőségek húzódhatnak meg a háttérben? Egy nagyszabású oknyomozás olyan történeteket és összefüggéseket tár az olvasó elé, amelyek alapjaiban kérdőjelezhetik meg mindazt, amit Magyarország függetlenségéről és az ország vezetőinek valódi mozgásteréről gondolunk.   Ebben a mostani podcastban vendégünk Panyi Szabolcs oknyomozó újságíró, akinek új könyve: Barátság extrákkal – Putyin szolgálói és szolgálatai Magyarországon címmel ezekben a napokban jelenik meg.   A BESZÉLGETÉS FŐBB TÉMÁI:   ◼ Hogyan dolgozik az oknyomozó újságíró?   ◼ A rendszerváltáskor megsemmisített iratok   ◼ A magyar ügynökakták Moszkvába kerültek?   ◼ Zsarolható-e Orbán Viktor?   ◼ Orosz érdekeket szolgáló magyar politikusok, üzletemberek   ◼ Az oroszok beavatkoztak a 2026-os választásokba   ◼ Hol kezdődik a hazaárulás?Hogyan támogathatja a munkánkat?   - Legújabban már a Donably felületen is támogathat bennünket, itt ÁFA-mentesen segítheti munkavégzésünket: https://www.donably.com/friderikusz-podcast   - De lehet a patronálónk a Patreon-on keresztül is, mert a támogatása mértékétől függően egyre több előnyhöz juthat: https://www.patreon.com/FriderikuszPodcast   - Egyszerű banki átutalással is elismerheti munkavégzésünk minőségét. Ehhez a legfontosabb adatok az alábbiak:     Név: TV Pictures     Számlaszám: OTP Bank 11707062-21446081     Közlemény: Podcast-támogatás     Ha külföldről utalna, nemzetközi számlaszámunk (IBAN - International Bank Account Number):     HU68 1170 7062 2144 6081 0000 0000     BIC/SWIFT-kód: OTPVHUHB     Akármilyen formában támogatja munkánkat, nagyon köszönjük!Kövessenek, kövessetek itt is:youtube: https://www.youtube.com/c/FriderikuszPodcastFacebook: https://www.facebook.com/FriderikuszPodcastInstagram: https://www.instagram.com/friderikuszpodcastSpotify: https://open.spotify.com/show/0TBImnF4bdNCvmhJwyOlRhAmazon Music: https://music.amazon.com/podcasts/a159b938-d63e-4927-9e9b-bea37bc378d3/friderikusz-podcastYoutube Music: https://music.youtube.com/playlist?list=PLu6L9HlV4-KuNOYy_rS97rP_Q-ncvF14rApple Podcasts: https://apple.co/3hm2vfiDeezer: https://www.deezer.com/hu/show/1000256535 </string>
+					<key>episodeDuration</key>
+					<integer>7356</integer>
+					<key>episodeGUID</key>
+					<string>a2382e62-f176-4fb0-a957-af6881aff693</string>
+					<key>episodePageURL</key>
+					<string>https://podcasters.spotify.com/pod/show/friderikuszpodcast/episodes/MAGYARORSZG-OROSZ-FOGSGBAN----Beszlgets-Panyi-Szabolcs-oknyomoz-jsgrval--F-P--153-e3rk2ac</string>
+					<key>image</key>
+					<string>https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/14613311/14613311-1793645368502-c33e559340757.jpg</string>
+					<key>link</key>
+					<string>https://anchor.fm/s/57b2bb1c/podcast/play/128632588/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2F90fb96d9-e238-c100-5c97-c365fa625a2c.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1793653200.0</real>
+					<key>title</key>
+					<string>MAGYARORSZÁG OROSZ FOGSÁGBAN? - Beszélgetés Panyi Szabolcs oknyomozó újságíróval /// F.P. 153.</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string> A múlt hétvégén tartott oroszországi választások eredménye előre borítékolható volt (Putyin Egységes Oroszország pártja nemcsak abszolút, hanem kétharmadot is jóval meghaladó alkotmányozó többséget ért el), de ettől függetlenül is tisztázandó, hogy mit árulnak el a részletek Putyin rendszerének állapotáról, az orosz társadalom tűrőképességéről és a háború egyre súlyosabb gazdasági következményeiről. Akkor, amikor Moszkva mind kockázatosabb játszmát folytat Európával: hibrid műveletekkel, kibertámadásokkal, légtérsértésekkel és egyéb provokációkkal tesztelik, meddig lehet elmenni anélkül, hogy Oroszország nyílt konfliktusba kerülne a NATO-val.    Meddig bírja mindezt Oroszország, meddig tartható fenn Putyin hatalma, és mi történne, ha egyszer valóban átlépné azt a bizonyos vörös vonalat? Mindezekről beszélgetünk Sz.Bíró Zoltán Oroszország-szakértővel, történésszel.   A BESZÉLGETÉS FŐBB TÉMÁI:   ◼ Putyin győzelme, valódi ellenfelek nélkül   ◼ Meddig tűr még az orosz társadalom?   ◼ Mikor roppan meg az orosz hadigazdaság?   ◼ Putyin átlépi a vörös vonalat?   ◼ Mi történne egy NATO–orosz háborúban?   ◼ Trump és Putyin egymás szövetségesei?   ◼ Van-e reális út a békéhez?   ◼ Ki jöhet Putyin után? </string>
+					<key>episodeDuration</key>
+					<integer>5087</integer>
+					<key>episodeGUID</key>
+					<string>4e0cec9e-24c2-475a-af55-57bf4de23733</string>
+					<key>episodePageURL</key>
+					<string>https://podcasters.spotify.com/pod/show/friderikuszpodcast/episodes/PUTYIN-A-VGSKIG----beszlgets-Sz-Br-Zoltn-Oroszorszg-szakrtvel--Friderikusz-Podcast-152-e3pba62</string>
+					<key>image</key>
+					<string>https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/14613311/14613311-1790264645529-68fe0c9366a82.jpg</string>
+					<key>link</key>
+					<string>https://anchor.fm/s/57b2bb1c/podcast/play/126248578/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-24%2Fc50deec7-3a8a-4775-3661-15fdfd17146f.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1790276400.0</real>
+					<key>title</key>
+					<string>PUTYIN A VÉGSŐKIG? - beszélgetés Sz.Bíró Zoltán Oroszország-szakértővel / Friderikusz Podcast 152.</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://anchor.fm/s/57b2bb1c/podcast/rss</string>
+			<key>genres</key>
+			<array>
+				<string>Society &amp; Culture</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/b7/42/5f/b7425f84-9ab9-da90-b24d-9f19b1da6367/mza_5764985737746921705.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-03</string>
+			<key>selectedName</key>
+			<string>Frideri</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Katolikus Rádió</string>
+				<key>station_ct</key>
+				<string>Budapest</string>
+				<key>station_id</key>
+				<string>4216</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>KatRádió  Magyar Katolikus Rádió</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Hungary – National</string>
+				<key>station_source_genre_id</key>
+				<string>99</string>
+				<key>station_source_row_id</key>
+				<string>4216</string>
+				<key>station_url</key>
+				<string>http://katolikusradio.hu:9000/live_hi.mp3</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>artistName</key>
+			<string>HVG</string>
+			<key>collectionId</key>
+			<string>1377159953</string>
+			<key>collectionName</key>
+			<string>HVG podcastok</string>
+			<key>episodes</key>
+			<array>
+				<dict>
+					<key>episodeDescription</key>
+					<string>#hirdetes
+
+Mi a jelentősége annak, ha azt mondjuk a fenntarthatóságról hogy lemondani valamiről valami javára. Vajon ezzel át lehet hidalni a tudás-cselekvés-szakadékot, vagyis azt az állapotot, hogy tudjuk, hogy klímakatasztrófa közeleg, de nem teszünk ellene eleget? Erről is szól  a zCast friss adása, amiben Dúll Andrea környezetpszichológussal és Hankó Balázs természetvédelmi mérnök-közgazdásszal beszélgetünk az említett hozzáállás dinamikájáról és hatásmechanizmusáról. Hogyan kezeli környezetpszichológia az embert? Miért kellene fontosnak tekintenünk a lótetűt?  Hogyan változnak az ökoérzelmek, mi közös van a szexuális viselkedésünkben és fenntarthatóságban, és mi az a kékterápia?
+
+A műsor és a zöld átállás támogatója az ország legnagyobb áramhálózati szolgáltatója, az E.ON Hungária Csoport.
+
+💌 Iratkozz fel a hírleveleinkre: bit.ly/hvg-hirlevelek
+📍 Itt is megtalálsz minket:
+🔗 Weboldal: bit.ly/hvg-webpage
+🤝 Támogass minket: tamogatas.hvg.hu/
+🎟️ Klub360: info.hvg.hu/klub360
+💳 HVG Klubkártya: hvgklubkartya.hu
+📚 HVG Könyvek: hvgkonyvek.hu/
+📘 Facebook: facebook.com/hvg.hu
+📸 Instagram: instagram.com/hvg.hu</string>
+					<key>episodeDuration</key>
+					<integer>3421</integer>
+					<key>episodeGUID</key>
+					<string>tag:soundcloud,2010:tracks/2445774051</string>
+					<key>episodePageURL</key>
+					<string>https://soundcloud.com/hvgonline/261126_z_kornypszicho</string>
+					<key>image</key>
+					<string>https://i1.sndcdn.com/artworks-gzLuTm9J3NJZzbNW-FsTihg-t3000x3000.jpg</string>
+					<key>link</key>
+					<string>http://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/2445774051-hvgonline-261126_z_kornypszicho.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796834425.0</real>
+					<key>title</key>
+					<string>Hogy lehet jó élményeket adó kaland a klímaharc és a fenntarthatóság? - zCast</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Novák Katalint meghallgatták, Balog Zoltán kicsit még el tudta odázni a meghallgatását a parlamentben. Orbán Viktor és Rogán Antal is megkapta a Szőlő utcai ügy titkos nyomozati anyagát. Újra nekifut az MBH és a 4iG megszerzésének az állam. Ez a Newscast, a HVG hétköznap reggelente jelentkező hírpodcastja. 
+
+💌 Iratkozz fel a hírleveleinkre: https://bit.ly/hvg-hirlevelek
+📍 Itt is megtalálsz minket:
+🔗 Weboldal: https://bit.ly/hvg-webpage
+🤝 Támogass minket: https://tamogatas.hvg.hu/
+🎟️ Klub360: info.hvg.hu/klub360
+💳 HVG Klubkártya: https://hvgklubkartya.hu
+📚 HVG Könyvek: https://hvgkonyvek.hu/
+📘 Facebook: facebook.com/hvg.hu
+📸 Instagram: instagram.com/hvg.hu</string>
+					<key>episodeDuration</key>
+					<integer>759</integer>
+					<key>episodeGUID</key>
+					<string>tag:soundcloud,2010:tracks/2452769883</string>
+					<key>episodePageURL</key>
+					<string>https://soundcloud.com/hvgonline/merkelyt-s-f-rcht-p-lt-is-kir</string>
+					<key>image</key>
+					<string>https://i1.sndcdn.com/artworks-5sKeITqYtGr3ATJt-2FGcfQ-t3000x3000.jpg</string>
+					<key>link</key>
+					<string>http://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/2452769883-hvgonline-merkelyt-s-f-rcht-p-lt-is-kir.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796788855.0</real>
+					<key>title</key>
+					<string>Merkelyt és Fürcht Pált is kirúgták – Newscast</string>
+				</dict>
+				<dict>
+					<key>episodeDescription</key>
+					<string>Rendkívüli parlamenti üléssel indult a hét, Magyar Péter arról beszélt, visszaélések sorozata derült ki a nemzetbiztonsági átvilágításon. Gajdos László miniszter az akkumulátoripar helyzetéről született jelentés adataira hivatkozva arról írt, több gyárban az alapvető biztonsági előírásokat sem tartják be. Pár órával a határidő lejárta előtt összejött az izraeli kormánykoalíció. Kezdje a napot a HVG hírpodcastjával!
+
+💌 Iratkozz fel a hírleveleinkre: https://bit.ly/hvg-hirlevelek
+📍 Itt is megtalálsz minket:
+🔗 Weboldal: https://bit.ly/hvg-webpage
+🤝 Támogass minket: https://tamogatas.hvg.hu/
+🎟️ Klub360: info.hvg.hu/klub360
+💳 HVG Klubkártya: https://hvgklubkartya.hu
+📚 HVG Könyvek: https://hvgkonyvek.hu/
+📘 Facebook: facebook.com/hvg.hu
+📸 Instagram: instagram.com/hvg.hu</string>
+					<key>episodeDuration</key>
+					<integer>557</integer>
+					<key>episodeGUID</key>
+					<string>tag:soundcloud,2010:tracks/2451893709</string>
+					<key>episodePageURL</key>
+					<string>https://soundcloud.com/hvgonline/hamarosan-j-hetnek-a-r-szletek</string>
+					<key>image</key>
+					<string>https://i1.sndcdn.com/artworks-1ao7PZwqVEIFudEU-OTUlmQ-t3000x3000.jpg</string>
+					<key>link</key>
+					<string>http://dts.podtrac.com/redirect.mp3/feeds.soundcloud.com/stream/2451893709-hvgonline-hamarosan-j-hetnek-a-r-szletek.mp3</string>
+					<key>publishedEpoch</key>
+					<real>1796701259.0</real>
+					<key>title</key>
+					<string>Hamarosan jöhetnek a részletek a csádi misszióról, összejött az izraeli kormánykoalíció – Newscast</string>
+				</dict>
+			</array>
+			<key>feedUrl</key>
+			<string>https://feeds.soundcloud.com/users/soundcloud:users:278976648/sounds.rss</string>
+			<key>genres</key>
+			<array>
+				<string>News</string>
+				<string>Podcasts</string>
+			</array>
+			<key>image</key>
+			<string>https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/f5/af/46/f5af4686-cf73-45b2-c06b-f60be1f4c69d/mza_2478128788270905980.jpg/600x600bb.jpg</string>
+			<key>kind</key>
+			<string>podcast</string>
+			<key>releaseDate</key>
+			<string>2026-12-09</string>
+			<key>selectedName</key>
+			<string>HVG</string>
+		</dict>
+		<dict>
+			<key>kind</key>
+			<string>radio</string>
+			<key>station</key>
+			<dict>
+				<key>station_catalog_name</key>
+				<string>Mária Rádió</string>
+				<key>station_ct</key>
+				<string>Budapest</string>
+				<key>station_id</key>
+				<string>4224</string>
+				<key>station_legacy_id_migration_completed</key>
+				<true/>
+				<key>station_metadata_authority</key>
+				<string>catalog</string>
+				<key>station_name</key>
+				<string>Mária     Rádió</string>
+				<key>station_source</key>
+				<string>internetstations</string>
+				<key>station_source_category</key>
+				<string>Hungary – National</string>
+				<key>station_source_genre_id</key>
+				<string>99</string>
+				<key>station_source_row_id</key>
+				<string>4224</string>
+				<key>station_url</key>
+				<string>http://honlap.mariaradio.hu:8000/mr</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>
