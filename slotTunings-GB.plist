@@ -14,27 +14,29 @@
 			<key>station</key>
 			<dict>
 				<key>station_catalog_name</key>
-				<string>Kiss FM</string>
+				<string>Chilli FM 91.5</string>
 				<key>station_ct</key>
-				<string>London, Beat of the UK</string>
+				<string>Marbella-Chilli FM-Pop/Dance</string>
 				<key>station_id</key>
-				<string>6236</string>
+				<string>7411</string>
 				<key>station_legacy_id_migration_completed</key>
 				<true/>
 				<key>station_metadata_authority</key>
 				<string>catalog</string>
 				<key>station_name</key>
-				<string>Kiss FM</string>
+				<string>Chilli FM 91.5</string>
 				<key>station_source</key>
 				<string>internetstations</string>
 				<key>station_source_category</key>
-				<string>UK London</string>
+				<string>Spain South</string>
 				<key>station_source_genre_id</key>
-				<string>144</string>
+				<string>164</string>
 				<key>station_source_row_id</key>
-				<string>6236</string>
+				<string>7411</string>
 				<key>station_url</key>
-				<string>https://live-kiss.sharp-stream.com/kiss100.mp3</string>
+				<string>https://stream.aiir.com/gzsyvjpqs4svv</string>
+				<key>station_website</key>
+				<string>https://chilli.fm/</string>
 			</dict>
 		</dict>
 		<dict>

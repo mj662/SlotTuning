@@ -77,9 +77,9 @@
       "sha256": "09b5ada30f9a5f9071272fae2bddf2450ace6755309c20f6b446d21948159107"
     },
     "GB": {
-      "bytes": 26222,
+      "bytes": 26306,
       "filename": "slotTunings-GB.plist",
-      "sha256": "57e2434930dcb6518f4ee0746c9b932686a22bed96cbd24bb5cb74e833774c13"
+      "sha256": "7a89afe90940a50a778d5981797d03b1e2344d176003f2192a36c1644102a8c2"
     },
     "HU": {
       "bytes": 41690,
