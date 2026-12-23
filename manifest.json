@@ -67,9 +67,9 @@
       "sha256": "db0dec51caafb73155b6ac1ad07a20de6f4b65511daf9be6512deedd3ffa7376"
     },
     "ES": {
-      "bytes": 16520,
+      "bytes": 16515,
       "filename": "slotTunings-ES.plist",
-      "sha256": "9a54910247e08e86498a1f55f188664591565c562a1ed822c7b5b6a00d478d64"
+      "sha256": "6b447b0e5df2f823d98f141d5566fea573f45acca0b021a9c1054534a2ee23aa"
     },
     "FR": {
       "bytes": 7387,
@@ -77,9 +77,9 @@
       "sha256": "09b5ada30f9a5f9071272fae2bddf2450ace6755309c20f6b446d21948159107"
     },
     "GB": {
-      "bytes": 26306,
+      "bytes": 26301,
       "filename": "slotTunings-GB.plist",
-      "sha256": "7a89afe90940a50a778d5981797d03b1e2344d176003f2192a36c1644102a8c2"
+      "sha256": "177cb3d26f690c865547568937bf6a9e4a916c2aa6f6382407bf2dfb0af07a2c"
     },
     "HU": {
       "bytes": 41690,
